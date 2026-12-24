@@ -1,0 +1,206 @@
+     ┌────────────────────────────────────────────────────────────────────┐
+     │                • MobaXterm Personal Edition v24.2 •                │
+     │              (X server, SSH client and network tools)              │
+     │                                                                    │
+     │ ⮞ Your computer drives are accessible through the /drives path     │
+     │ ⮞ Your DISPLAY is set to 11.32.6.206:0.0                           │
+     │ ⮞ When using SSH, your remote DISPLAY is automatically forwarded   │
+     │ ⮞ Your HOME folder is not persistent: it will be erased on restart │
+     │ ⮞ Each command status is specified by a special symbol (✓ or ✗)    │
+     │                                                                    │
+     │ • Important:                                                       │
+     │ This is MobaXterm Personal Edition. The Professional edition       │
+     │ allows you to customize MobaXterm for your company: you can add    │
+     │ your own logo, your parameters, your welcome message and generate  │
+     │ either an MSI installation package or a portable executable.       │
+     │ We can also modify MobaXterm or develop the plugins you need.      │
+     │ For more information: https://mobaxterm.mobatek.net/download.html  │
+     └────────────────────────────────────────────────────────────────────┘
+
+  13/12/2024   15:49.38   /home/mobaxterm  ssh -p 9891 tveggala@127.0.0.1
+tveggala@127.0.0.1's password:
+Welcome to Ubuntu 20.04.6 LTS (GNU/Linux 5.15.0-126-generic x86_64)
+
+ * Documentation:  https://help.ubuntu.com
+ * Management:     https://landscape.canonical.com
+ * Support:        https://ubuntu.com/advantage
+
+ * Introducing Expanded Security Maintenance for Applications.
+   Receive updates to over 25,000 software packages with your
+   Ubuntu Pro subscription. Free for personal use.
+
+     https://ubuntu.com/pro
+Last login: Fri Dec 13 15:49:15 2024 from 10.0.2.2
+tveggala@tveggala:~$ sudo -i
+[sudo] password for tveggala:
+root@tveggala:~# cd /SDE/bf-sde-9.13.1/
+root@tveggala:/SDE/bf-sde-9.13.1# . /SDE/bf-sde-9.13.1/tools/set_sde.bash
+Using bf-sde-9.13.1 in /SDE/bf-sde-9.13.1
+root@tveggala:/SDE/bf-sde-9.13.1#
+root@tveggala:/SDE/bf-sde-9.13.1# ./run_switchd.sh -p tna_fsm_dpi
+Using SDE /SDE/bf-sde-9.13.1
+Using SDE_INSTALL /SDE/bf-sde-9.13.1/install
+Setting up DMA Memory Pool
+Using TARGET_CONFIG_FILE /SDE/bf-sde-9.13.1/install/share/p4/targets/tofino/tna_fsm_dpi.conf
+Using SDE_DEPENDENCIES /SDE/bf-sde-9.13.1/install
+Using PATH /SDE/bf-sde-9.13.1/install/bin:/SDE/bf-sde-9.13.1/install/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/snap/bin
+Using LD_LIBRARY_PATH /SDE/bf-sde-9.13.1/install/lib:/SDE/bf-sde-9.13.1/install/lib::/usr/local/lib
+2024-12-13 16:06:22.472888 BF_SWITCHD DEBUG - bf_switchd: system services initialized
+2024-12-13 16:06:22.473723 BF_SWITCHD DEBUG - bf_switchd: loading conf_file /SDE/bf-sde-9.13.1/install/share/p4/targets/tofino/tna_fsm_dpi.conf...
+2024-12-13 16:06:22.473822 BF_SWITCHD DEBUG - bf_switchd: processing device configuration...
+2024-12-13 16:06:22.473909 BF_SWITCHD DEBUG - Configuration for dev_id 0
+2024-12-13 16:06:22.473925 BF_SWITCHD DEBUG -   Family        : tofino
+2024-12-13 16:06:22.473935 BF_SWITCHD DEBUG -   pci_sysfs_str : /sys/devices/pci0000:00/0000:00:03.0/0000:05:00.0
+2024-12-13 16:06:22.473962 BF_SWITCHD DEBUG -   pci_int_mode  : 0
+2024-12-13 16:06:22.473980 BF_SWITCHD DEBUG -   sds_fw_path   : share/tofino_sds_fw/avago/firmware
+2024-12-13 16:06:22.473997 BF_SWITCHD DEBUG - bf_switchd: processing P4 configuration...
+2024-12-13 16:06:22.475617 BF_SWITCHD DEBUG - P4 profile for dev_id 0
+2024-12-13 16:06:22.475706 BF_SWITCHD DEBUG - num P4 programs 1
+2024-12-13 16:06:22.475725 BF_SWITCHD DEBUG -   p4_name: tna_fsm_dpi
+2024-12-13 16:06:22.475739 BF_SWITCHD DEBUG -   p4_pipeline_name: pipe
+2024-12-13 16:06:22.475750 BF_SWITCHD DEBUG -     libpd:
+2024-12-13 16:06:22.475762 BF_SWITCHD DEBUG -     libpdthrift:
+2024-12-13 16:06:22.475776 BF_SWITCHD DEBUG -     context: /SDE/bf-sde-9.13.1/install/share/tofinopd/tna_fsm_dpi/pipe/context.json
+2024-12-13 16:06:22.475787 BF_SWITCHD DEBUG -     config: /SDE/bf-sde-9.13.1/install/share/tofinopd/tna_fsm_dpi/pipe/tofino.bin
+2024-12-13 16:06:22.475799 BF_SWITCHD DEBUG -   Pipes in scope [
+2024-12-13 16:06:22.475811 BF_SWITCHD DEBUG - 0
+2024-12-13 16:06:22.475840 BF_SWITCHD DEBUG - 1
+2024-12-13 16:06:22.475858 BF_SWITCHD DEBUG - 2
+2024-12-13 16:06:22.475877 BF_SWITCHD DEBUG - 3
+2024-12-13 16:06:22.475896 BF_SWITCHD DEBUG - ]
+2024-12-13 16:06:22.475963 BF_SWITCHD DEBUG -   diag:
+2024-12-13 16:06:22.475994 BF_SWITCHD DEBUG -   accton diag:
+2024-12-13 16:06:22.476014 BF_SWITCHD DEBUG -   Agent[0]: /SDE/bf-sde-9.13.1/install/lib/libpltfm_mgr.so
+2024-12-13 16:06:22.498746 BF_SWITCHD DEBUG - bf_switch: Operational mode set to default: MODEL
+Starting PD-API RPC server on port 9090
+2024-12-13 16:06:22.543630 BF_SWITCHD DEBUG - bf_switchd: drivers initialized
+2024-12-13 16:06:22.543763 BF_SWITCHD DEBUG - bf_switchd: initializing dru_sim service
+2024-12-13 16:06:22.546004 BF_SWITCHD DEBUG - bf_switchd: library libdru_sim.so loaded
+INFO: DRU sim MTI initialized successfully
+dru_sim: client socket created
+dru_sim: connected on port 8001
+dru_sim: listen socket created
+dru_sim: bind done on port 8002, listening...
+dru_sim: waiting for incoming connections...
+dru_sim: connection accepted on port 8002
+dru_sim: DRU simulator running
+Setting core_pll_ctrl0=cd44cbfe
+client_loop: send disconnect: Connection reset by peer
+                                                                                                                                                       ✗
+
+  13/12/2024   16:07.20   /home/mobaxterm 
+                                                                                                                                                       ✗
+
+  13/12/2024   16:07.24   /home/mobaxterm 
+                                                                                                                                                       ✗
+
+  13/12/2024   16:07.24   /home/mobaxterm 
+                                                                                                                                                       ✗
+
+  13/12/2024   16:07.24   /home/mobaxterm  ssh -p 9891 tveggala@1                                                                              27.0.0.1
+tveggala@127.0.0.1's password:
+Welcome to Ubuntu 20.04.6 LTS (GNU/Linux 5.15.0-126-generic x86_64)
+
+ * Documentation:  https://help.ubuntu.com
+ * Management:     https://landscape.canonical.com
+ * Support:        https://ubuntu.com/advantage
+
+ * Introducing Expanded Security Maintenance for Applications.
+   Receive updates to over 25,000 software packages with your
+   Ubuntu Pro subscription. Free for personal use.
+
+     https://ubuntu.com/pro
+
+Expanded Security Maintenance for Applications is not enabled.
+
+0 updates can be applied immediately.
+
+Enable ESM Apps to receive additional future security updates.
+See https://ubuntu.com/esm or run: sudo pro status
+
+
+The list of available updates is more than a week old.
+To check for new updates run: sudo apt update
+New release '22.04.5 LTS' available.
+Run 'do-release-upgrade' to upgrade to it.
+
+Your Hardware Enablement Stack (HWE) is supported until April 2025.
+Last login: Fri Dec 13 16:08:21 2024 from 10.0.2.2
+tveggala@tveggala:~$
+tveggala@tveggala:~$
+tveggala@tveggala:~$
+tveggala@tveggala:~$
+tveggala@tveggala:~$
+tveggala@tveggala:~$ sudo -i
+[sudo] password for tveggala:
+root@tveggala:~#
+root@tveggala:~#
+root@tveggala:~# cd /SDE/bf-sde-9.13.1/
+root@tveggala:/SDE/bf-sde-9.13.1# . /SDE/bf-sde-9.13.1/tools/set_sde.bash
+Using bf-sde-9.13.1 in /SDE/bf-sde-9.13.1
+root@tveggala:/SDE/bf-sde-9.13.1#
+root@tveggala:/SDE/bf-sde-9.13.1#
+root@tveggala:/SDE/bf-sde-9.13.1#
+root@tveggala:/SDE/bf-sde-9.13.1# ./run_switchd.sh -p tna_fsm_dpi
+Using SDE /SDE/bf-sde-9.13.1
+Using SDE_INSTALL /SDE/bf-sde-9.13.1/install
+Setting up DMA Memory Pool
+Using TARGET_CONFIG_FILE /SDE/bf-sde-9.13.1/install/share/p4/targets/tofino/tna_fsm_dpi.conf
+Using SDE_DEPENDENCIES /SDE/bf-sde-9.13.1/install
+Using PATH /SDE/bf-sde-9.13.1/install/bin:/SDE/bf-sde-9.13.1/install/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/snap/bin
+Using LD_LIBRARY_PATH /SDE/bf-sde-9.13.1/install/lib:/SDE/bf-sde-9.13.1/install/lib::/usr/local/lib
+2024-12-13 16:11:09.891425 BF_SWITCHD DEBUG - bf_switchd: system services initialized
+2024-12-13 16:11:09.892000 BF_SWITCHD DEBUG - bf_switchd: loading conf_file /SDE/bf-sde-9.13.1/install/share/p4/targets/tofino/tna_fsm_dpi.conf...
+2024-12-13 16:11:09.892055 BF_SWITCHD DEBUG - bf_switchd: processing device configuration...
+2024-12-13 16:11:09.892098 BF_SWITCHD DEBUG - Configuration for dev_id 0
+2024-12-13 16:11:09.892112 BF_SWITCHD DEBUG -   Family        : tofino
+2024-12-13 16:11:09.892123 BF_SWITCHD DEBUG -   pci_sysfs_str : /sys/devices/pci0000:00/0000:00:03.0/0000:05:00.0
+2024-12-13 16:11:09.892133 BF_SWITCHD DEBUG -   pci_int_mode  : 0
+2024-12-13 16:11:09.892146 BF_SWITCHD DEBUG -   sds_fw_path   : share/tofino_sds_fw/avago/firmware
+2024-12-13 16:11:09.892165 BF_SWITCHD DEBUG - bf_switchd: processing P4 configuration...
+2024-12-13 16:11:09.893589 BF_SWITCHD DEBUG - P4 profile for dev_id 0
+2024-12-13 16:11:09.893682 BF_SWITCHD DEBUG - num P4 programs 1
+2024-12-13 16:11:09.893697 BF_SWITCHD DEBUG -   p4_name: tna_fsm_dpi
+2024-12-13 16:11:09.893709 BF_SWITCHD DEBUG -   p4_pipeline_name: pipe
+2024-12-13 16:11:09.893719 BF_SWITCHD DEBUG -     libpd:
+2024-12-13 16:11:09.893731 BF_SWITCHD DEBUG -     libpdthrift:
+2024-12-13 16:11:09.893743 BF_SWITCHD DEBUG -     context: /SDE/bf-sde-9.13.1/install/share/tofinopd/tna_fsm_dpi/pipe/context.json
+2024-12-13 16:11:09.893754 BF_SWITCHD DEBUG -     config: /SDE/bf-sde-9.13.1/install/share/tofinopd/tna_fsm_dpi/pipe/tofino.bin
+2024-12-13 16:11:09.893765 BF_SWITCHD DEBUG -   Pipes in scope [
+2024-12-13 16:11:09.893776 BF_SWITCHD DEBUG - 0
+2024-12-13 16:11:09.893787 BF_SWITCHD DEBUG - 1
+2024-12-13 16:11:09.893798 BF_SWITCHD DEBUG - 2
+2024-12-13 16:11:09.893809 BF_SWITCHD DEBUG - 3
+2024-12-13 16:11:09.893819 BF_SWITCHD DEBUG - ]
+2024-12-13 16:11:09.893830 BF_SWITCHD DEBUG -   diag:
+2024-12-13 16:11:09.893841 BF_SWITCHD DEBUG -   accton diag:
+2024-12-13 16:11:09.893852 BF_SWITCHD DEBUG -   Agent[0]: /SDE/bf-sde-9.13.1/install/lib/libpltfm_mgr.so
+2024-12-13 16:11:09.907744 BF_SWITCHD DEBUG - bf_switch: Operational mode set to default: MODEL
+Starting PD-API RPC server on port 9090
+2024-12-13 16:11:09.931262 BF_SWITCHD DEBUG - bf_switchd: drivers initialized
+2024-12-13 16:11:09.931323 BF_SWITCHD DEBUG - bf_switchd: initializing dru_sim service
+2024-12-13 16:11:09.932424 BF_SWITCHD DEBUG - bf_switchd: library libdru_sim.so loaded
+INFO: DRU sim MTI initialized successfully
+dru_sim: client socket created
+dru_sim: connected on port 8001
+dru_sim: listen socket created
+dru_sim: bind done on port 8002, listening...
+dru_sim: waiting for incoming connections...
+dru_sim: connection accepted on port 8002
+dru_sim: DRU simulator running
+Setting core_pll_ctrl0=cd44cbfe
+\2024-12-13 16:11:34.062723 BF_SWITCHD DEBUG - bf_switchd: dev_id 0 initialized
+2024-12-13 16:11:34.062908 BF_SWITCHD DEBUG - bf_switchd: initialized 1 devices
+2024-12-13 16:11:34.063030 BF_SWITCHD DEBUG - bf_switchd: spawning cli server thread
+2024-12-13 16:11:34.063431 BF_SWITCHD DEBUG - bf_switchd: spawning driver shell
+2024-12-13 16:11:34.063770 BF_SWITCHD DEBUG - bf_switchd: server started - listening on port 9999
+
+        ********************************************
+        *      WARNING: Authorised Access Only     *
+        ********************************************
+
+
+bfshell> bfruntime gRPC server started on 0.0.0.0:50052
+bf_rt cli exited normally.
+
+bfshell>

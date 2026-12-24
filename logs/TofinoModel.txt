@@ -1,0 +1,1190 @@
+     ┌────────────────────────────────────────────────────────────────────┐
+     │                • MobaXterm Personal Edition v24.2 •                │
+     │              (X server, SSH client and network tools)              │
+     │                                                                    │
+     │ ⮞ Your computer drives are accessible through the /drives path     │
+     │ ⮞ Your DISPLAY is set to 10.227.110.171:0.0                        │
+     │ ⮞ When using SSH, your remote DISPLAY is automatically forwarded   │
+     │ ⮞ Your HOME folder is not persistent: it will be erased on restart │
+     │ ⮞ Each command status is specified by a special symbol (✓ or ✗)    │
+     │                                                                    │
+     │ • Important:                                                       │
+     │ This is MobaXterm Personal Edition. The Professional edition       │
+     │ allows you to customize MobaXterm for your company: you can add    │
+     │ your own logo, your parameters, your welcome message and generate  │
+     │ either an MSI installation package or a portable executable.       │
+     │ We can also modify MobaXterm or develop the plugins you need.      │
+     │ For more information: https://mobaxterm.mobatek.net/download.html  │
+     └────────────────────────────────────────────────────────────────────┘
+
+  22/11/2024   12:36.26   /home/mobaxterm  ssh -p 9891 tveggala@127.0.0.1
+tveggala@127.0.0.1's password:
+Welcome to Ubuntu 20.04.6 LTS (GNU/Linux 5.15.0-126-generic x86_64)
+
+ * Documentation:  https://help.ubuntu.com
+ * Management:     https://landscape.canonical.com
+ * Support:        https://ubuntu.com/advantage
+
+ * Introducing Expanded Security Maintenance for Applications.
+   Receive updates to over 25,000 software packages with your
+   Ubuntu Pro subscription. Free for personal use.
+
+     https://ubuntu.com/pro
+
+Expanded Security Maintenance for Applications is not enabled.
+
+0 updates can be applied immediately.
+
+Enable ESM Apps to receive additional future security updates.
+See https://ubuntu.com/esm or run: sudo pro status
+
+
+Last login: Fri Nov 22 12:21:59 2024 from 10.0.2.2
+tveggala@tveggala:~$ sudo -i
+[sudo] password for tveggala:
+root@tveggala:~# cd /SDE/
+root@tveggala:/SDE# ls
+bf-sde-9.13.1  bf-sde-9.13.1.tgz
+root@tveggala:/SDE# cd bf-sde-9.13.1/
+root@tveggala:/SDE/bf-sde-9.13.1# ls
+bf-sde-9.13.1.manifest  CMakeCache.txt  config.h        ica-tools   logs                        packages  run_bfshell.sh   run_tofino_model.sh
+build                   CMakeFiles      extract_all.sh  install     p4runtime_update_config.py  pkgsrc    run_p4_tests.sh  ThirdPartyNotice.txt
+cmake                   CMakeLists.txt  ica-101-labs    install.sh  p4studio                    README    run_switchd.sh   tools
+root@tveggala:/SDE/bf-sde-9.13.1# . /SDE/bf-sde-9.13.1/tools/set_sde.bash
+Using bf-sde-9.13.1 in /SDE/bf-sde-9.13.1
+root@tveggala:/SDE/bf-sde-9.13.1#
+root@tveggala:/SDE/bf-sde-9.13.1#
+root@tveggala:/SDE/bf-sde-9.13.1#  ./run_tofino_model.sh -p simple_l3
+Using SDE /SDE/bf-sde-9.13.1
+Using SDE_INSTALL /SDE/bf-sde-9.13.1/install
+Model using test directory:
+Model using port info file: None
+Using SDE_DEPENDENCIES /SDE/bf-sde-9.13.1/install
+Using PATH /SDE/bf-sde-9.13.1/install/bin:/SDE/bf-sde-9.13.1/install/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/snap/bin
+Using LD_LIBRARY_PATH /SDE/bf-sde-9.13.1/install/lib:/SDE/bf-sde-9.13.1/install/lib::/usr/local/lib
+ PRIVS: Eff=0x00000000 Perm=0x00002006 Inh=0x00000000
+Performing preliminary checks on config file
+Opening p4 target config file '/SDE/bf-sde-9.13.1/install/share/p4/targets/tofino/simple_l3.conf' ...
+Loaded p4 target config file
+ Package size 1
+ No of Chips is 1
+Chip part revision number is 1
+ No of Packages is 1
+Chip 0 SKU: defaulting to BFN77110
+Chip 0 SKU setting: sku 0 pipe mode 0
+Chip 0 Physical pipes enabled bitmap 0xf
+Adding interface veth0 as port 0
+bmi_port_interface_add failed for port 0.
+Adding interface veth2 as port 1
+bmi_port_interface_add failed for port 1.
+Adding interface veth4 as port 2
+Adding interface veth6 as port 3
+Adding interface veth8 as port 4
+Adding interface veth10 as port 5
+Adding interface veth12 as port 6
+Adding interface veth14 as port 7
+Adding interface veth16 as port 8
+Adding interface veth18 as port 9
+Adding interface veth20 as port 10
+Adding interface veth22 as port 11
+Adding interface veth24 as port 12
+Adding interface veth26 as port 13
+Adding interface veth28 as port 14
+Adding interface veth30 as port 15
+Adding interface veth32 as port 16
+Adding interface veth250 as port 64
+Simulation target: Asic Model
+Using TCP port range: 8001-8004
+Listen socket created
+bind done on port 8001. Listening..
+Waiting for incoming connections...
+CLI listening on port 8000
+if
+root@tveggala:/SDE/bf-sde-9.13.1# ifconfig
+enp0s3: flags=4163<UP,BROADCAST,RUNNING,MULTICAST>  mtu 1500
+        inet 10.0.2.15  netmask 255.255.255.0  broadcast 10.0.2.255
+        inet6 fe80::acda:6ff8:e27f:3d73  prefixlen 64  scopeid 0x20<link>
+        ether 08:00:27:fa:f1:7e  txqueuelen 1000  (Ethernet)
+        RX packets 3726  bytes 355725 (355.7 KB)
+        RX errors 0  dropped 0  overruns 0  frame 0
+        TX packets 2366  bytes 261666 (261.6 KB)
+        TX errors 0  dropped 0 overruns 0  carrier 0  collisions 0
+
+lo: flags=73<UP,LOOPBACK,RUNNING>  mtu 65536
+        inet 127.0.0.1  netmask 255.0.0.0
+        inet6 ::1  prefixlen 128  scopeid 0x10<host>
+        loop  txqueuelen 1000  (Local Loopback)
+        RX packets 474  bytes 39515 (39.5 KB)
+        RX errors 0  dropped 0  overruns 0  frame 0
+        TX packets 474  bytes 39515 (39.5 KB)
+        TX errors 0  dropped 0 overruns 0  carrier 0  collisions 0
+
+veth4: flags=4163<UP,BROADCAST,RUNNING,MULTICAST>  mtu 10240
+        ether 82:95:99:93:9b:11  txqueuelen 1000  (Ethernet)
+        RX packets 1  bytes 90 (90.0 B)
+        RX errors 0  dropped 0  overruns 0  frame 0
+        TX packets 1  bytes 90 (90.0 B)
+        TX errors 0  dropped 0 overruns 0  carrier 0  collisions 0
+
+veth5: flags=4163<UP,BROADCAST,RUNNING,MULTICAST>  mtu 10240
+        ether 66:c1:7d:e4:36:8c  txqueuelen 1000  (Ethernet)
+        RX packets 1  bytes 90 (90.0 B)
+        RX errors 0  dropped 0  overruns 0  frame 0
+        TX packets 1  bytes 90 (90.0 B)
+        TX errors 0  dropped 0 overruns 0  carrier 0  collisions 0
+
+veth6: flags=4163<UP,BROADCAST,RUNNING,MULTICAST>  mtu 10240
+        ether ba:0c:55:60:63:35  txqueuelen 1000  (Ethernet)
+        RX packets 1  bytes 90 (90.0 B)
+        RX errors 0  dropped 0  overruns 0  frame 0
+        TX packets 1  bytes 90 (90.0 B)
+        TX errors 0  dropped 0 overruns 0  carrier 0  collisions 0
+
+veth7: flags=4163<UP,BROADCAST,RUNNING,MULTICAST>  mtu 10240
+        ether 46:80:27:78:66:76  txqueuelen 1000  (Ethernet)
+        RX packets 1  bytes 90 (90.0 B)
+        RX errors 0  dropped 0  overruns 0  frame 0
+        TX packets 1  bytes 90 (90.0 B)
+        TX errors 0  dropped 0 overruns 0  carrier 0  collisions 0
+
+veth8: flags=4163<UP,BROADCAST,RUNNING,MULTICAST>  mtu 10240
+        ether 8e:38:1f:19:b8:50  txqueuelen 1000  (Ethernet)
+        RX packets 1  bytes 90 (90.0 B)
+        RX errors 0  dropped 0  overruns 0  frame 0
+        TX packets 1  bytes 90 (90.0 B)
+        TX errors 0  dropped 0 overruns 0  carrier 0  collisions 0
+
+veth9: flags=4163<UP,BROADCAST,RUNNING,MULTICAST>  mtu 10240
+        ether 52:60:d2:d1:0d:4c  txqueuelen 1000  (Ethernet)
+        RX packets 1  bytes 90 (90.0 B)
+        RX errors 0  dropped 0  overruns 0  frame 0
+        TX packets 1  bytes 90 (90.0 B)
+        TX errors 0  dropped 0 overruns 0  carrier 0  collisions 0
+
+veth10: flags=4163<UP,BROADCAST,RUNNING,MULTICAST>  mtu 10240
+        ether c2:1d:e5:6c:19:cf  txqueuelen 1000  (Ethernet)
+        RX packets 2  bytes 176 (176.0 B)
+        RX errors 0  dropped 0  overruns 0  frame 0
+        TX packets 1  bytes 90 (90.0 B)
+        TX errors 0  dropped 0 overruns 0  carrier 0  collisions 0
+
+veth11: flags=4163<UP,BROADCAST,RUNNING,MULTICAST>  mtu 10240
+        ether 9e:d5:b7:e0:66:ff  txqueuelen 1000  (Ethernet)
+        RX packets 1  bytes 90 (90.0 B)
+        RX errors 0  dropped 0  overruns 0  frame 0
+        TX packets 2  bytes 176 (176.0 B)
+        TX errors 0  dropped 0 overruns 0  carrier 0  collisions 0
+
+veth12: flags=4163<UP,BROADCAST,RUNNING,MULTICAST>  mtu 10240
+        ether 4e:a0:2a:a3:c6:8a  txqueuelen 1000  (Ethernet)
+        RX packets 1  bytes 90 (90.0 B)
+        RX errors 0  dropped 0  overruns 0  frame 0
+        TX packets 1  bytes 90 (90.0 B)
+        TX errors 0  dropped 0 overruns 0  carrier 0  collisions 0
+
+veth13: flags=4163<UP,BROADCAST,RUNNING,MULTICAST>  mtu 10240
+        ether ea:52:64:fe:09:81  txqueuelen 1000  (Ethernet)
+        RX packets 1  bytes 90 (90.0 B)
+        RX errors 0  dropped 0  overruns 0  frame 0
+        TX packets 1  bytes 90 (90.0 B)
+        TX errors 0  dropped 0 overruns 0  carrier 0  collisions 0
+
+veth14: flags=4163<UP,BROADCAST,RUNNING,MULTICAST>  mtu 10240
+        ether 06:ee:70:04:ee:fc  txqueuelen 1000  (Ethernet)
+        RX packets 1  bytes 90 (90.0 B)
+        RX errors 0  dropped 0  overruns 0  frame 0
+        TX packets 1  bytes 90 (90.0 B)
+        TX errors 0  dropped 0 overruns 0  carrier 0  collisions 0
+
+veth15: flags=4163<UP,BROADCAST,RUNNING,MULTICAST>  mtu 10240
+        ether 2e:a8:c1:bc:cc:e6  txqueuelen 1000  (Ethernet)
+        RX packets 1  bytes 90 (90.0 B)
+        RX errors 0  dropped 0  overruns 0  frame 0
+        TX packets 1  bytes 90 (90.0 B)
+        TX errors 0  dropped 0 overruns 0  carrier 0  collisions 0
+
+veth16: flags=4163<UP,BROADCAST,RUNNING,MULTICAST>  mtu 10240
+        ether 16:5b:d1:76:93:d6  txqueuelen 1000  (Ethernet)
+        RX packets 2  bytes 176 (176.0 B)
+        RX errors 0  dropped 0  overruns 0  frame 0
+        TX packets 2  bytes 176 (176.0 B)
+        TX errors 0  dropped 0 overruns 0  carrier 0  collisions 0
+
+veth17: flags=4163<UP,BROADCAST,RUNNING,MULTICAST>  mtu 10240
+        ether e2:01:ae:c7:5c:99  txqueuelen 1000  (Ethernet)
+        RX packets 2  bytes 176 (176.0 B)
+        RX errors 0  dropped 0  overruns 0  frame 0
+        TX packets 2  bytes 176 (176.0 B)
+        TX errors 0  dropped 0 overruns 0  carrier 0  collisions 0
+
+veth18: flags=4163<UP,BROADCAST,RUNNING,MULTICAST>  mtu 10240
+        ether da:98:3f:d2:dc:b0  txqueuelen 1000  (Ethernet)
+        RX packets 1  bytes 90 (90.0 B)
+        RX errors 0  dropped 0  overruns 0  frame 0
+        TX packets 1  bytes 90 (90.0 B)
+        TX errors 0  dropped 0 overruns 0  carrier 0  collisions 0
+
+veth19: flags=4163<UP,BROADCAST,RUNNING,MULTICAST>  mtu 10240
+        ether b2:70:77:f2:dc:0d  txqueuelen 1000  (Ethernet)
+        RX packets 1  bytes 90 (90.0 B)
+        RX errors 0  dropped 0  overruns 0  frame 0
+        TX packets 1  bytes 90 (90.0 B)
+        TX errors 0  dropped 0 overruns 0  carrier 0  collisions 0
+
+veth20: flags=4163<UP,BROADCAST,RUNNING,MULTICAST>  mtu 10240
+        ether da:fd:64:6f:60:f6  txqueuelen 1000  (Ethernet)
+        RX packets 1  bytes 90 (90.0 B)
+        RX errors 0  dropped 0  overruns 0  frame 0
+        TX packets 1  bytes 90 (90.0 B)
+        TX errors 0  dropped 0 overruns 0  carrier 0  collisions 0
+
+veth21: flags=4163<UP,BROADCAST,RUNNING,MULTICAST>  mtu 10240
+        ether 82:e3:f1:04:3b:dc  txqueuelen 1000  (Ethernet)
+        RX packets 1  bytes 90 (90.0 B)
+        RX errors 0  dropped 0  overruns 0  frame 0
+        TX packets 1  bytes 90 (90.0 B)
+        TX errors 0  dropped 0 overruns 0  carrier 0  collisions 0
+
+veth22: flags=4163<UP,BROADCAST,RUNNING,MULTICAST>  mtu 10240
+        ether 3e:de:9a:71:94:c2  txqueuelen 1000  (Ethernet)
+        RX packets 1  bytes 90 (90.0 B)
+        RX errors 0  dropped 0  overruns 0  frame 0
+        TX packets 1  bytes 90 (90.0 B)
+        TX errors 0  dropped 0 overruns 0  carrier 0  collisions 0
+
+veth23: flags=4163<UP,BROADCAST,RUNNING,MULTICAST>  mtu 10240
+        ether 92:c4:b5:fb:bb:41  txqueuelen 1000  (Ethernet)
+        RX packets 1  bytes 90 (90.0 B)
+        RX errors 0  dropped 0  overruns 0  frame 0
+        TX packets 1  bytes 90 (90.0 B)
+        TX errors 0  dropped 0 overruns 0  carrier 0  collisions 0
+
+veth24: flags=4163<UP,BROADCAST,RUNNING,MULTICAST>  mtu 10240
+        ether 8e:cf:54:60:27:87  txqueuelen 1000  (Ethernet)
+        RX packets 1  bytes 90 (90.0 B)
+        RX errors 0  dropped 0  overruns 0  frame 0
+        TX packets 1  bytes 90 (90.0 B)
+        TX errors 0  dropped 0 overruns 0  carrier 0  collisions 0
+
+veth25: flags=4163<UP,BROADCAST,RUNNING,MULTICAST>  mtu 10240
+        ether b6:fb:5a:e7:dc:2d  txqueuelen 1000  (Ethernet)
+        RX packets 1  bytes 90 (90.0 B)
+        RX errors 0  dropped 0  overruns 0  frame 0
+        TX packets 1  bytes 90 (90.0 B)
+        TX errors 0  dropped 0 overruns 0  carrier 0  collisions 0
+
+veth26: flags=4163<UP,BROADCAST,RUNNING,MULTICAST>  mtu 10240
+        ether 56:f7:89:1b:26:da  txqueuelen 1000  (Ethernet)
+        RX packets 1  bytes 90 (90.0 B)
+        RX errors 0  dropped 0  overruns 0  frame 0
+        TX packets 1  bytes 90 (90.0 B)
+        TX errors 0  dropped 0 overruns 0  carrier 0  collisions 0
+
+veth27: flags=4163<UP,BROADCAST,RUNNING,MULTICAST>  mtu 10240
+        ether e2:b6:7b:a5:bf:ec  txqueuelen 1000  (Ethernet)
+        RX packets 1  bytes 90 (90.0 B)
+        RX errors 0  dropped 0  overruns 0  frame 0
+        TX packets 1  bytes 90 (90.0 B)
+        TX errors 0  dropped 0 overruns 0  carrier 0  collisions 0
+
+veth28: flags=4163<UP,BROADCAST,RUNNING,MULTICAST>  mtu 10240
+        ether ba:b7:f0:ed:ee:f6  txqueuelen 1000  (Ethernet)
+        RX packets 1  bytes 90 (90.0 B)
+        RX errors 0  dropped 0  overruns 0  frame 0
+        TX packets 1  bytes 90 (90.0 B)
+        TX errors 0  dropped 0 overruns 0  carrier 0  collisions 0
+
+veth29: flags=4163<UP,BROADCAST,RUNNING,MULTICAST>  mtu 10240
+        ether d6:6b:d4:58:04:ef  txqueuelen 1000  (Ethernet)
+        RX packets 1  bytes 90 (90.0 B)
+        RX errors 0  dropped 0  overruns 0  frame 0
+        TX packets 1  bytes 90 (90.0 B)
+        TX errors 0  dropped 0 overruns 0  carrier 0  collisions 0
+
+veth30: flags=4163<UP,BROADCAST,RUNNING,MULTICAST>  mtu 10240
+        ether 7a:d4:f1:8b:d2:2c  txqueuelen 1000  (Ethernet)
+        RX packets 1  bytes 90 (90.0 B)
+        RX errors 0  dropped 0  overruns 0  frame 0
+        TX packets 1  bytes 90 (90.0 B)
+        TX errors 0  dropped 0 overruns 0  carrier 0  collisions 0
+
+veth31: flags=4163<UP,BROADCAST,RUNNING,MULTICAST>  mtu 10240
+        ether 7e:8c:d2:2d:47:97  txqueuelen 1000  (Ethernet)
+        RX packets 1  bytes 90 (90.0 B)
+        RX errors 0  dropped 0  overruns 0  frame 0
+        TX packets 1  bytes 90 (90.0 B)
+        TX errors 0  dropped 0 overruns 0  carrier 0  collisions 0
+
+veth32: flags=4163<UP,BROADCAST,RUNNING,MULTICAST>  mtu 10240
+        ether fa:2b:df:ab:c5:95  txqueuelen 1000  (Ethernet)
+        RX packets 2  bytes 180 (180.0 B)
+        RX errors 0  dropped 0  overruns 0  frame 0
+        TX packets 1  bytes 90 (90.0 B)
+        TX errors 0  dropped 0 overruns 0  carrier 0  collisions 0
+
+veth33: flags=4163<UP,BROADCAST,RUNNING,MULTICAST>  mtu 10240
+        ether 72:db:3b:d6:36:31  txqueuelen 1000  (Ethernet)
+        RX packets 1  bytes 90 (90.0 B)
+        RX errors 0  dropped 0  overruns 0  frame 0
+        TX packets 2  bytes 180 (180.0 B)
+        TX errors 0  dropped 0 overruns 0  carrier 0  collisions 0
+
+veth34: flags=4163<UP,BROADCAST,RUNNING,MULTICAST>  mtu 10240
+        ether fa:db:fb:b4:67:79  txqueuelen 1000  (Ethernet)
+        RX packets 1  bytes 90 (90.0 B)
+        RX errors 0  dropped 0  overruns 0  frame 0
+        TX packets 1  bytes 90 (90.0 B)
+        TX errors 0  dropped 0 overruns 0  carrier 0  collisions 0
+
+veth35: flags=4163<UP,BROADCAST,RUNNING,MULTICAST>  mtu 10240
+        ether 76:3a:9f:4c:ec:b4  txqueuelen 1000  (Ethernet)
+        RX packets 1  bytes 90 (90.0 B)
+        RX errors 0  dropped 0  overruns 0  frame 0
+        TX packets 1  bytes 90 (90.0 B)
+        TX errors 0  dropped 0 overruns 0  carrier 0  collisions 0
+
+veth36: flags=4163<UP,BROADCAST,RUNNING,MULTICAST>  mtu 10240
+        ether 82:3e:2d:6f:4b:35  txqueuelen 1000  (Ethernet)
+        RX packets 1  bytes 90 (90.0 B)
+        RX errors 0  dropped 0  overruns 0  frame 0
+        TX packets 1  bytes 90 (90.0 B)
+        TX errors 0  dropped 0 overruns 0  carrier 0  collisions 0
+
+veth37: flags=4163<UP,BROADCAST,RUNNING,MULTICAST>  mtu 10240
+        ether c6:76:c5:6f:af:bf  txqueuelen 1000  (Ethernet)
+        RX packets 1  bytes 90 (90.0 B)
+        RX errors 0  dropped 0  overruns 0  frame 0
+        TX packets 1  bytes 90 (90.0 B)
+        TX errors 0  dropped 0 overruns 0  carrier 0  collisions 0
+
+veth38: flags=4163<UP,BROADCAST,RUNNING,MULTICAST>  mtu 10240
+        ether aa:3a:19:b1:8a:33  txqueuelen 1000  (Ethernet)
+        RX packets 1  bytes 90 (90.0 B)
+        RX errors 0  dropped 0  overruns 0  frame 0
+        TX packets 2  bytes 180 (180.0 B)
+        TX errors 0  dropped 0 overruns 0  carrier 0  collisions 0
+
+veth39: flags=4163<UP,BROADCAST,RUNNING,MULTICAST>  mtu 10240
+        ether b6:d9:e0:8e:af:a8  txqueuelen 1000  (Ethernet)
+        RX packets 2  bytes 180 (180.0 B)
+        RX errors 0  dropped 0  overruns 0  frame 0
+        TX packets 1  bytes 90 (90.0 B)
+        TX errors 0  dropped 0 overruns 0  carrier 0  collisions 0
+
+veth40: flags=4163<UP,BROADCAST,RUNNING,MULTICAST>  mtu 10240
+        ether 3e:7d:65:a6:d2:59  txqueuelen 1000  (Ethernet)
+        RX packets 2  bytes 176 (176.0 B)
+        RX errors 0  dropped 0  overruns 0  frame 0
+        TX packets 1  bytes 90 (90.0 B)
+        TX errors 0  dropped 0 overruns 0  carrier 0  collisions 0
+
+veth41: flags=4163<UP,BROADCAST,RUNNING,MULTICAST>  mtu 10240
+        ether be:d5:be:9b:b6:80  txqueuelen 1000  (Ethernet)
+        RX packets 1  bytes 90 (90.0 B)
+        RX errors 0  dropped 0  overruns 0  frame 0
+        TX packets 2  bytes 176 (176.0 B)
+        TX errors 0  dropped 0 overruns 0  carrier 0  collisions 0
+
+veth42: flags=4163<UP,BROADCAST,RUNNING,MULTICAST>  mtu 10240
+        ether 7a:b0:66:8f:73:1b  txqueuelen 1000  (Ethernet)
+        RX packets 1  bytes 90 (90.0 B)
+        RX errors 0  dropped 0  overruns 0  frame 0
+        TX packets 1  bytes 90 (90.0 B)
+        TX errors 0  dropped 0 overruns 0  carrier 0  collisions 0
+
+veth43: flags=4163<UP,BROADCAST,RUNNING,MULTICAST>  mtu 10240
+        ether 6e:89:1f:3e:34:a5  txqueuelen 1000  (Ethernet)
+        RX packets 1  bytes 90 (90.0 B)
+        RX errors 0  dropped 0  overruns 0  frame 0
+        TX packets 1  bytes 90 (90.0 B)
+        TX errors 0  dropped 0 overruns 0  carrier 0  collisions 0
+
+veth44: flags=4163<UP,BROADCAST,RUNNING,MULTICAST>  mtu 10240
+        ether 1a:b4:02:92:ed:e6  txqueuelen 1000  (Ethernet)
+        RX packets 1  bytes 90 (90.0 B)
+        RX errors 0  dropped 0  overruns 0  frame 0
+        TX packets 2  bytes 176 (176.0 B)
+        TX errors 0  dropped 0 overruns 0  carrier 0  collisions 0
+
+veth45: flags=4163<UP,BROADCAST,RUNNING,MULTICAST>  mtu 10240
+        ether 5e:6b:da:4f:55:cc  txqueuelen 1000  (Ethernet)
+        RX packets 2  bytes 176 (176.0 B)
+        RX errors 0  dropped 0  overruns 0  frame 0
+        TX packets 1  bytes 90 (90.0 B)
+        TX errors 0  dropped 0 overruns 0  carrier 0  collisions 0
+
+veth46: flags=4163<UP,BROADCAST,RUNNING,MULTICAST>  mtu 10240
+        ether da:52:c8:b8:52:f0  txqueuelen 1000  (Ethernet)
+        RX packets 1  bytes 90 (90.0 B)
+        RX errors 0  dropped 0  overruns 0  frame 0
+        TX packets 1  bytes 90 (90.0 B)
+        TX errors 0  dropped 0 overruns 0  carrier 0  collisions 0
+
+veth47: flags=4163<UP,BROADCAST,RUNNING,MULTICAST>  mtu 10240
+        ether 26:43:2e:cf:20:2d  txqueuelen 1000  (Ethernet)
+        RX packets 1  bytes 90 (90.0 B)
+        RX errors 0  dropped 0  overruns 0  frame 0
+        TX packets 1  bytes 90 (90.0 B)
+        TX errors 0  dropped 0 overruns 0  carrier 0  collisions 0
+
+veth48: flags=4163<UP,BROADCAST,RUNNING,MULTICAST>  mtu 10240
+        ether 0a:b7:3c:8e:f4:ce  txqueuelen 1000  (Ethernet)
+        RX packets 2  bytes 180 (180.0 B)
+        RX errors 0  dropped 0  overruns 0  frame 0
+        TX packets 2  bytes 176 (176.0 B)
+        TX errors 0  dropped 0 overruns 0  carrier 0  collisions 0
+
+veth49: flags=4163<UP,BROADCAST,RUNNING,MULTICAST>  mtu 10240
+        ether 06:b2:f7:79:71:1d  txqueuelen 1000  (Ethernet)
+        RX packets 2  bytes 176 (176.0 B)
+        RX errors 0  dropped 0  overruns 0  frame 0
+        TX packets 2  bytes 180 (180.0 B)
+        TX errors 0  dropped 0 overruns 0  carrier 0  collisions 0
+
+veth50: flags=4163<UP,BROADCAST,RUNNING,MULTICAST>  mtu 10240
+        ether a6:9e:44:ae:91:93  txqueuelen 1000  (Ethernet)
+        RX packets 1  bytes 90 (90.0 B)
+        RX errors 0  dropped 0  overruns 0  frame 0
+        TX packets 1  bytes 90 (90.0 B)
+        TX errors 0  dropped 0 overruns 0  carrier 0  collisions 0
+
+veth51: flags=4163<UP,BROADCAST,RUNNING,MULTICAST>  mtu 10240
+        ether d2:d0:e9:7a:4c:23  txqueuelen 1000  (Ethernet)
+        RX packets 1  bytes 90 (90.0 B)
+        RX errors 0  dropped 0  overruns 0  frame 0
+        TX packets 1  bytes 90 (90.0 B)
+        TX errors 0  dropped 0 overruns 0  carrier 0  collisions 0
+
+veth52: flags=4163<UP,BROADCAST,RUNNING,MULTICAST>  mtu 10240
+        ether e2:81:8b:63:c4:44  txqueuelen 1000  (Ethernet)
+        RX packets 1  bytes 90 (90.0 B)
+        RX errors 0  dropped 0  overruns 0  frame 0
+        TX packets 1  bytes 90 (90.0 B)
+        TX errors 0  dropped 0 overruns 0  carrier 0  collisions 0
+
+veth53: flags=4163<UP,BROADCAST,RUNNING,MULTICAST>  mtu 10240
+        ether 7e:b0:29:8a:1d:45  txqueuelen 1000  (Ethernet)
+        RX packets 1  bytes 90 (90.0 B)
+        RX errors 0  dropped 0  overruns 0  frame 0
+        TX packets 1  bytes 90 (90.0 B)
+        TX errors 0  dropped 0 overruns 0  carrier 0  collisions 0
+
+veth54: flags=4163<UP,BROADCAST,RUNNING,MULTICAST>  mtu 10240
+        ether 9e:2a:c3:b2:b4:6f  txqueuelen 1000  (Ethernet)
+        RX packets 1  bytes 90 (90.0 B)
+        RX errors 0  dropped 0  overruns 0  frame 0
+        TX packets 1  bytes 90 (90.0 B)
+        TX errors 0  dropped 0 overruns 0  carrier 0  collisions 0
+
+veth55: flags=4163<UP,BROADCAST,RUNNING,MULTICAST>  mtu 10240
+        ether 2a:37:58:41:d6:fb  txqueuelen 1000  (Ethernet)
+        RX packets 1  bytes 90 (90.0 B)
+        RX errors 0  dropped 0  overruns 0  frame 0
+        TX packets 1  bytes 90 (90.0 B)
+        TX errors 0  dropped 0 overruns 0  carrier 0  collisions 0
+
+veth56: flags=4163<UP,BROADCAST,RUNNING,MULTICAST>  mtu 10240
+        ether f2:93:a9:0c:63:d5  txqueuelen 1000  (Ethernet)
+        RX packets 1  bytes 90 (90.0 B)
+        RX errors 0  dropped 0  overruns 0  frame 0
+        TX packets 1  bytes 90 (90.0 B)
+        TX errors 0  dropped 0 overruns 0  carrier 0  collisions 0
+
+veth57: flags=4163<UP,BROADCAST,RUNNING,MULTICAST>  mtu 10240
+        ether 1a:af:3c:15:20:91  txqueuelen 1000  (Ethernet)
+        RX packets 1  bytes 90 (90.0 B)
+        RX errors 0  dropped 0  overruns 0  frame 0
+        TX packets 1  bytes 90 (90.0 B)
+        TX errors 0  dropped 0 overruns 0  carrier 0  collisions 0
+
+veth58: flags=4163<UP,BROADCAST,RUNNING,MULTICAST>  mtu 10240
+        ether a6:ea:ea:16:ba:0f  txqueuelen 1000  (Ethernet)
+        RX packets 1  bytes 90 (90.0 B)
+        RX errors 0  dropped 0  overruns 0  frame 0
+        TX packets 1  bytes 90 (90.0 B)
+        TX errors 0  dropped 0 overruns 0  carrier 0  collisions 0
+
+veth59: flags=4163<UP,BROADCAST,RUNNING,MULTICAST>  mtu 10240
+        ether 62:8e:0c:2e:ae:15  txqueuelen 1000  (Ethernet)
+        RX packets 1  bytes 90 (90.0 B)
+        RX errors 0  dropped 0  overruns 0  frame 0
+        TX packets 1  bytes 90 (90.0 B)
+        TX errors 0  dropped 0 overruns 0  carrier 0  collisions 0
+
+veth60: flags=4163<UP,BROADCAST,RUNNING,MULTICAST>  mtu 10240
+        ether 32:72:e8:5a:9c:37  txqueuelen 1000  (Ethernet)
+        RX packets 2  bytes 180 (180.0 B)
+        RX errors 0  dropped 0  overruns 0  frame 0
+        TX packets 1  bytes 90 (90.0 B)
+        TX errors 0  dropped 0 overruns 0  carrier 0  collisions 0
+
+veth61: flags=4163<UP,BROADCAST,RUNNING,MULTICAST>  mtu 10240
+        ether 8e:7f:07:f8:57:71  txqueuelen 1000  (Ethernet)
+        RX packets 1  bytes 90 (90.0 B)
+        RX errors 0  dropped 0  overruns 0  frame 0
+        TX packets 2  bytes 180 (180.0 B)
+        TX errors 0  dropped 0 overruns 0  carrier 0  collisions 0
+
+veth62: flags=4163<UP,BROADCAST,RUNNING,MULTICAST>  mtu 10240
+        ether 4a:93:1b:18:5f:bd  txqueuelen 1000  (Ethernet)
+        RX packets 1  bytes 90 (90.0 B)
+        RX errors 0  dropped 0  overruns 0  frame 0
+        TX packets 1  bytes 90 (90.0 B)
+        TX errors 0  dropped 0 overruns 0  carrier 0  collisions 0
+
+veth63: flags=4163<UP,BROADCAST,RUNNING,MULTICAST>  mtu 10240
+        ether e2:29:09:f2:4f:11  txqueuelen 1000  (Ethernet)
+        RX packets 1  bytes 90 (90.0 B)
+        RX errors 0  dropped 0  overruns 0  frame 0
+        TX packets 1  bytes 90 (90.0 B)
+        TX errors 0  dropped 0 overruns 0  carrier 0  collisions 0
+
+veth250: flags=4163<UP,BROADCAST,RUNNING,MULTICAST>  mtu 10240
+        ether b2:1f:85:16:22:87  txqueuelen 1000  (Ethernet)
+        RX packets 1  bytes 90 (90.0 B)
+        RX errors 0  dropped 0  overruns 0  frame 0
+        TX packets 1  bytes 90 (90.0 B)
+        TX errors 0  dropped 0 overruns 0  carrier 0  collisions 0
+
+veth251: flags=4163<UP,BROADCAST,RUNNING,MULTICAST>  mtu 10240
+        ether 52:45:dc:8c:9c:a8  txqueuelen 1000  (Ethernet)
+        RX packets 1  bytes 90 (90.0 B)
+        RX errors 0  dropped 0  overruns 0  frame 0
+        TX packets 1  bytes 90 (90.0 B)
+        TX errors 0  dropped 0 overruns 0  carrier 0  collisions 0
+
+root@tveggala:/SDE/bf-sde-9.13.1#
+root@tveggala:/SDE/bf-sde-9.13.1#
+root@tveggala:/SDE/bf-sde-9.13.1# $SDE_INSTALL/bin/veth_setup.sh
+No of Veths is 64
+Adding CPU veth
+root@tveggala:/SDE/bf-sde-9.13.1# ifconfig
+enp0s3: flags=4163<UP,BROADCAST,RUNNING,MULTICAST>  mtu 1500
+        inet 10.0.2.15  netmask 255.255.255.0  broadcast 10.0.2.255
+        inet6 fe80::acda:6ff8:e27f:3d73  prefixlen 64  scopeid 0x20<link>
+        ether 08:00:27:fa:f1:7e  txqueuelen 1000  (Ethernet)
+        RX packets 3944  bytes 372223 (372.2 KB)
+        RX errors 0  dropped 0  overruns 0  frame 0
+        TX packets 2491  bytes 274674 (274.6 KB)
+        TX errors 0  dropped 0 overruns 0  carrier 0  collisions 0
+
+lo: flags=73<UP,LOOPBACK,RUNNING>  mtu 65536
+        inet 127.0.0.1  netmask 255.0.0.0
+        inet6 ::1  prefixlen 128  scopeid 0x10<host>
+        loop  txqueuelen 1000  (Local Loopback)
+        RX packets 474  bytes 39515 (39.5 KB)
+        RX errors 0  dropped 0  overruns 0  frame 0
+        TX packets 474  bytes 39515 (39.5 KB)
+        TX errors 0  dropped 0 overruns 0  carrier 0  collisions 0
+
+veth4: flags=4163<UP,BROADCAST,RUNNING,MULTICAST>  mtu 10240
+        ether 82:95:99:93:9b:11  txqueuelen 1000  (Ethernet)
+        RX packets 1  bytes 90 (90.0 B)
+        RX errors 0  dropped 0  overruns 0  frame 0
+        TX packets 1  bytes 90 (90.0 B)
+        TX errors 0  dropped 0 overruns 0  carrier 0  collisions 0
+
+veth5: flags=4163<UP,BROADCAST,RUNNING,MULTICAST>  mtu 10240
+        ether 66:c1:7d:e4:36:8c  txqueuelen 1000  (Ethernet)
+        RX packets 1  bytes 90 (90.0 B)
+        RX errors 0  dropped 0  overruns 0  frame 0
+        TX packets 1  bytes 90 (90.0 B)
+        TX errors 0  dropped 0 overruns 0  carrier 0  collisions 0
+
+veth6: flags=4163<UP,BROADCAST,RUNNING,MULTICAST>  mtu 10240
+        ether ba:0c:55:60:63:35  txqueuelen 1000  (Ethernet)
+        RX packets 1  bytes 90 (90.0 B)
+        RX errors 0  dropped 0  overruns 0  frame 0
+        TX packets 1  bytes 90 (90.0 B)
+        TX errors 0  dropped 0 overruns 0  carrier 0  collisions 0
+
+veth7: flags=4163<UP,BROADCAST,RUNNING,MULTICAST>  mtu 10240
+        ether 46:80:27:78:66:76  txqueuelen 1000  (Ethernet)
+        RX packets 1  bytes 90 (90.0 B)
+        RX errors 0  dropped 0  overruns 0  frame 0
+        TX packets 1  bytes 90 (90.0 B)
+        TX errors 0  dropped 0 overruns 0  carrier 0  collisions 0
+
+veth8: flags=4163<UP,BROADCAST,RUNNING,MULTICAST>  mtu 10240
+        ether 8e:38:1f:19:b8:50  txqueuelen 1000  (Ethernet)
+        RX packets 1  bytes 90 (90.0 B)
+        RX errors 0  dropped 0  overruns 0  frame 0
+        TX packets 1  bytes 90 (90.0 B)
+        TX errors 0  dropped 0 overruns 0  carrier 0  collisions 0
+
+veth9: flags=4163<UP,BROADCAST,RUNNING,MULTICAST>  mtu 10240
+        ether 52:60:d2:d1:0d:4c  txqueuelen 1000  (Ethernet)
+        RX packets 1  bytes 90 (90.0 B)
+        RX errors 0  dropped 0  overruns 0  frame 0
+        TX packets 1  bytes 90 (90.0 B)
+        TX errors 0  dropped 0 overruns 0  carrier 0  collisions 0
+
+veth10: flags=4163<UP,BROADCAST,RUNNING,MULTICAST>  mtu 10240
+        ether c2:1d:e5:6c:19:cf  txqueuelen 1000  (Ethernet)
+        RX packets 2  bytes 176 (176.0 B)
+        RX errors 0  dropped 0  overruns 0  frame 0
+        TX packets 1  bytes 90 (90.0 B)
+        TX errors 0  dropped 0 overruns 0  carrier 0  collisions 0
+
+veth11: flags=4163<UP,BROADCAST,RUNNING,MULTICAST>  mtu 10240
+        ether 9e:d5:b7:e0:66:ff  txqueuelen 1000  (Ethernet)
+        RX packets 1  bytes 90 (90.0 B)
+        RX errors 0  dropped 0  overruns 0  frame 0
+        TX packets 2  bytes 176 (176.0 B)
+        TX errors 0  dropped 0 overruns 0  carrier 0  collisions 0
+
+veth12: flags=4163<UP,BROADCAST,RUNNING,MULTICAST>  mtu 10240
+        ether 4e:a0:2a:a3:c6:8a  txqueuelen 1000  (Ethernet)
+        RX packets 1  bytes 90 (90.0 B)
+        RX errors 0  dropped 0  overruns 0  frame 0
+        TX packets 1  bytes 90 (90.0 B)
+        TX errors 0  dropped 0 overruns 0  carrier 0  collisions 0
+
+veth13: flags=4163<UP,BROADCAST,RUNNING,MULTICAST>  mtu 10240
+        ether ea:52:64:fe:09:81  txqueuelen 1000  (Ethernet)
+        RX packets 1  bytes 90 (90.0 B)
+        RX errors 0  dropped 0  overruns 0  frame 0
+        TX packets 1  bytes 90 (90.0 B)
+        TX errors 0  dropped 0 overruns 0  carrier 0  collisions 0
+
+veth14: flags=4163<UP,BROADCAST,RUNNING,MULTICAST>  mtu 10240
+        ether 06:ee:70:04:ee:fc  txqueuelen 1000  (Ethernet)
+        RX packets 1  bytes 90 (90.0 B)
+        RX errors 0  dropped 0  overruns 0  frame 0
+        TX packets 1  bytes 90 (90.0 B)
+        TX errors 0  dropped 0 overruns 0  carrier 0  collisions 0
+
+veth15: flags=4163<UP,BROADCAST,RUNNING,MULTICAST>  mtu 10240
+        ether 2e:a8:c1:bc:cc:e6  txqueuelen 1000  (Ethernet)
+        RX packets 1  bytes 90 (90.0 B)
+        RX errors 0  dropped 0  overruns 0  frame 0
+        TX packets 1  bytes 90 (90.0 B)
+        TX errors 0  dropped 0 overruns 0  carrier 0  collisions 0
+
+veth16: flags=4163<UP,BROADCAST,RUNNING,MULTICAST>  mtu 10240
+        ether 16:5b:d1:76:93:d6  txqueuelen 1000  (Ethernet)
+        RX packets 2  bytes 176 (176.0 B)
+        RX errors 0  dropped 0  overruns 0  frame 0
+        TX packets 2  bytes 176 (176.0 B)
+        TX errors 0  dropped 0 overruns 0  carrier 0  collisions 0
+
+veth17: flags=4163<UP,BROADCAST,RUNNING,MULTICAST>  mtu 10240
+        ether e2:01:ae:c7:5c:99  txqueuelen 1000  (Ethernet)
+        RX packets 2  bytes 176 (176.0 B)
+        RX errors 0  dropped 0  overruns 0  frame 0
+        TX packets 2  bytes 176 (176.0 B)
+        TX errors 0  dropped 0 overruns 0  carrier 0  collisions 0
+
+veth18: flags=4163<UP,BROADCAST,RUNNING,MULTICAST>  mtu 10240
+        ether da:98:3f:d2:dc:b0  txqueuelen 1000  (Ethernet)
+        RX packets 1  bytes 90 (90.0 B)
+        RX errors 0  dropped 0  overruns 0  frame 0
+        TX packets 1  bytes 90 (90.0 B)
+        TX errors 0  dropped 0 overruns 0  carrier 0  collisions 0
+
+veth19: flags=4163<UP,BROADCAST,RUNNING,MULTICAST>  mtu 10240
+        ether b2:70:77:f2:dc:0d  txqueuelen 1000  (Ethernet)
+        RX packets 1  bytes 90 (90.0 B)
+        RX errors 0  dropped 0  overruns 0  frame 0
+        TX packets 1  bytes 90 (90.0 B)
+        TX errors 0  dropped 0 overruns 0  carrier 0  collisions 0
+
+veth20: flags=4163<UP,BROADCAST,RUNNING,MULTICAST>  mtu 10240
+        ether da:fd:64:6f:60:f6  txqueuelen 1000  (Ethernet)
+        RX packets 1  bytes 90 (90.0 B)
+        RX errors 0  dropped 0  overruns 0  frame 0
+        TX packets 1  bytes 90 (90.0 B)
+        TX errors 0  dropped 0 overruns 0  carrier 0  collisions 0
+
+veth21: flags=4163<UP,BROADCAST,RUNNING,MULTICAST>  mtu 10240
+        ether 82:e3:f1:04:3b:dc  txqueuelen 1000  (Ethernet)
+        RX packets 1  bytes 90 (90.0 B)
+        RX errors 0  dropped 0  overruns 0  frame 0
+        TX packets 1  bytes 90 (90.0 B)
+        TX errors 0  dropped 0 overruns 0  carrier 0  collisions 0
+
+veth22: flags=4163<UP,BROADCAST,RUNNING,MULTICAST>  mtu 10240
+        ether 3e:de:9a:71:94:c2  txqueuelen 1000  (Ethernet)
+        RX packets 1  bytes 90 (90.0 B)
+        RX errors 0  dropped 0  overruns 0  frame 0
+        TX packets 1  bytes 90 (90.0 B)
+        TX errors 0  dropped 0 overruns 0  carrier 0  collisions 0
+
+veth23: flags=4163<UP,BROADCAST,RUNNING,MULTICAST>  mtu 10240
+        ether 92:c4:b5:fb:bb:41  txqueuelen 1000  (Ethernet)
+        RX packets 1  bytes 90 (90.0 B)
+        RX errors 0  dropped 0  overruns 0  frame 0
+        TX packets 1  bytes 90 (90.0 B)
+        TX errors 0  dropped 0 overruns 0  carrier 0  collisions 0
+
+veth24: flags=4163<UP,BROADCAST,RUNNING,MULTICAST>  mtu 10240
+        ether 8e:cf:54:60:27:87  txqueuelen 1000  (Ethernet)
+        RX packets 1  bytes 90 (90.0 B)
+        RX errors 0  dropped 0  overruns 0  frame 0
+        TX packets 1  bytes 90 (90.0 B)
+        TX errors 0  dropped 0 overruns 0  carrier 0  collisions 0
+
+veth25: flags=4163<UP,BROADCAST,RUNNING,MULTICAST>  mtu 10240
+        ether b6:fb:5a:e7:dc:2d  txqueuelen 1000  (Ethernet)
+        RX packets 1  bytes 90 (90.0 B)
+        RX errors 0  dropped 0  overruns 0  frame 0
+        TX packets 1  bytes 90 (90.0 B)
+        TX errors 0  dropped 0 overruns 0  carrier 0  collisions 0
+
+veth26: flags=4163<UP,BROADCAST,RUNNING,MULTICAST>  mtu 10240
+        ether 56:f7:89:1b:26:da  txqueuelen 1000  (Ethernet)
+        RX packets 1  bytes 90 (90.0 B)
+        RX errors 0  dropped 0  overruns 0  frame 0
+        TX packets 1  bytes 90 (90.0 B)
+        TX errors 0  dropped 0 overruns 0  carrier 0  collisions 0
+
+veth27: flags=4163<UP,BROADCAST,RUNNING,MULTICAST>  mtu 10240
+        ether e2:b6:7b:a5:bf:ec  txqueuelen 1000  (Ethernet)
+        RX packets 1  bytes 90 (90.0 B)
+        RX errors 0  dropped 0  overruns 0  frame 0
+        TX packets 1  bytes 90 (90.0 B)
+        TX errors 0  dropped 0 overruns 0  carrier 0  collisions 0
+
+veth28: flags=4163<UP,BROADCAST,RUNNING,MULTICAST>  mtu 10240
+        ether ba:b7:f0:ed:ee:f6  txqueuelen 1000  (Ethernet)
+        RX packets 1  bytes 90 (90.0 B)
+        RX errors 0  dropped 0  overruns 0  frame 0
+        TX packets 1  bytes 90 (90.0 B)
+        TX errors 0  dropped 0 overruns 0  carrier 0  collisions 0
+
+veth29: flags=4163<UP,BROADCAST,RUNNING,MULTICAST>  mtu 10240
+        ether d6:6b:d4:58:04:ef  txqueuelen 1000  (Ethernet)
+        RX packets 1  bytes 90 (90.0 B)
+        RX errors 0  dropped 0  overruns 0  frame 0
+        TX packets 1  bytes 90 (90.0 B)
+        TX errors 0  dropped 0 overruns 0  carrier 0  collisions 0
+
+veth30: flags=4163<UP,BROADCAST,RUNNING,MULTICAST>  mtu 10240
+        ether 7a:d4:f1:8b:d2:2c  txqueuelen 1000  (Ethernet)
+        RX packets 1  bytes 90 (90.0 B)
+        RX errors 0  dropped 0  overruns 0  frame 0
+        TX packets 1  bytes 90 (90.0 B)
+        TX errors 0  dropped 0 overruns 0  carrier 0  collisions 0
+
+veth31: flags=4163<UP,BROADCAST,RUNNING,MULTICAST>  mtu 10240
+        ether 7e:8c:d2:2d:47:97  txqueuelen 1000  (Ethernet)
+        RX packets 1  bytes 90 (90.0 B)
+        RX errors 0  dropped 0  overruns 0  frame 0
+        TX packets 1  bytes 90 (90.0 B)
+        TX errors 0  dropped 0 overruns 0  carrier 0  collisions 0
+
+veth32: flags=4163<UP,BROADCAST,RUNNING,MULTICAST>  mtu 10240
+        ether fa:2b:df:ab:c5:95  txqueuelen 1000  (Ethernet)
+        RX packets 2  bytes 180 (180.0 B)
+        RX errors 0  dropped 0  overruns 0  frame 0
+        TX packets 1  bytes 90 (90.0 B)
+        TX errors 0  dropped 0 overruns 0  carrier 0  collisions 0
+
+veth33: flags=4163<UP,BROADCAST,RUNNING,MULTICAST>  mtu 10240
+        ether 72:db:3b:d6:36:31  txqueuelen 1000  (Ethernet)
+        RX packets 1  bytes 90 (90.0 B)
+        RX errors 0  dropped 0  overruns 0  frame 0
+        TX packets 2  bytes 180 (180.0 B)
+        TX errors 0  dropped 0 overruns 0  carrier 0  collisions 0
+
+veth34: flags=4163<UP,BROADCAST,RUNNING,MULTICAST>  mtu 10240
+        ether fa:db:fb:b4:67:79  txqueuelen 1000  (Ethernet)
+        RX packets 1  bytes 90 (90.0 B)
+        RX errors 0  dropped 0  overruns 0  frame 0
+        TX packets 1  bytes 90 (90.0 B)
+        TX errors 0  dropped 0 overruns 0  carrier 0  collisions 0
+
+veth35: flags=4163<UP,BROADCAST,RUNNING,MULTICAST>  mtu 10240
+        ether 76:3a:9f:4c:ec:b4  txqueuelen 1000  (Ethernet)
+        RX packets 1  bytes 90 (90.0 B)
+        RX errors 0  dropped 0  overruns 0  frame 0
+        TX packets 1  bytes 90 (90.0 B)
+        TX errors 0  dropped 0 overruns 0  carrier 0  collisions 0
+
+veth36: flags=4163<UP,BROADCAST,RUNNING,MULTICAST>  mtu 10240
+        ether 82:3e:2d:6f:4b:35  txqueuelen 1000  (Ethernet)
+        RX packets 1  bytes 90 (90.0 B)
+        RX errors 0  dropped 0  overruns 0  frame 0
+        TX packets 1  bytes 90 (90.0 B)
+        TX errors 0  dropped 0 overruns 0  carrier 0  collisions 0
+
+veth37: flags=4163<UP,BROADCAST,RUNNING,MULTICAST>  mtu 10240
+        ether c6:76:c5:6f:af:bf  txqueuelen 1000  (Ethernet)
+        RX packets 1  bytes 90 (90.0 B)
+        RX errors 0  dropped 0  overruns 0  frame 0
+        TX packets 1  bytes 90 (90.0 B)
+        TX errors 0  dropped 0 overruns 0  carrier 0  collisions 0
+
+veth38: flags=4163<UP,BROADCAST,RUNNING,MULTICAST>  mtu 10240
+        ether aa:3a:19:b1:8a:33  txqueuelen 1000  (Ethernet)
+        RX packets 1  bytes 90 (90.0 B)
+        RX errors 0  dropped 0  overruns 0  frame 0
+        TX packets 2  bytes 180 (180.0 B)
+        TX errors 0  dropped 0 overruns 0  carrier 0  collisions 0
+
+veth39: flags=4163<UP,BROADCAST,RUNNING,MULTICAST>  mtu 10240
+        ether b6:d9:e0:8e:af:a8  txqueuelen 1000  (Ethernet)
+        RX packets 2  bytes 180 (180.0 B)
+        RX errors 0  dropped 0  overruns 0  frame 0
+        TX packets 1  bytes 90 (90.0 B)
+        TX errors 0  dropped 0 overruns 0  carrier 0  collisions 0
+
+veth40: flags=4163<UP,BROADCAST,RUNNING,MULTICAST>  mtu 10240
+        ether 3e:7d:65:a6:d2:59  txqueuelen 1000  (Ethernet)
+        RX packets 2  bytes 176 (176.0 B)
+        RX errors 0  dropped 0  overruns 0  frame 0
+        TX packets 1  bytes 90 (90.0 B)
+        TX errors 0  dropped 0 overruns 0  carrier 0  collisions 0
+
+veth41: flags=4163<UP,BROADCAST,RUNNING,MULTICAST>  mtu 10240
+        ether be:d5:be:9b:b6:80  txqueuelen 1000  (Ethernet)
+        RX packets 1  bytes 90 (90.0 B)
+        RX errors 0  dropped 0  overruns 0  frame 0
+        TX packets 2  bytes 176 (176.0 B)
+        TX errors 0  dropped 0 overruns 0  carrier 0  collisions 0
+
+veth42: flags=4163<UP,BROADCAST,RUNNING,MULTICAST>  mtu 10240
+        ether 7a:b0:66:8f:73:1b  txqueuelen 1000  (Ethernet)
+        RX packets 1  bytes 90 (90.0 B)
+        RX errors 0  dropped 0  overruns 0  frame 0
+        TX packets 1  bytes 90 (90.0 B)
+        TX errors 0  dropped 0 overruns 0  carrier 0  collisions 0
+
+veth43: flags=4163<UP,BROADCAST,RUNNING,MULTICAST>  mtu 10240
+        ether 6e:89:1f:3e:34:a5  txqueuelen 1000  (Ethernet)
+        RX packets 1  bytes 90 (90.0 B)
+        RX errors 0  dropped 0  overruns 0  frame 0
+        TX packets 1  bytes 90 (90.0 B)
+        TX errors 0  dropped 0 overruns 0  carrier 0  collisions 0
+
+veth44: flags=4163<UP,BROADCAST,RUNNING,MULTICAST>  mtu 10240
+        ether 1a:b4:02:92:ed:e6  txqueuelen 1000  (Ethernet)
+        RX packets 1  bytes 90 (90.0 B)
+        RX errors 0  dropped 0  overruns 0  frame 0
+        TX packets 2  bytes 176 (176.0 B)
+        TX errors 0  dropped 0 overruns 0  carrier 0  collisions 0
+
+veth45: flags=4163<UP,BROADCAST,RUNNING,MULTICAST>  mtu 10240
+        ether 5e:6b:da:4f:55:cc  txqueuelen 1000  (Ethernet)
+        RX packets 2  bytes 176 (176.0 B)
+        RX errors 0  dropped 0  overruns 0  frame 0
+        TX packets 1  bytes 90 (90.0 B)
+        TX errors 0  dropped 0 overruns 0  carrier 0  collisions 0
+
+veth46: flags=4163<UP,BROADCAST,RUNNING,MULTICAST>  mtu 10240
+        ether da:52:c8:b8:52:f0  txqueuelen 1000  (Ethernet)
+        RX packets 1  bytes 90 (90.0 B)
+        RX errors 0  dropped 0  overruns 0  frame 0
+        TX packets 1  bytes 90 (90.0 B)
+        TX errors 0  dropped 0 overruns 0  carrier 0  collisions 0
+
+veth47: flags=4163<UP,BROADCAST,RUNNING,MULTICAST>  mtu 10240
+        ether 26:43:2e:cf:20:2d  txqueuelen 1000  (Ethernet)
+        RX packets 1  bytes 90 (90.0 B)
+        RX errors 0  dropped 0  overruns 0  frame 0
+        TX packets 1  bytes 90 (90.0 B)
+        TX errors 0  dropped 0 overruns 0  carrier 0  collisions 0
+
+veth48: flags=4163<UP,BROADCAST,RUNNING,MULTICAST>  mtu 10240
+        ether 0a:b7:3c:8e:f4:ce  txqueuelen 1000  (Ethernet)
+        RX packets 2  bytes 180 (180.0 B)
+        RX errors 0  dropped 0  overruns 0  frame 0
+        TX packets 2  bytes 176 (176.0 B)
+        TX errors 0  dropped 0 overruns 0  carrier 0  collisions 0
+
+veth49: flags=4163<UP,BROADCAST,RUNNING,MULTICAST>  mtu 10240
+        ether 06:b2:f7:79:71:1d  txqueuelen 1000  (Ethernet)
+        RX packets 2  bytes 176 (176.0 B)
+        RX errors 0  dropped 0  overruns 0  frame 0
+        TX packets 2  bytes 180 (180.0 B)
+        TX errors 0  dropped 0 overruns 0  carrier 0  collisions 0
+
+veth50: flags=4163<UP,BROADCAST,RUNNING,MULTICAST>  mtu 10240
+        ether a6:9e:44:ae:91:93  txqueuelen 1000  (Ethernet)
+        RX packets 1  bytes 90 (90.0 B)
+        RX errors 0  dropped 0  overruns 0  frame 0
+        TX packets 1  bytes 90 (90.0 B)
+        TX errors 0  dropped 0 overruns 0  carrier 0  collisions 0
+
+veth51: flags=4163<UP,BROADCAST,RUNNING,MULTICAST>  mtu 10240
+        ether d2:d0:e9:7a:4c:23  txqueuelen 1000  (Ethernet)
+        RX packets 1  bytes 90 (90.0 B)
+        RX errors 0  dropped 0  overruns 0  frame 0
+        TX packets 1  bytes 90 (90.0 B)
+        TX errors 0  dropped 0 overruns 0  carrier 0  collisions 0
+
+veth52: flags=4163<UP,BROADCAST,RUNNING,MULTICAST>  mtu 10240
+        ether e2:81:8b:63:c4:44  txqueuelen 1000  (Ethernet)
+        RX packets 1  bytes 90 (90.0 B)
+        RX errors 0  dropped 0  overruns 0  frame 0
+        TX packets 1  bytes 90 (90.0 B)
+        TX errors 0  dropped 0 overruns 0  carrier 0  collisions 0
+
+veth53: flags=4163<UP,BROADCAST,RUNNING,MULTICAST>  mtu 10240
+        ether 7e:b0:29:8a:1d:45  txqueuelen 1000  (Ethernet)
+        RX packets 1  bytes 90 (90.0 B)
+        RX errors 0  dropped 0  overruns 0  frame 0
+        TX packets 1  bytes 90 (90.0 B)
+        TX errors 0  dropped 0 overruns 0  carrier 0  collisions 0
+
+veth54: flags=4163<UP,BROADCAST,RUNNING,MULTICAST>  mtu 10240
+        ether 9e:2a:c3:b2:b4:6f  txqueuelen 1000  (Ethernet)
+        RX packets 1  bytes 90 (90.0 B)
+        RX errors 0  dropped 0  overruns 0  frame 0
+        TX packets 1  bytes 90 (90.0 B)
+        TX errors 0  dropped 0 overruns 0  carrier 0  collisions 0
+
+veth55: flags=4163<UP,BROADCAST,RUNNING,MULTICAST>  mtu 10240
+        ether 2a:37:58:41:d6:fb  txqueuelen 1000  (Ethernet)
+        RX packets 1  bytes 90 (90.0 B)
+        RX errors 0  dropped 0  overruns 0  frame 0
+        TX packets 1  bytes 90 (90.0 B)
+        TX errors 0  dropped 0 overruns 0  carrier 0  collisions 0
+
+veth56: flags=4163<UP,BROADCAST,RUNNING,MULTICAST>  mtu 10240
+        ether f2:93:a9:0c:63:d5  txqueuelen 1000  (Ethernet)
+        RX packets 1  bytes 90 (90.0 B)
+        RX errors 0  dropped 0  overruns 0  frame 0
+        TX packets 1  bytes 90 (90.0 B)
+        TX errors 0  dropped 0 overruns 0  carrier 0  collisions 0
+
+veth57: flags=4163<UP,BROADCAST,RUNNING,MULTICAST>  mtu 10240
+        ether 1a:af:3c:15:20:91  txqueuelen 1000  (Ethernet)
+        RX packets 1  bytes 90 (90.0 B)
+        RX errors 0  dropped 0  overruns 0  frame 0
+        TX packets 1  bytes 90 (90.0 B)
+        TX errors 0  dropped 0 overruns 0  carrier 0  collisions 0
+
+veth58: flags=4163<UP,BROADCAST,RUNNING,MULTICAST>  mtu 10240
+        ether a6:ea:ea:16:ba:0f  txqueuelen 1000  (Ethernet)
+        RX packets 1  bytes 90 (90.0 B)
+        RX errors 0  dropped 0  overruns 0  frame 0
+        TX packets 1  bytes 90 (90.0 B)
+        TX errors 0  dropped 0 overruns 0  carrier 0  collisions 0
+
+veth59: flags=4163<UP,BROADCAST,RUNNING,MULTICAST>  mtu 10240
+        ether 62:8e:0c:2e:ae:15  txqueuelen 1000  (Ethernet)
+        RX packets 1  bytes 90 (90.0 B)
+        RX errors 0  dropped 0  overruns 0  frame 0
+        TX packets 1  bytes 90 (90.0 B)
+        TX errors 0  dropped 0 overruns 0  carrier 0  collisions 0
+
+veth60: flags=4163<UP,BROADCAST,RUNNING,MULTICAST>  mtu 10240
+        ether 32:72:e8:5a:9c:37  txqueuelen 1000  (Ethernet)
+        RX packets 2  bytes 180 (180.0 B)
+        RX errors 0  dropped 0  overruns 0  frame 0
+        TX packets 1  bytes 90 (90.0 B)
+        TX errors 0  dropped 0 overruns 0  carrier 0  collisions 0
+
+veth61: flags=4163<UP,BROADCAST,RUNNING,MULTICAST>  mtu 10240
+        ether 8e:7f:07:f8:57:71  txqueuelen 1000  (Ethernet)
+        RX packets 1  bytes 90 (90.0 B)
+        RX errors 0  dropped 0  overruns 0  frame 0
+        TX packets 2  bytes 180 (180.0 B)
+        TX errors 0  dropped 0 overruns 0  carrier 0  collisions 0
+
+veth62: flags=4163<UP,BROADCAST,RUNNING,MULTICAST>  mtu 10240
+        ether 4a:93:1b:18:5f:bd  txqueuelen 1000  (Ethernet)
+        RX packets 1  bytes 90 (90.0 B)
+        RX errors 0  dropped 0  overruns 0  frame 0
+        TX packets 1  bytes 90 (90.0 B)
+        TX errors 0  dropped 0 overruns 0  carrier 0  collisions 0
+
+veth63: flags=4163<UP,BROADCAST,RUNNING,MULTICAST>  mtu 10240
+        ether e2:29:09:f2:4f:11  txqueuelen 1000  (Ethernet)
+        RX packets 1  bytes 90 (90.0 B)
+        RX errors 0  dropped 0  overruns 0  frame 0
+        TX packets 1  bytes 90 (90.0 B)
+        TX errors 0  dropped 0 overruns 0  carrier 0  collisions 0
+
+veth250: flags=4163<UP,BROADCAST,RUNNING,MULTICAST>  mtu 10240
+        ether b2:1f:85:16:22:87  txqueuelen 1000  (Ethernet)
+        RX packets 1  bytes 90 (90.0 B)
+        RX errors 0  dropped 0  overruns 0  frame 0
+        TX packets 1  bytes 90 (90.0 B)
+        TX errors 0  dropped 0 overruns 0  carrier 0  collisions 0
+
+veth251: flags=4163<UP,BROADCAST,RUNNING,MULTICAST>  mtu 10240
+        ether 52:45:dc:8c:9c:a8  txqueuelen 1000  (Ethernet)
+        RX packets 1  bytes 90 (90.0 B)
+        RX errors 0  dropped 0  overruns 0  frame 0
+        TX packets 1  bytes 90 (90.0 B)
+        TX errors 0  dropped 0 overruns 0  carrier 0  collisions 0
+
+root@tveggala:/SDE/bf-sde-9.13.1#
+root@tveggala:/SDE/bf-sde-9.13.1#
+root@tveggala:/SDE/bf-sde-9.13.1# ./tools/p4_build.sh -p /SDE/bf-sde-9.13.1/pkgsrc/p4-examples/p4_16_programs/01-simple_l3/solution/p4src/tofino/simple_l3.p4
+Using SDE          /SDE/bf-sde-9.13.1
+Using SDE_INSTALL /SDE/bf-sde-9.13.1/install
+Using SDE version bf-sde-9.13.1
+
+OS Name: Ubuntu 20.04.6 LTS
+This system has 5GB of RAM and 4 CPU(s)
+Parallelization:  Recommended: -j2   Actual: -j2
+
+Compiling for p4_16/tna
+P4 compiler path:    /SDE/bf-sde-9.13.1/install/bin/bf-p4c
+P4 compiler version: 9.13.1 (SHA: e558d01) (p4c-based)
+Build Dir: /SDE/bf-sde-9.13.1/build/p4-build/tofino/simple_l3
+ Logs Dir: /SDE/bf-sde-9.13.1/logs/p4-build/tofino/simple_l3
+
+  Building simple_l3        CLEAR CMAKE MAKE INSTALL ... DONE
+root@tveggala:/SDE/bf-sde-9.13.1#
+root@tveggala:/SDE/bf-sde-9.13.1# ./run_tofino_model.sh -p simple_l3
+Using SDE /SDE/bf-sde-9.13.1
+Using SDE_INSTALL /SDE/bf-sde-9.13.1/install
+Model using test directory:
+Model using port info file: None
+Using SDE_DEPENDENCIES /SDE/bf-sde-9.13.1/install
+Using PATH /SDE/bf-sde-9.13.1/install/bin:/SDE/bf-sde-9.13.1/install/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/snap/bin
+Using LD_LIBRARY_PATH /SDE/bf-sde-9.13.1/install/lib:/SDE/bf-sde-9.13.1/install/lib::/usr/local/lib
+ PRIVS: Eff=0x00000000 Perm=0x00002006 Inh=0x00000000
+Performing preliminary checks on config file
+Opening p4 target config file '/SDE/bf-sde-9.13.1/install/share/p4/targets/tofino/simple_l3.conf' ...
+Loaded p4 target config file
+ Package size 1
+ No of Chips is 1
+Chip part revision number is 1
+ No of Packages is 1
+Chip 0 SKU: defaulting to BFN77110
+Chip 0 SKU setting: sku 0 pipe mode 0
+Chip 0 Physical pipes enabled bitmap 0xf
+Adding interface veth0 as port 0
+bmi_port_interface_add failed for port 0.
+Adding interface veth2 as port 1
+bmi_port_interface_add failed for port 1.
+Adding interface veth4 as port 2
+Adding interface veth6 as port 3
+Adding interface veth8 as port 4
+Adding interface veth10 as port 5
+Adding interface veth12 as port 6
+Adding interface veth14 as port 7
+Adding interface veth16 as port 8
+Adding interface veth18 as port 9
+Adding interface veth20 as port 10
+Adding interface veth22 as port 11
+Adding interface veth24 as port 12
+Adding interface veth26 as port 13
+Adding interface veth28 as port 14
+Adding interface veth30 as port 15
+Adding interface veth32 as port 16
+Adding interface veth250 as port 64
+Simulation target: Asic Model
+Using TCP port range: 8001-8004
+Listen socket created
+bind done on port 8001. Listening..
+Waiting for incoming connections...
+CLI listening on port 8000
+
+root@tveggala:/SDE/bf-sde-9.13.1# ./run_tofino_model.sh -p simple_l3 -f ./pkgsrc/p4-examples/p4_16_programs/01-simple_l3/solution/p4src/portmapping.json --log-dir ./pkgsrc/p4-examples/p4_16_programs/01-simple_l3/solution/p4src/logs/
+Using SDE /SDE/bf-sde-9.13.1
+Using SDE_INSTALL /SDE/bf-sde-9.13.1/install
+Model using test directory:
+Model using port info file: ./pkgsrc/p4-examples/p4_16_programs/01-simple_l3/solution/p4src/portmapping.json
+Using SDE_DEPENDENCIES /SDE/bf-sde-9.13.1/install
+Using PATH /SDE/bf-sde-9.13.1/install/bin:/SDE/bf-sde-9.13.1/install/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/snap/bin
+Using LD_LIBRARY_PATH /SDE/bf-sde-9.13.1/install/lib:/SDE/bf-sde-9.13.1/install/lib::/usr/local/lib
+ PRIVS: Eff=0x00000000 Perm=0x00002006 Inh=0x00000000
+Performing preliminary checks on config file
+Opening p4 target config file '/SDE/bf-sde-9.13.1/install/share/p4/targets/tofino/simple_l3.conf' ...
+Loaded p4 target config file
+ Package size 1
+ No of Chips is 1
+ Of-Port info file is ./pkgsrc/p4-examples/p4_16_programs/01-simple_l3/solution/p4src/portmapping.json
+Chip part revision number is 1
+ No of Packages is 1
+Chip 0 SKU: defaulting to BFN77110
+Chip 0 SKU setting: sku 0 pipe mode 0
+Chip 0 Physical pipes enabled bitmap 0xf
+Opening ./pkgsrc/p4-examples/p4_16_programs/01-simple_l3/solution/p4src/portmapping.json './pkgsrc/p4-examples/p4_16_programs/01-simple_l3/solution/p4src/portmapping.json' ...
+Loaded ./pkgsrc/p4-examples/p4_16_programs/01-simple_l3/solution/p4src/portmapping.json
+Adding interface veth1 as port 1
+bmi_port_interface_add failed for port 1.
+Mapping phy_dev_port 1 (log_dev_port 1) to veth1
+Adding interface veth3 as port 2
+bmi_port_interface_add failed for port 2.
+Mapping phy_dev_port 2 (log_dev_port 2) to veth3
+Simulation target: Asic Model
+Using TCP port range: 8001-8004
+Listen socket created
+bind done on port 8001. Listening..
+Waiting for incoming connections...
+CLI listening on port 8000
+Connection accepted on port 8001
+Client socket created
+Connected on port 8002
+INFO: DRU sim MTI initialized successfully
+ EFUSE:Idx 0, sku 0, pipe_mode is 0, pipes_en_bmp 0xf, model-val 0x0
+Tofino Verification Model - Version afc233a-dirty
+Created 1 packet processing threads
+:-:-:<0,-,0>:Waiting for packets to process
+LOGS captured in: ./pkgsrc/p4-examples/p4_16_programs/01-simple_l3/solution/p4src/logs//model_20241122_124924.log
+:11-22 12:53:50.700281:    Setting logging fn
+:11-22 12:53:50.700322:    Registering handler for tx
+Opening p4 target config file '/SDE/bf-sde-9.13.1/install/share/p4/targets/tofino/simple_l3.conf' ...
+Loaded p4 target config file
+Device 0: Pipe 0: loading P4 name lookup file share/tofinopd/simple_l3/pipe/context.json found in /SDE/bf-sde-9.13.1/install/share/p4/targets/tofino/simple_l3.conf
+Opening context file '/SDE/bf-sde-9.13.1/install/share/tofinopd/simple_l3/pipe/context.json' ...
+Loaded context file
+Device 0: Pipe 1: loading P4 name lookup file share/tofinopd/simple_l3/pipe/context.json found in /SDE/bf-sde-9.13.1/install/share/p4/targets/tofino/simple_l3.conf
+Opening context file '/SDE/bf-sde-9.13.1/install/share/tofinopd/simple_l3/pipe/context.json' ...
+Loaded context file
+Device 0: Pipe 2: loading P4 name lookup file share/tofinopd/simple_l3/pipe/context.json found in /SDE/bf-sde-9.13.1/install/share/p4/targets/tofino/simple_l3.conf
+Opening context file '/SDE/bf-sde-9.13.1/install/share/tofinopd/simple_l3/pipe/context.json' ...
+Loaded context file
+Device 0: Pipe 3: loading P4 name lookup file share/tofinopd/simple_l3/pipe/context.json found in /SDE/bf-sde-9.13.1/install/share/p4/targets/tofino/simple_l3.conf
+Opening context file '/SDE/bf-sde-9.13.1/install/share/tofinopd/simple_l3/pipe/context.json' ...
+Loaded context file
+:11-22 12:53:50.719571:     Updating model log flags: clearing 0xffffffff ffffffff, setting 0x00000000 0000000f
+:11-22 12:53:50.725840:    :-:-:<0,0,0>:Updating p4 log flags: clearing 0xffffffff ffffffff, setting 0x00000000 0000007f
+:11-22 12:53:50.732186:    :-:-:<0,0,0>:Updating tofino log flags: clearing 0xffffffff ffffffff, setting 0x00000000 0000007f
+:11-22 12:53:50.737862:    :-:-:<0,0,0>:Updating packet log flags: clearing 0xffffffff ffffffff, setting 0x00000000 0000007f
+Dropping excess privileges...
+:11-22 12:53:51.465350:    :-:-:<0,0,->:LearningFilter::clear : Excessive clearing of filter 1 !!! Nothing to clear
+:11-22 12:53:51.465512:    :-:-:<0,0,->:LearningFilter::clear : Excessive clearing of filter 1 !!! Nothing to clear
+:11-22 12:53:51.466702:    :-:-:<0,1,->:LearningFilter::clear : Excessive clearing of filter 1 !!! Nothing to clear
+:11-22 12:53:51.466855:    :-:-:<0,1,->:LearningFilter::clear : Excessive clearing of filter 1 !!! Nothing to clear
+:11-22 12:53:51.468084:    :-:-:<0,2,->:LearningFilter::clear : Excessive clearing of filter 1 !!! Nothing to clear
+:11-22 12:53:51.468300:    :-:-:<0,2,->:LearningFilter::clear : Excessive clearing of filter 1 !!! Nothing to clear
+:11-22 12:53:51.469502:    :-:-:<0,3,->:LearningFilter::clear : Excessive clearing of filter 1 !!! Nothing to clear
+:11-22 12:53:51.469759:    :-:-:<0,3,->:LearningFilter::clear : Excessive clearing of filter 1 !!! Nothing to clear
+
+:11-22 13:13:21.075592:    :-:-:<0,-,0>:Begin packet processing
+:11-22 13:13:21.075810:    :-:-:<0,-,0>:Chip=0 Thread=0 Pipe=*: PktsIn=0 PktsOut=0 PktsTOT=0  Waits=118
+Opening ./pkgsrc/p4-examples/p4_16_programs/01-simple_l3/solution/p4src/portmapping.json './pkgsrc/p4-examples/p4_16_programs/01-simple_l3/solution/p4src/portmapping.json' ...
+Loaded ./pkgsrc/p4-examples/p4_16_programs/01-simple_l3/solution/p4src/portmapping.json
+Mapping phy_dev_port 1 (log_dev_port 1) to veth1
+Mapping phy_dev_port 2 (log_dev_port 2) to veth3
+done
+root@tveggala:/SDE/bf-sde-9.13.1# ./run_tofino_model.sh -p simple_l3 -f ./pkgsrc/p4-examples/p4_16_programs/01-simple_l3/solution/p4src/portmapping.json --log-dir ./pkgsrc/p4-examples/p4_16_programs/01-simple_l3/solution/p4src/logs/
+Using SDE /SDE/bf-sde-9.13.1
+Using SDE_INSTALL /SDE/bf-sde-9.13.1/install
+Model using test directory:
+Model using port info file: ./pkgsrc/p4-examples/p4_16_programs/01-simple_l3/solution/p4src/portmapping.json
+Using SDE_DEPENDENCIES /SDE/bf-sde-9.13.1/install
+Using PATH /SDE/bf-sde-9.13.1/install/bin:/SDE/bf-sde-9.13.1/install/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/snap/bin
+Using LD_LIBRARY_PATH /SDE/bf-sde-9.13.1/install/lib:/SDE/bf-sde-9.13.1/install/lib::/usr/local/lib
+ PRIVS: Eff=0x00000000 Perm=0x00002006 Inh=0x00000000
+Performing preliminary checks on config file
+Opening p4 target config file '/SDE/bf-sde-9.13.1/install/share/p4/targets/tofino/simple_l3.conf' ...
+Loaded p4 target config file
+ Package size 1
+ No of Chips is 1
+ Of-Port info file is ./pkgsrc/p4-examples/p4_16_programs/01-simple_l3/solution/p4src/portmapping.json
+Chip part revision number is 1
+ No of Packages is 1
+Chip 0 SKU: defaulting to BFN77110
+Chip 0 SKU setting: sku 0 pipe mode 0
+Chip 0 Physical pipes enabled bitmap 0xf
+Opening ./pkgsrc/p4-examples/p4_16_programs/01-simple_l3/solution/p4src/portmapping.json './pkgsrc/p4-examples/p4_16_programs/01-simple_l3/solution/p4src/portmapping.json' ...
+Loaded ./pkgsrc/p4-examples/p4_16_programs/01-simple_l3/solution/p4src/portmapping.json
+Adding interface veth1 as port 1
+Mapping phy_dev_port 1 (log_dev_port 1) to veth1
+Adding interface veth3 as port 2
+Mapping phy_dev_port 2 (log_dev_port 2) to veth3
+Simulation target: Asic Model
+Using TCP port range: 8001-8004
+Listen socket created
+bind done on port 8001. Listening..
+Waiting for incoming connections...
+CLI listening on port 8000

@@ -1,0 +1,1011 @@
+     ┌────────────────────────────────────────────────────────────────────┐
+     │                • MobaXterm Personal Edition v24.2 •                │
+     │              (X server, SSH client and network tools)              │
+     │                                                                    │
+     │ ⮞ Your computer drives are accessible through the /drives path     │
+     │ ⮞ Your DISPLAY is set to 11.27.7.94:0.0                            │
+     │ ⮞ When using SSH, your remote DISPLAY is automatically forwarded   │
+     │ ⮞ Your HOME folder is not persistent: it will be erased on restart │
+     │ ⮞ Each command status is specified by a special symbol (✓ or ✗)    │
+     │                                                                    │
+     │ • Important:                                                       │
+     │ This is MobaXterm Personal Edition. The Professional edition       │
+     │ allows you to customize MobaXterm for your company: you can add    │
+     │ your own logo, your parameters, your welcome message and generate  │
+     │ either an MSI installation package or a portable executable.       │
+     │ We can also modify MobaXterm or develop the plugins you need.      │
+     │ For more information: https://mobaxterm.mobatek.net/download.html  │
+     └────────────────────────────────────────────────────────────────────┘
+
+  25/11/2024   08:23.40   /home/mobaxterm  ssh -p 9891 tveggala@127.0.0.1
+ssh -p 9891 tveggala@127.0.0.1
+tveggala@127.0.0.1's password:
+tveggala@127.0.0.1's password:
+Welcome to Ubuntu 20.04.6 LTS (GNU/Linux 5.15.0-126-generic x86_64)
+
+ * Documentation:  https://help.ubuntu.com
+ * Management:     https://landscape.canonical.com
+ * Support:        https://ubuntu.com/advantage
+
+ * Introducing Expanded Security Maintenance for Applications.
+   Receive updates to over 25,000 software packages with your
+   Ubuntu Pro subscription. Free for personal use.
+
+     https://ubuntu.com/pro
+
+Expanded Security Maintenance for Applications is not enabled.
+
+0 updates can be applied immediately.
+
+Enable ESM Apps to receive additional future security updates.
+See https://ubuntu.com/esm or run: sudo pro status
+
+
+Last login: Mon Nov 25 08:23:33 2024 from 10.0.2.2
+tveggala@tveggala:~$ sudo -i
+[sudo] password for tveggala:
+root@tveggala:~# cd /SDE/bf-sde-9.13.1/
+root@tveggala:/SDE/bf-sde-9.13.1# . /SDE/bf-sde-9.13.1/tools/set_sde.bash
+Using bf-sde-9.13.1 in /SDE/bf-sde-9.13.1
+root@tveggala:/SDE/bf-sde-9.13.1# ip netns add client
+root@tveggala:/SDE/bf-sde-9.13.1# ip link add veth0 type veth peer name veth1
+RTNETLINK answers: File exists
+root@tveggala:/SDE/bf-sde-9.13.1# ip link delete veth0 type veth peer name veth1
+root@tveggala:/SDE/bf-sde-9.13.1# ip link add veth0 type veth peer name veth1
+root@tveggala:/SDE/bf-sde-9.13.1# ip link set veth2 netns client
+Cannot find device "veth2"
+root@tveggala:/SDE/bf-sde-9.13.1# ip netns exec client bash
+root@tveggala:/SDE/bf-sde-9.13.1# ifconfig
+root@tveggala:/SDE/bf-sde-9.13.1# ip link set veth0 up
+Cannot find device "veth0"
+root@tveggala:/SDE/bf-sde-9.13.1# ip address add 10.0.0.1/24 dev veth0
+nfig
+arp
+Cannot find device "veth0"
+root@tveggala:/SDE/bf-sde-9.13.1# ifconfig
+root@tveggala:/SDE/bf-sde-9.13.1# arp
+root@tveggala:/SDE/bf-sde-9.13.1# ifconfig
+root@tveggala:/SDE/bf-sde-9.13.1#
+root@tveggala:/SDE/bf-sde-9.13.1#
+root@tveggala:/SDE/bf-sde-9.13.1#
+root@tveggala:/SDE/bf-sde-9.13.1# ip link add veth0 type veth peer name veth1
+root@tveggala:/SDE/bf-sde-9.13.1# ip link delete veth0 type veth peer name veth1
+root@tveggala:/SDE/bf-sde-9.13.1# ip link set veth0 netns client
+Cannot find device "veth0"
+root@tveggala:/SDE/bf-sde-9.13.1# ip netns exec client bash
+link set veth0 up
+ip address addroot@tveggala:/SDE/bf-sde-9.13.1# ifconfig
+root@tveggala:/SDE/bf-sde-9.13.1# ip link set veth0 up
+Cannot find device "veth0"
+root@tveggala:/SDE/bf-sde-9.13.1# ip address add 10.0.0.1/24 dev veth0
+Cannot find device "veth0"
+root@tveggala:/SDE/bf-sde-9.13.1# ifconfig
+root@tveggala:/SDE/bf-sde-9.13.1# arp
+root@tveggala:/SDE/bf-sde-9.13.1#
+root@tveggala:/SDE/bf-sde-9.13.1# ifconfig
+root@tveggala:/SDE/bf-sde-9.13.1#
+root@tveggala:/SDE/bf-sde-9.13.1# ip link add veth0 type veth peer name veth1
+tns client
+ip netns exec client root@tveggala:/SDE/bf-sde-9.13.1# ip link set veth0 netns client
+root@tveggala:/SDE/bf-sde-9.13.1# ip netns exec client bash
+root@tveggala:/SDE/bf-sde-9.13.1# ifconfig
+root@tveggala:/SDE/bf-sde-9.13.1# ip link set veth0 up
+root@tveggala:/SDE/bf-sde-9.13.1# ip address add 10.0.0.1/24 dev veth0
+root@tveggala:/SDE/bf-sde-9.13.1# ifconfig
+veth0: flags=4099<UP,BROADCAST,MULTICAST>  mtu 1500
+        inet 10.0.0.1  netmask 255.255.255.0  broadcast 0.0.0.0
+        ether fa:fa:b4:90:00:97  txqueuelen 1000  (Ethernet)
+        RX packets 0  bytes 0 (0.0 B)
+        RX errors 0  dropped 0  overruns 0  frame 0
+        TX packets 0  bytes 0 (0.0 B)
+        TX errors 0  dropped 0 overruns 0  carrier 0  collisions 0
+
+root@tveggala:/SDE/bf-sde-9.13.1# arp
+root@tveggala:/SDE/bf-sde-9.13.1# arp -s 10.0.0.2  b6:71:a4:b0:eb:b2
+root@tveggala:/SDE/bf-sde-9.13.1# ip netns
+client
+server
+root@tveggala:/SDE/bf-sde-9.13.1# route
+Kernel IP routing table
+Destination     Gateway         Genmask         Flags Metric Ref    Use Iface
+10.0.0.0        0.0.0.0         255.255.255.0   U     0      0        0 veth0
+root@tveggala:/SDE/bf-sde-9.13.1# iptables -S
+-P INPUT ACCEPT
+-P FORWARD ACCEPT
+-P OUTPUT ACCEPT
+root@tveggala:/SDE/bf-sde-9.13.1# sudo scapy
+INFO: Can't import PyX. Won't be able to use psdump() or pdfdump().
+INFO: No IPv6 support in kernel
+WARNING: No alternative Python interpreters found ! Using standard Python shell instead.
+INFO: Using the default Python shell: History is disabled.
+
+                     aSPY//YASa
+             apyyyyCY//////////YCa       |
+            sY//////YSpcs  scpCY//Pp     | Welcome to Scapy
+ ayp ayyyyyyySCP//Pp           syY//C    | Version 2.6.1
+ AYAsAYYYYYYYY///Ps              cY//S   |
+         pCCCCY//p          cSSps y//Y   | https://github.com/secdev/scapy
+         SPPPP///a          pP///AC//Y   |
+              A//A            cyP////C   | Have fun!
+              p///Ac            sC///a   |
+              P////YCpc           A//A   | Craft packets like it is your last
+       scccccp///pSP///p          p//Y   | day on earth.
+      sY/////////y  caa           S//P   |                      -- Lao-Tze
+       cayCyayP//Ya              pY/Ya   |
+        sY/PsY////YCc          aC//Yp
+         sc  sccaCY//PCypaapyCP//YSs
+                  spCPY//////YPSps
+                       ccaacs
+
+>>> sendp(Ether()/IP(dst="10.0.0.2"), iface="veth0")
+WARNING: MAC address to reach destination not found. Using broadcast.
+.
+Sent 1 packets.
+>>>
+now exiting InteractiveConsole...
+root@tveggala:/SDE/bf-sde-9.13.1# ifconfig
+veth0: flags=4099<UP,BROADCAST,MULTICAST>  mtu 1500
+        inet 10.0.0.1  netmask 255.255.255.0  broadcast 0.0.0.0
+        ether fa:fa:b4:90:00:97  txqueuelen 1000  (Ethernet)
+        RX packets 0  bytes 0 (0.0 B)
+        RX errors 0  dropped 0  overruns 0  frame 0
+        TX packets 0  bytes 0 (0.0 B)
+        TX errors 0  dropped 0 overruns 0  carrier 0  collisions 0
+
+root@tveggala:/SDE/bf-sde-9.13.1# ping 10.0.0.2
+PING 10.0.0.2 (10.0.0.2) 56(84) bytes of data.
+
+--- 10.0.0.2 ping statistics ---
+2 packets transmitted, 0 received, 100% packet loss, time 1018ms
+
+root@tveggala:/SDE/bf-sde-9.13.1# arp
+Address                  HWtype  HWaddress           Flags Mask            Iface
+10.0.0.2                 ether   b6:71:a4:b0:eb:b2   CM                    veth0
+root@tveggala:/SDE/bf-sde-9.13.1#
+root@tveggala:/SDE/bf-sde-9.13.1# ping 10.0.0.2
+PING 10.0.0.2 (10.0.0.2) 56(84) bytes of data.
+
+--- 10.0.0.2 ping statistics ---
+6 packets transmitted, 0 received, 100% packet loss, time 5114ms
+
+root@tveggala:/SDE/bf-sde-9.13.1# arp
+Address                  HWtype  HWaddress           Flags Mask            Iface
+10.0.0.2                 ether   b6:71:a4:b0:eb:b2   CM                    veth0
+root@tveggala:/SDE/bf-sde-9.13.1#
+root@tveggala:/SDE/bf-sde-9.13.1#
+root@tveggala:/SDE/bf-sde-9.13.1# ifconfig
+veth0: flags=4099<UP,BROADCAST,MULTICAST>  mtu 1500
+        inet 10.0.0.1  netmask 255.255.255.0  broadcast 0.0.0.0
+        ether fa:fa:b4:90:00:97  txqueuelen 1000  (Ethernet)
+        RX packets 0  bytes 0 (0.0 B)
+        RX errors 0  dropped 0  overruns 0  frame 0
+        TX packets 0  bytes 0 (0.0 B)
+        TX errors 0  dropped 0 overruns 0  carrier 0  collisions 0
+
+root@tveggala:/SDE/bf-sde-9.13.1#
+root@tveggala:/SDE/bf-sde-9.13.1#
+root@tveggala:/SDE/bf-sde-9.13.1#
+root@tveggala:/SDE/bf-sde-9.13.1#
+root@tveggala:/SDE/bf-sde-9.13.1#
+root@tveggala:/SDE/bf-sde-9.13.1# sudo scapy
+INFO: Can't import PyX. Won't be able to use psdump() or pdfdump().
+INFO: No IPv6 support in kernel
+WARNING: No alternative Python interpreters found ! Using standard Python shell instead.
+INFO: Using the default Python shell: History is disabled.
+
+                     aSPY//YASa
+             apyyyyCY//////////YCa       |
+            sY//////YSpcs  scpCY//Pp     | Welcome to Scapy
+ ayp ayyyyyyySCP//Pp           syY//C    | Version 2.6.1
+ AYAsAYYYYYYYY///Ps              cY//S   |
+         pCCCCY//p          cSSps y//Y   | https://github.com/secdev/scapy
+         SPPPP///a          pP///AC//Y   |
+              A//A            cyP////C   | Have fun!
+              p///Ac            sC///a   |
+              P////YCpc           A//A   | Wanna support scapy? Star us on
+       scccccp///pSP///p          p//Y   | GitHub!
+      sY/////////y  caa           S//P   |             -- Satoshi Nakamoto
+       cayCyayP//Ya              pY/Ya   |
+        sY/PsY////YCc          aC//Yp
+         sc  sccaCY//PCypaapyCP//YSs
+                  spCPY//////YPSps
+                       ccaacs
+
+>>> sendp(Ether()/IP(dst="10.0.0.2"), iface="veth0")
+WARNING: MAC address to reach destination not found. Using broadcast.
+.
+Sent 1 packets.
+>>> sendp(Ether()/IP(dst="10.0.0.2"), iface="veth0")
+WARNING: MAC address to reach destination not found. Using broadcast.
+.
+Sent 1 packets.
+>>> sendp(Ether()/IP(dst="10.0.0.2"), iface="veth0")
+WARNING: MAC address to reach destination not found. Using broadcast.
+.
+Sent 1 packets.
+>>>
+>>>
+>>>
+>>> sendp(Ether()/IP(dst="10.0.0.2")/MA, iface="veth0")
+MAC(        MACField(   MACsecSCI(  MANUFDB     MAX_SIZE
+>>>
+>>>
+>>>
+>>>
+>>> sendp(Ether()/IP(dst="10.0.0.2"), iface="veth0")
+WARNING: MAC address to reach destination not found. Using broadcast.
+.
+Sent 1 packets.
+>>>
+>>>
+>>> sendp(Ether()/IP(dst="10.0.0.2"), iface="veth0")
+WARNING: MAC address to reach destination not found. Using broadcast.
+.
+Sent 1 packets.
+>>>
+>>>
+>>> sendp(Ether()/IP(dst="10.0.0.2"), iface="veth0")
+WARNING: MAC address to reach destination not found. Using broadcast.
+.
+Sent 1 packets.
+>>> sendp(Ether()/IP(dst="10.0.0.1"), iface="veth2")
+/usr/lib/python3/dist-packages/apport/report.py:13: DeprecationWarning: the imp module is deprecated in favour of importlib; see the module's documentation for alternative uses
+  import fnmatch, glob, traceback, errno, sys, atexit, imp, stat
+Traceback (most recent call last):
+  File "/usr/lib/python3.8/code.py", line 90, in runcode
+    exec(code, self.locals)
+  File "<console>", line 1, in <module>
+  File "/usr/local/lib/python3.8/dist-packages/scapy/sendrecv.py", line 519, in sendp
+    return _send(
+  File "/usr/local/lib/python3.8/dist-packages/scapy/sendrecv.py", line 445, in _send
+    iface = resolve_iface(iface or conf.iface)
+  File "/usr/local/lib/python3.8/dist-packages/scapy/interfaces.py", line 434, in resolve_iface
+    return resolve_iface(dev, retry=False)
+  File "/usr/local/lib/python3.8/dist-packages/scapy/interfaces.py", line 431, in resolve_iface
+    raise ValueError("Interface '%s' not found !" % dev)
+ValueError: Interface 'veth2' not found !
+>>> sendp(Ether()/IP(dst="10.0.0.1"), iface="veth0")
+WARNING: MAC address to reach destination not found. Using broadcast.
+.
+Sent 1 packets.
+>>>
+>>>
+>>> sendp(Ether()/IP(dst="10.0.0.1"), iface="veth1")
+WARNING: MAC address to reach destination not found. Using broadcast.
+.
+Sent 1 packets.
+>>>
+>>>
+>>>
+>>> sendp(Ether()/IP(dst="10.0.0.2"), iface="veth0")
+WARNING: MAC address to reach destination not found. Using broadcast.
+.
+Sent 1 packets.
+>>>
+>>>
+>>> sendp(Ether()/IP(dst="10.0.0.2"), iface="veth0")
+WARNING: MAC address to reach destination not found. Using broadcast.
+.
+Sent 1 packets.
+>>>
+>>>
+>>> sendp(Ether()/IP(dst="10.0.0.1"), iface="veth0")
+WARNING: MAC address to reach destination not found. Using broadcast.
+.
+Sent 1 packets.
+>>> sendp(Ether()/IP(dst="10.0.0.1"), iface="veth0")
+WARNING: MAC address to reach destination not found. Using broadcast.
+.
+Sent 1 packets.
+>>>
+now exiting InteractiveConsole...
+root@tveggala:/SDE/bf-sde-9.13.1# route
+Kernel IP routing table
+Destination     Gateway         Genmask         Flags Metric Ref    Use Iface
+10.0.0.0        0.0.0.0         255.255.255.0   U     0      0        0 veth0
+root@tveggala:/SDE/bf-sde-9.13.1#
+root@tveggala:/SDE/bf-sde-9.13.1#
+root@tveggala:/SDE/bf-sde-9.13.1# sudo scapy
+INFO: Can't import PyX. Won't be able to use psdump() or pdfdump().
+WARNING: No alternative Python interpreters found ! Using standard Python shell instead.
+INFO: Using the default Python shell: History is disabled.
+
+                     aSPY//YASa
+             apyyyyCY//////////YCa       |
+            sY//////YSpcs  scpCY//Pp     | Welcome to Scapy
+ ayp ayyyyyyySCP//Pp           syY//C    | Version 2.6.1
+ AYAsAYYYYYYYY///Ps              cY//S   |
+         pCCCCY//p          cSSps y//Y   | https://github.com/secdev/scapy
+         SPPPP///a          pP///AC//Y   |
+              A//A            cyP////C   | Have fun!
+              p///Ac            sC///a   |
+              P////YCpc           A//A   | Craft me if you can.
+       scccccp///pSP///p          p//Y   |                   -- IPv6 layer
+      sY/////////y  caa           S//P   |
+       cayCyayP//Ya              pY/Ya
+        sY/PsY////YCc          aC//Yp
+         sc  sccaCY//PCypaapyCP//YSs
+                  spCPY//////YPSps
+                       ccaacs
+
+>>> sendp(Ether()/IP(dst="10.0.0.1"), iface="veth0")
+WARNING: MAC address to reach destination not found. Using broadcast.
+.
+Sent 1 packets.
+>>> sendp(Ether()/IP(dst="10.0.0.2"), iface="veth0")
+WARNING: MAC address to reach destination not found. Using broadcast.
+.
+Sent 1 packets.
+>>>
+>>>
+>>> Connection to 127.0.0.1 closed by remote host.
+Connection to 127.0.0.1 closed.
+                                                                                                                                                       ✗
+
+  25/11/2024   11:47.31   /home/mobaxterm 
+                                                                                                                                                       ✗
+
+  25/11/2024   11:47.51   /home/mobaxterm  ssh -p 9891 tveggala@1                                                                              27.0.0.1
+tveggala@127.0.0.1's password:
+Welcome to Ubuntu 20.04.6 LTS (GNU/Linux 5.15.0-126-generic x86_64)
+
+ * Documentation:  https://help.ubuntu.com
+ * Management:     https://landscape.canonical.com
+ * Support:        https://ubuntu.com/advantage
+
+ * Introducing Expanded Security Maintenance for Applications.
+   Receive updates to over 25,000 software packages with your
+   Ubuntu Pro subscription. Free for personal use.
+
+     https://ubuntu.com/pro
+
+Expanded Security Maintenance for Applications is not enabled.
+
+0 updates can be applied immediately.
+
+Enable ESM Apps to receive additional future security updates.
+See https://ubuntu.com/esm or run: sudo pro status
+
+New release '22.04.5 LTS' available.
+Run 'do-release-upgrade' to upgrade to it.
+
+Your Hardware Enablement Stack (HWE) is supported until April 2025.
+Last login: Mon Nov 25 11:48:46 2024 from 10.0.2.2
+tveggala@tveggala:~$ sudo -i
+[sudo] password for tveggala:
+root@tveggala:~# cd /SDE/bf-sde-9.13.1/
+root@tveggala:/SDE/bf-sde-9.13.1#
+root@tveggala:/SDE/bf-sde-9.13.1#
+root@tveggala:/SDE/bf-sde-9.13.1#
+root@tveggala:/SDE/bf-sde-9.13.1#
+root@tveggala:/SDE/bf-sde-9.13.1#
+root@tveggala:/SDE/bf-sde-9.13.1# . /SDE/bf-sde-9.13.1/tools/set_sde.bash
+Using bf-sde-9.13.1 in /SDE/bf-sde-9.13.1
+root@tveggala:/SDE/bf-sde-9.13.1# ifconfig
+enp0s3: flags=4163<UP,BROADCAST,RUNNING,MULTICAST>  mtu 1500
+        inet 10.0.2.15  netmask 255.255.255.0  broadcast 10.0.2.255
+        inet6 fe80::acda:6ff8:e27f:3d73  prefixlen 64  scopeid 0x20<link>
+        ether 08:00:27:fa:f1:7e  txqueuelen 1000  (Ethernet)
+        RX packets 1464  bytes 424968 (424.9 KB)
+        RX errors 0  dropped 0  overruns 0  frame 0
+        TX packets 923  bytes 113740 (113.7 KB)
+        TX errors 0  dropped 0 overruns 0  carrier 0  collisions 0
+
+lo: flags=73<UP,LOOPBACK,RUNNING>  mtu 65536
+        inet 127.0.0.1  netmask 255.0.0.0
+        inet6 ::1  prefixlen 128  scopeid 0x10<host>
+        loop  txqueuelen 1000  (Local Loopback)
+        RX packets 426  bytes 35042 (35.0 KB)
+        RX errors 0  dropped 0  overruns 0  frame 0
+        TX packets 426  bytes 35042 (35.0 KB)
+        TX errors 0  dropped 0 overruns 0  carrier 0  collisions 0
+
+veth0: flags=4163<UP,BROADCAST,RUNNING,MULTICAST>  mtu 10240
+        ether f2:de:fb:d8:33:2e  txqueuelen 1000  (Ethernet)
+        RX packets 1  bytes 90 (90.0 B)
+        RX errors 0  dropped 0  overruns 0  frame 0
+        TX packets 1  bytes 90 (90.0 B)
+        TX errors 0  dropped 0 overruns 0  carrier 0  collisions 0
+
+veth1: flags=4163<UP,BROADCAST,RUNNING,MULTICAST>  mtu 10240
+        ether 36:35:e7:0f:0d:4e  txqueuelen 1000  (Ethernet)
+        RX packets 1  bytes 90 (90.0 B)
+        RX errors 0  dropped 0  overruns 0  frame 0
+        TX packets 1  bytes 90 (90.0 B)
+        TX errors 0  dropped 0 overruns 0  carrier 0  collisions 0
+
+veth2: flags=4163<UP,BROADCAST,RUNNING,MULTICAST>  mtu 10240
+        ether 9e:e9:9c:fa:23:49  txqueuelen 1000  (Ethernet)
+        RX packets 1  bytes 90 (90.0 B)
+        RX errors 0  dropped 0  overruns 0  frame 0
+        TX packets 1  bytes 90 (90.0 B)
+        TX errors 0  dropped 0 overruns 0  carrier 0  collisions 0
+
+veth3: flags=4163<UP,BROADCAST,RUNNING,MULTICAST>  mtu 10240
+        ether ca:97:36:02:0e:cd  txqueuelen 1000  (Ethernet)
+        RX packets 1  bytes 90 (90.0 B)
+        RX errors 0  dropped 0  overruns 0  frame 0
+        TX packets 1  bytes 90 (90.0 B)
+        TX errors 0  dropped 0 overruns 0  carrier 0  collisions 0
+
+veth4: flags=4163<UP,BROADCAST,RUNNING,MULTICAST>  mtu 10240
+        ether 52:2b:c3:ff:40:c8  txqueuelen 1000  (Ethernet)
+        RX packets 1  bytes 90 (90.0 B)
+        RX errors 0  dropped 0  overruns 0  frame 0
+        TX packets 1  bytes 90 (90.0 B)
+        TX errors 0  dropped 0 overruns 0  carrier 0  collisions 0
+
+veth5: flags=4163<UP,BROADCAST,RUNNING,MULTICAST>  mtu 10240
+        ether 32:56:a8:a7:83:bb  txqueuelen 1000  (Ethernet)
+        RX packets 1  bytes 90 (90.0 B)
+        RX errors 0  dropped 0  overruns 0  frame 0
+        TX packets 1  bytes 90 (90.0 B)
+        TX errors 0  dropped 0 overruns 0  carrier 0  collisions 0
+
+veth6: flags=4163<UP,BROADCAST,RUNNING,MULTICAST>  mtu 10240
+        ether 7a:d4:c4:2c:57:0f  txqueuelen 1000  (Ethernet)
+        RX packets 1  bytes 90 (90.0 B)
+        RX errors 0  dropped 0  overruns 0  frame 0
+        TX packets 1  bytes 90 (90.0 B)
+        TX errors 0  dropped 0 overruns 0  carrier 0  collisions 0
+
+veth7: flags=4163<UP,BROADCAST,RUNNING,MULTICAST>  mtu 10240
+        ether e2:9f:8e:c0:ad:e2  txqueuelen 1000  (Ethernet)
+        RX packets 1  bytes 90 (90.0 B)
+        RX errors 0  dropped 0  overruns 0  frame 0
+        TX packets 1  bytes 90 (90.0 B)
+        TX errors 0  dropped 0 overruns 0  carrier 0  collisions 0
+
+veth8: flags=4163<UP,BROADCAST,RUNNING,MULTICAST>  mtu 10240
+        ether 7e:a0:87:67:a8:72  txqueuelen 1000  (Ethernet)
+        RX packets 1  bytes 90 (90.0 B)
+        RX errors 0  dropped 0  overruns 0  frame 0
+        TX packets 1  bytes 90 (90.0 B)
+        TX errors 0  dropped 0 overruns 0  carrier 0  collisions 0
+
+veth9: flags=4163<UP,BROADCAST,RUNNING,MULTICAST>  mtu 10240
+        ether f2:34:30:64:38:28  txqueuelen 1000  (Ethernet)
+        RX packets 1  bytes 90 (90.0 B)
+        RX errors 0  dropped 0  overruns 0  frame 0
+        TX packets 1  bytes 90 (90.0 B)
+        TX errors 0  dropped 0 overruns 0  carrier 0  collisions 0
+
+veth10: flags=4163<UP,BROADCAST,RUNNING,MULTICAST>  mtu 10240
+        ether e2:be:11:d3:a6:99  txqueuelen 1000  (Ethernet)
+        RX packets 1  bytes 90 (90.0 B)
+        RX errors 0  dropped 0  overruns 0  frame 0
+        TX packets 1  bytes 90 (90.0 B)
+        TX errors 0  dropped 0 overruns 0  carrier 0  collisions 0
+
+veth11: flags=4163<UP,BROADCAST,RUNNING,MULTICAST>  mtu 10240
+        ether c2:e6:2b:22:87:98  txqueuelen 1000  (Ethernet)
+        RX packets 1  bytes 90 (90.0 B)
+        RX errors 0  dropped 0  overruns 0  frame 0
+        TX packets 1  bytes 90 (90.0 B)
+        TX errors 0  dropped 0 overruns 0  carrier 0  collisions 0
+
+veth12: flags=4163<UP,BROADCAST,RUNNING,MULTICAST>  mtu 10240
+        ether a2:95:fd:45:bf:c1  txqueuelen 1000  (Ethernet)
+        RX packets 1  bytes 90 (90.0 B)
+        RX errors 0  dropped 0  overruns 0  frame 0
+        TX packets 1  bytes 90 (90.0 B)
+        TX errors 0  dropped 0 overruns 0  carrier 0  collisions 0
+
+veth13: flags=4163<UP,BROADCAST,RUNNING,MULTICAST>  mtu 10240
+        ether 52:5c:e4:27:01:60  txqueuelen 1000  (Ethernet)
+        RX packets 1  bytes 90 (90.0 B)
+        RX errors 0  dropped 0  overruns 0  frame 0
+        TX packets 1  bytes 90 (90.0 B)
+        TX errors 0  dropped 0 overruns 0  carrier 0  collisions 0
+
+veth14: flags=4163<UP,BROADCAST,RUNNING,MULTICAST>  mtu 10240
+        ether 86:35:58:c3:10:14  txqueuelen 1000  (Ethernet)
+        RX packets 1  bytes 90 (90.0 B)
+        RX errors 0  dropped 0  overruns 0  frame 0
+        TX packets 1  bytes 90 (90.0 B)
+        TX errors 0  dropped 0 overruns 0  carrier 0  collisions 0
+
+veth15: flags=4163<UP,BROADCAST,RUNNING,MULTICAST>  mtu 10240
+        ether 5a:e7:41:7a:8e:2e  txqueuelen 1000  (Ethernet)
+        RX packets 1  bytes 90 (90.0 B)
+        RX errors 0  dropped 0  overruns 0  frame 0
+        TX packets 1  bytes 90 (90.0 B)
+        TX errors 0  dropped 0 overruns 0  carrier 0  collisions 0
+
+veth16: flags=4163<UP,BROADCAST,RUNNING,MULTICAST>  mtu 10240
+        ether c6:72:67:00:03:65  txqueuelen 1000  (Ethernet)
+        RX packets 1  bytes 90 (90.0 B)
+        RX errors 0  dropped 0  overruns 0  frame 0
+        TX packets 1  bytes 90 (90.0 B)
+        TX errors 0  dropped 0 overruns 0  carrier 0  collisions 0
+
+veth17: flags=4163<UP,BROADCAST,RUNNING,MULTICAST>  mtu 10240
+        ether ca:64:97:2b:2e:b9  txqueuelen 1000  (Ethernet)
+        RX packets 1  bytes 90 (90.0 B)
+        RX errors 0  dropped 0  overruns 0  frame 0
+        TX packets 1  bytes 90 (90.0 B)
+        TX errors 0  dropped 0 overruns 0  carrier 0  collisions 0
+
+veth18: flags=4163<UP,BROADCAST,RUNNING,MULTICAST>  mtu 10240
+        ether 66:ca:7d:94:58:dd  txqueuelen 1000  (Ethernet)
+        RX packets 1  bytes 90 (90.0 B)
+        RX errors 0  dropped 0  overruns 0  frame 0
+        TX packets 1  bytes 90 (90.0 B)
+        TX errors 0  dropped 0 overruns 0  carrier 0  collisions 0
+
+veth19: flags=4163<UP,BROADCAST,RUNNING,MULTICAST>  mtu 10240
+        ether 86:1f:53:98:53:b6  txqueuelen 1000  (Ethernet)
+        RX packets 1  bytes 90 (90.0 B)
+        RX errors 0  dropped 0  overruns 0  frame 0
+        TX packets 1  bytes 90 (90.0 B)
+        TX errors 0  dropped 0 overruns 0  carrier 0  collisions 0
+
+veth20: flags=4163<UP,BROADCAST,RUNNING,MULTICAST>  mtu 10240
+        ether 4e:a5:d6:d0:74:99  txqueuelen 1000  (Ethernet)
+        RX packets 1  bytes 90 (90.0 B)
+        RX errors 0  dropped 0  overruns 0  frame 0
+        TX packets 1  bytes 90 (90.0 B)
+        TX errors 0  dropped 0 overruns 0  carrier 0  collisions 0
+
+veth21: flags=4163<UP,BROADCAST,RUNNING,MULTICAST>  mtu 10240
+        ether 3e:08:72:2b:b9:9e  txqueuelen 1000  (Ethernet)
+        RX packets 1  bytes 90 (90.0 B)
+        RX errors 0  dropped 0  overruns 0  frame 0
+        TX packets 1  bytes 90 (90.0 B)
+        TX errors 0  dropped 0 overruns 0  carrier 0  collisions 0
+
+veth22: flags=4163<UP,BROADCAST,RUNNING,MULTICAST>  mtu 10240
+        ether 2e:b9:fa:ba:53:b5  txqueuelen 1000  (Ethernet)
+        RX packets 1  bytes 90 (90.0 B)
+        RX errors 0  dropped 0  overruns 0  frame 0
+        TX packets 1  bytes 90 (90.0 B)
+        TX errors 0  dropped 0 overruns 0  carrier 0  collisions 0
+
+veth23: flags=4163<UP,BROADCAST,RUNNING,MULTICAST>  mtu 10240
+        ether 9e:3e:6b:7e:d1:a8  txqueuelen 1000  (Ethernet)
+        RX packets 1  bytes 90 (90.0 B)
+        RX errors 0  dropped 0  overruns 0  frame 0
+        TX packets 1  bytes 90 (90.0 B)
+        TX errors 0  dropped 0 overruns 0  carrier 0  collisions 0
+
+veth24: flags=4163<UP,BROADCAST,RUNNING,MULTICAST>  mtu 10240
+        ether c6:01:26:b1:e7:47  txqueuelen 1000  (Ethernet)
+        RX packets 1  bytes 90 (90.0 B)
+        RX errors 0  dropped 0  overruns 0  frame 0
+        TX packets 1  bytes 90 (90.0 B)
+        TX errors 0  dropped 0 overruns 0  carrier 0  collisions 0
+
+veth25: flags=4163<UP,BROADCAST,RUNNING,MULTICAST>  mtu 10240
+        ether 6e:c5:89:08:79:d9  txqueuelen 1000  (Ethernet)
+        RX packets 1  bytes 90 (90.0 B)
+        RX errors 0  dropped 0  overruns 0  frame 0
+        TX packets 1  bytes 90 (90.0 B)
+        TX errors 0  dropped 0 overruns 0  carrier 0  collisions 0
+
+veth26: flags=4163<UP,BROADCAST,RUNNING,MULTICAST>  mtu 10240
+        ether 56:ed:5d:af:ed:03  txqueuelen 1000  (Ethernet)
+        RX packets 1  bytes 90 (90.0 B)
+        RX errors 0  dropped 0  overruns 0  frame 0
+        TX packets 1  bytes 90 (90.0 B)
+        TX errors 0  dropped 0 overruns 0  carrier 0  collisions 0
+
+veth27: flags=4163<UP,BROADCAST,RUNNING,MULTICAST>  mtu 10240
+        ether c6:7e:92:e5:67:6d  txqueuelen 1000  (Ethernet)
+        RX packets 1  bytes 90 (90.0 B)
+        RX errors 0  dropped 0  overruns 0  frame 0
+        TX packets 1  bytes 90 (90.0 B)
+        TX errors 0  dropped 0 overruns 0  carrier 0  collisions 0
+
+veth28: flags=4163<UP,BROADCAST,RUNNING,MULTICAST>  mtu 10240
+        ether ea:d8:dd:7b:81:61  txqueuelen 1000  (Ethernet)
+        RX packets 1  bytes 90 (90.0 B)
+        RX errors 0  dropped 0  overruns 0  frame 0
+        TX packets 1  bytes 90 (90.0 B)
+        TX errors 0  dropped 0 overruns 0  carrier 0  collisions 0
+
+veth29: flags=4163<UP,BROADCAST,RUNNING,MULTICAST>  mtu 10240
+        ether 5e:f3:fb:2f:78:67  txqueuelen 1000  (Ethernet)
+        RX packets 1  bytes 90 (90.0 B)
+        RX errors 0  dropped 0  overruns 0  frame 0
+        TX packets 1  bytes 90 (90.0 B)
+        TX errors 0  dropped 0 overruns 0  carrier 0  collisions 0
+
+veth30: flags=4163<UP,BROADCAST,RUNNING,MULTICAST>  mtu 10240
+        ether 16:b2:00:fc:a4:4a  txqueuelen 1000  (Ethernet)
+        RX packets 1  bytes 90 (90.0 B)
+        RX errors 0  dropped 0  overruns 0  frame 0
+        TX packets 1  bytes 90 (90.0 B)
+        TX errors 0  dropped 0 overruns 0  carrier 0  collisions 0
+
+veth31: flags=4163<UP,BROADCAST,RUNNING,MULTICAST>  mtu 10240
+        ether 92:aa:b3:05:89:28  txqueuelen 1000  (Ethernet)
+        RX packets 1  bytes 90 (90.0 B)
+        RX errors 0  dropped 0  overruns 0  frame 0
+        TX packets 1  bytes 90 (90.0 B)
+        TX errors 0  dropped 0 overruns 0  carrier 0  collisions 0
+
+veth32: flags=4163<UP,BROADCAST,RUNNING,MULTICAST>  mtu 10240
+        ether ba:8e:65:97:3f:68  txqueuelen 1000  (Ethernet)
+        RX packets 1  bytes 90 (90.0 B)
+        RX errors 0  dropped 0  overruns 0  frame 0
+        TX packets 1  bytes 90 (90.0 B)
+        TX errors 0  dropped 0 overruns 0  carrier 0  collisions 0
+
+veth33: flags=4163<UP,BROADCAST,RUNNING,MULTICAST>  mtu 10240
+        ether 92:01:e2:75:f0:bd  txqueuelen 1000  (Ethernet)
+        RX packets 1  bytes 90 (90.0 B)
+        RX errors 0  dropped 0  overruns 0  frame 0
+        TX packets 1  bytes 90 (90.0 B)
+        TX errors 0  dropped 0 overruns 0  carrier 0  collisions 0
+
+veth34: flags=4163<UP,BROADCAST,RUNNING,MULTICAST>  mtu 10240
+        ether c2:fd:19:dd:df:22  txqueuelen 1000  (Ethernet)
+        RX packets 1  bytes 90 (90.0 B)
+        RX errors 0  dropped 0  overruns 0  frame 0
+        TX packets 1  bytes 90 (90.0 B)
+        TX errors 0  dropped 0 overruns 0  carrier 0  collisions 0
+
+veth35: flags=4163<UP,BROADCAST,RUNNING,MULTICAST>  mtu 10240
+        ether 82:13:40:b0:6b:57  txqueuelen 1000  (Ethernet)
+        RX packets 1  bytes 90 (90.0 B)
+        RX errors 0  dropped 0  overruns 0  frame 0
+        TX packets 1  bytes 90 (90.0 B)
+        TX errors 0  dropped 0 overruns 0  carrier 0  collisions 0
+
+veth36: flags=4163<UP,BROADCAST,RUNNING,MULTICAST>  mtu 10240
+        ether ea:ce:40:01:e0:b4  txqueuelen 1000  (Ethernet)
+        RX packets 1  bytes 90 (90.0 B)
+        RX errors 0  dropped 0  overruns 0  frame 0
+        TX packets 1  bytes 90 (90.0 B)
+        TX errors 0  dropped 0 overruns 0  carrier 0  collisions 0
+
+veth37: flags=4163<UP,BROADCAST,RUNNING,MULTICAST>  mtu 10240
+        ether 66:06:bc:16:5a:cc  txqueuelen 1000  (Ethernet)
+        RX packets 1  bytes 90 (90.0 B)
+        RX errors 0  dropped 0  overruns 0  frame 0
+        TX packets 1  bytes 90 (90.0 B)
+        TX errors 0  dropped 0 overruns 0  carrier 0  collisions 0
+
+veth38: flags=4163<UP,BROADCAST,RUNNING,MULTICAST>  mtu 10240
+        ether 72:29:bc:05:64:04  txqueuelen 1000  (Ethernet)
+        RX packets 1  bytes 90 (90.0 B)
+        RX errors 0  dropped 0  overruns 0  frame 0
+        TX packets 2  bytes 176 (176.0 B)
+        TX errors 0  dropped 0 overruns 0  carrier 0  collisions 0
+
+veth39: flags=4163<UP,BROADCAST,RUNNING,MULTICAST>  mtu 10240
+        ether 82:60:ef:b1:c2:da  txqueuelen 1000  (Ethernet)
+        RX packets 2  bytes 176 (176.0 B)
+        RX errors 0  dropped 0  overruns 0  frame 0
+        TX packets 1  bytes 90 (90.0 B)
+        TX errors 0  dropped 0 overruns 0  carrier 0  collisions 0
+
+veth40: flags=4163<UP,BROADCAST,RUNNING,MULTICAST>  mtu 10240
+        ether 82:82:a0:1a:aa:60  txqueuelen 1000  (Ethernet)
+        RX packets 1  bytes 90 (90.0 B)
+        RX errors 0  dropped 0  overruns 0  frame 0
+        TX packets 1  bytes 90 (90.0 B)
+        TX errors 0  dropped 0 overruns 0  carrier 0  collisions 0
+
+veth41: flags=4163<UP,BROADCAST,RUNNING,MULTICAST>  mtu 10240
+        ether 32:fb:98:8e:5a:e8  txqueuelen 1000  (Ethernet)
+        RX packets 1  bytes 90 (90.0 B)
+        RX errors 0  dropped 0  overruns 0  frame 0
+        TX packets 1  bytes 90 (90.0 B)
+        TX errors 0  dropped 0 overruns 0  carrier 0  collisions 0
+
+veth42: flags=4163<UP,BROADCAST,RUNNING,MULTICAST>  mtu 10240
+        ether 5a:9b:93:52:7a:66  txqueuelen 1000  (Ethernet)
+        RX packets 1  bytes 90 (90.0 B)
+        RX errors 0  dropped 0  overruns 0  frame 0
+        TX packets 1  bytes 90 (90.0 B)
+        TX errors 0  dropped 0 overruns 0  carrier 0  collisions 0
+
+veth43: flags=4163<UP,BROADCAST,RUNNING,MULTICAST>  mtu 10240
+        ether 1e:57:5b:84:97:18  txqueuelen 1000  (Ethernet)
+        RX packets 1  bytes 90 (90.0 B)
+        RX errors 0  dropped 0  overruns 0  frame 0
+        TX packets 1  bytes 90 (90.0 B)
+        TX errors 0  dropped 0 overruns 0  carrier 0  collisions 0
+
+veth44: flags=4163<UP,BROADCAST,RUNNING,MULTICAST>  mtu 10240
+        ether 0a:2d:13:26:02:8a  txqueuelen 1000  (Ethernet)
+        RX packets 1  bytes 90 (90.0 B)
+        RX errors 0  dropped 0  overruns 0  frame 0
+        TX packets 1  bytes 90 (90.0 B)
+        TX errors 0  dropped 0 overruns 0  carrier 0  collisions 0
+
+veth45: flags=4163<UP,BROADCAST,RUNNING,MULTICAST>  mtu 10240
+        ether 1e:cc:91:cd:f3:3d  txqueuelen 1000  (Ethernet)
+        RX packets 1  bytes 90 (90.0 B)
+        RX errors 0  dropped 0  overruns 0  frame 0
+        TX packets 1  bytes 90 (90.0 B)
+        TX errors 0  dropped 0 overruns 0  carrier 0  collisions 0
+
+veth46: flags=4163<UP,BROADCAST,RUNNING,MULTICAST>  mtu 10240
+        ether aa:86:16:b2:bb:39  txqueuelen 1000  (Ethernet)
+        RX packets 1  bytes 90 (90.0 B)
+        RX errors 0  dropped 0  overruns 0  frame 0
+        TX packets 1  bytes 90 (90.0 B)
+        TX errors 0  dropped 0 overruns 0  carrier 0  collisions 0
+
+veth47: flags=4163<UP,BROADCAST,RUNNING,MULTICAST>  mtu 10240
+        ether ba:ac:47:58:a4:f3  txqueuelen 1000  (Ethernet)
+        RX packets 1  bytes 90 (90.0 B)
+        RX errors 0  dropped 0  overruns 0  frame 0
+        TX packets 1  bytes 90 (90.0 B)
+        TX errors 0  dropped 0 overruns 0  carrier 0  collisions 0
+
+veth48: flags=4163<UP,BROADCAST,RUNNING,MULTICAST>  mtu 10240
+        ether 06:83:4b:dd:95:2e  txqueuelen 1000  (Ethernet)
+        RX packets 1  bytes 90 (90.0 B)
+        RX errors 0  dropped 0  overruns 0  frame 0
+        TX packets 2  bytes 180 (180.0 B)
+        TX errors 0  dropped 0 overruns 0  carrier 0  collisions 0
+
+veth49: flags=4163<UP,BROADCAST,RUNNING,MULTICAST>  mtu 10240
+        ether 9e:f4:31:58:9f:2e  txqueuelen 1000  (Ethernet)
+        RX packets 2  bytes 180 (180.0 B)
+        RX errors 0  dropped 0  overruns 0  frame 0
+        TX packets 1  bytes 90 (90.0 B)
+        TX errors 0  dropped 0 overruns 0  carrier 0  collisions 0
+
+veth50: flags=4163<UP,BROADCAST,RUNNING,MULTICAST>  mtu 10240
+        ether 9e:75:62:fa:b0:30  txqueuelen 1000  (Ethernet)
+        RX packets 1  bytes 90 (90.0 B)
+        RX errors 0  dropped 0  overruns 0  frame 0
+        TX packets 1  bytes 90 (90.0 B)
+        TX errors 0  dropped 0 overruns 0  carrier 0  collisions 0
+
+veth51: flags=4163<UP,BROADCAST,RUNNING,MULTICAST>  mtu 10240
+        ether 1a:c9:71:d2:10:e9  txqueuelen 1000  (Ethernet)
+        RX packets 1  bytes 90 (90.0 B)
+        RX errors 0  dropped 0  overruns 0  frame 0
+        TX packets 1  bytes 90 (90.0 B)
+        TX errors 0  dropped 0 overruns 0  carrier 0  collisions 0
+
+veth52: flags=4163<UP,BROADCAST,RUNNING,MULTICAST>  mtu 10240
+        ether 62:30:5f:b2:4c:1c  txqueuelen 1000  (Ethernet)
+        RX packets 1  bytes 90 (90.0 B)
+        RX errors 0  dropped 0  overruns 0  frame 0
+        TX packets 1  bytes 90 (90.0 B)
+        TX errors 0  dropped 0 overruns 0  carrier 0  collisions 0
+
+veth53: flags=4163<UP,BROADCAST,RUNNING,MULTICAST>  mtu 10240
+        ether ea:11:35:02:a0:0c  txqueuelen 1000  (Ethernet)
+        RX packets 1  bytes 90 (90.0 B)
+        RX errors 0  dropped 0  overruns 0  frame 0
+        TX packets 1  bytes 90 (90.0 B)
+        TX errors 0  dropped 0 overruns 0  carrier 0  collisions 0
+
+veth54: flags=4163<UP,BROADCAST,RUNNING,MULTICAST>  mtu 10240
+        ether f2:ba:73:41:e6:44  txqueuelen 1000  (Ethernet)
+        RX packets 1  bytes 90 (90.0 B)
+        RX errors 0  dropped 0  overruns 0  frame 0
+        TX packets 1  bytes 90 (90.0 B)
+        TX errors 0  dropped 0 overruns 0  carrier 0  collisions 0
+
+veth55: flags=4163<UP,BROADCAST,RUNNING,MULTICAST>  mtu 10240
+        ether ae:03:9c:6c:13:43  txqueuelen 1000  (Ethernet)
+        RX packets 1  bytes 90 (90.0 B)
+        RX errors 0  dropped 0  overruns 0  frame 0
+        TX packets 1  bytes 90 (90.0 B)
+        TX errors 0  dropped 0 overruns 0  carrier 0  collisions 0
+
+veth56: flags=4163<UP,BROADCAST,RUNNING,MULTICAST>  mtu 10240
+        ether 2e:69:07:48:2a:bb  txqueuelen 1000  (Ethernet)
+        RX packets 2  bytes 176 (176.0 B)
+        RX errors 0  dropped 0  overruns 0  frame 0
+        TX packets 1  bytes 90 (90.0 B)
+        TX errors 0  dropped 0 overruns 0  carrier 0  collisions 0
+
+veth57: flags=4163<UP,BROADCAST,RUNNING,MULTICAST>  mtu 10240
+        ether da:d9:eb:bb:5e:a2  txqueuelen 1000  (Ethernet)
+        RX packets 1  bytes 90 (90.0 B)
+        RX errors 0  dropped 0  overruns 0  frame 0
+        TX packets 2  bytes 176 (176.0 B)
+        TX errors 0  dropped 0 overruns 0  carrier 0  collisions 0
+
+veth58: flags=4163<UP,BROADCAST,RUNNING,MULTICAST>  mtu 10240
+        ether 3e:bb:12:0c:16:50  txqueuelen 1000  (Ethernet)
+        RX packets 1  bytes 90 (90.0 B)
+        RX errors 0  dropped 0  overruns 0  frame 0
+        TX packets 1  bytes 90 (90.0 B)
+        TX errors 0  dropped 0 overruns 0  carrier 0  collisions 0
+
+veth59: flags=4163<UP,BROADCAST,RUNNING,MULTICAST>  mtu 10240
+        ether 6e:43:43:64:e4:fd  txqueuelen 1000  (Ethernet)
+        RX packets 1  bytes 90 (90.0 B)
+        RX errors 0  dropped 0  overruns 0  frame 0
+        TX packets 1  bytes 90 (90.0 B)
+        TX errors 0  dropped 0 overruns 0  carrier 0  collisions 0
+
+veth60: flags=4163<UP,BROADCAST,RUNNING,MULTICAST>  mtu 10240
+        ether d2:ed:3f:33:69:9c  txqueuelen 1000  (Ethernet)
+        RX packets 1  bytes 90 (90.0 B)
+        RX errors 0  dropped 0  overruns 0  frame 0
+        TX packets 1  bytes 90 (90.0 B)
+        TX errors 0  dropped 0 overruns 0  carrier 0  collisions 0
+
+veth61: flags=4163<UP,BROADCAST,RUNNING,MULTICAST>  mtu 10240
+        ether 7a:8b:8e:40:75:08  txqueuelen 1000  (Ethernet)
+        RX packets 1  bytes 90 (90.0 B)
+        RX errors 0  dropped 0  overruns 0  frame 0
+        TX packets 1  bytes 90 (90.0 B)
+        TX errors 0  dropped 0 overruns 0  carrier 0  collisions 0
+
+veth62: flags=4163<UP,BROADCAST,RUNNING,MULTICAST>  mtu 10240
+        ether 1e:fd:ef:f4:ad:14  txqueuelen 1000  (Ethernet)
+        RX packets 1  bytes 90 (90.0 B)
+        RX errors 0  dropped 0  overruns 0  frame 0
+        TX packets 1  bytes 90 (90.0 B)
+        TX errors 0  dropped 0 overruns 0  carrier 0  collisions 0
+
+veth63: flags=4163<UP,BROADCAST,RUNNING,MULTICAST>  mtu 10240
+        ether 36:0b:e3:eb:99:ab  txqueuelen 1000  (Ethernet)
+        RX packets 1  bytes 90 (90.0 B)
+        RX errors 0  dropped 0  overruns 0  frame 0
+        TX packets 1  bytes 90 (90.0 B)
+        TX errors 0  dropped 0 overruns 0  carrier 0  collisions 0
+
+veth250: flags=4163<UP,BROADCAST,RUNNING,MULTICAST>  mtu 10240
+        ether a2:90:14:7f:a5:4e  txqueuelen 1000  (Ethernet)
+        RX packets 1  bytes 90 (90.0 B)
+        RX errors 0  dropped 0  overruns 0  frame 0
+        TX packets 1  bytes 90 (90.0 B)
+        TX errors 0  dropped 0 overruns 0  carrier 0  collisions 0
+
+veth251: flags=4163<UP,BROADCAST,RUNNING,MULTICAST>  mtu 10240
+        ether 2e:ff:d5:a7:74:51  txqueuelen 1000  (Ethernet)
+        RX packets 1  bytes 90 (90.0 B)
+        RX errors 0  dropped 0  overruns 0  frame 0
+        TX packets 1  bytes 90 (90.0 B)
+        TX errors 0  dropped 0 overruns 0  carrier 0  collisions 0
+
+root@tveggala:/SDE/bf-sde-9.13.1# ip netns exec client bash
+root@tveggala:/SDE/bf-sde-9.13.1#
+root@tveggala:/SDE/bf-sde-9.13.1# ifconfig
+veth0: flags=4163<UP,BROADCAST,RUNNING,MULTICAST>  mtu 10240
+        inet 10.0.0.1  netmask 255.255.255.0  broadcast 0.0.0.0
+        inet6 fe80::f0de:fbff:fed8:332e  prefixlen 64  scopeid 0x20<link>
+        ether f2:de:fb:d8:33:2e  txqueuelen 1000  (Ethernet)
+        RX packets 1  bytes 90 (90.0 B)
+        RX errors 0  dropped 0  overruns 0  frame 0
+        TX packets 10  bytes 816 (816.0 B)
+        TX errors 0  dropped 0 overruns 0  carrier 0  collisions 0
+
+root@tveggala:/SDE/bf-sde-9.13.1# arp
+Address                  HWtype  HWaddress           Flags Mask            Iface
+10.0.0.2                 ether   9e:e9:9c:fa:23:49   CM                    veth0
+root@tveggala:/SDE/bf-sde-9.13.1# ip netns
+server
+client
+root@tveggala:/SDE/bf-sde-9.13.1# ping 10.0.02
+PING 10.0.02 (10.0.0.2) 56(84) bytes of data.
+--- 10.0.02 ping statistics ---
+2 packets transmitted, 0 received, 100% packet loss, time 1019ms
+
+root@tveggala:/SDE/bf-sde-9.13.1# ping 10.0.0.2
+PING 10.0.0.2 (10.0.0.2) 56(84) bytes of data.
+
+--- 10.0.0.2 ping statistics ---
+2 packets transmitted, 0 received, 100% packet loss, time 1031ms
+
+root@tveggala:/SDE/bf-sde-9.13.1# ping 10.0.0.1
+PING 10.0.0.1 (10.0.0.1) 56(84) bytes of data.
+
+--- 10.0.0.1 ping statistics ---
+2 packets transmitted, 0 received, 100% packet loss, time 1006ms
+
+root@tveggala:/SDE/bf-sde-9.13.1#
+root@tveggala:/SDE/bf-sde-9.13.1#
+root@tveggala:/SDE/bf-sde-9.13.1#
+root@tveggala:/SDE/bf-sde-9.13.1# ping 10.0.0.2
+PING 10.0.0.2 (10.0.0.2) 56(84) bytes of data.
+
+--- 10.0.0.2 ping statistics ---
+7 packets transmitted, 0 received, 100% packet loss, time 6149ms
+
+root@tveggala:/SDE/bf-sde-9.13.1#
+root@tveggala:/SDE/bf-sde-9.13.1# ping 10.0.0.1
+PING 10.0.0.1 (10.0.0.1) 56(84) bytes of data.
+
+--- 10.0.0.1 ping statistics ---
+1 packets transmitted, 0 received, 100% packet loss, time 0ms
+
+root@tveggala:/SDE/bf-sde-9.13.1# ping 10.0.0.1
+PING 10.0.0.1 (10.0.0.1) 56(84) bytes of data.
+
+--- 10.0.0.1 ping statistics ---
+3 packets transmitted, 0 received, 100% packet loss, time 2051ms
+
+root@tveggala:/SDE/bf-sde-9.13.1# ping 10.0.0.2
+PING 10.0.0.2 (10.0.0.2) 56(84) bytes of data.
+64 bytes from 10.0.0.2: icmp_seq=1 ttl=64 time=36.5 ms
+64 bytes from 10.0.0.2: icmp_seq=2 ttl=64 time=51.0 ms
+
+--- 10.0.0.2 ping statistics ---
+2 packets transmitted, 2 received, 0% packet loss, time 1002ms
+rtt min/avg/max/mdev = 36.527/43.777/51.028/7.250 ms
+root@tveggala:/SDE/bf-sde-9.13.1# ifconfig
+veth0: flags=4163<UP,BROADCAST,RUNNING,MULTICAST>  mtu 10240
+        inet 10.0.0.1  netmask 255.255.255.0  broadcast 0.0.0.0
+        inet6 fe80::f0de:fbff:fed8:332e  prefixlen 64  scopeid 0x20<link>
+        ether f2:de:fb:d8:33:2e  txqueuelen 1000  (Ethernet)
+        RX packets 3  bytes 286 (286.0 B)
+        RX errors 0  dropped 0  overruns 0  frame 0
+        TX packets 27  bytes 2370 (2.3 KB)
+        TX errors 0  dropped 0 overruns 0  carrier 0  collisions 0
+
+root@tveggala:/SDE/bf-sde-9.13.1# sudo scapy
+INFO: Can't import PyX. Won't be able to use psdump() or pdfdump().
+
+WARNING: No alternative Python interpreters found ! Using standard Python shell instead.
+INFO: Using the default Python shell: History is disabled.
+
+                     aSPY//YASa
+             apyyyyCY//////////YCa       |
+            sY//////YSpcs  scpCY//Pp     | Welcome to Scapy
+ ayp ayyyyyyySCP//Pp           syY//C    | Version 2.6.1
+ AYAsAYYYYYYYY///Ps              cY//S   |
+         pCCCCY//p          cSSps y//Y   | https://github.com/secdev/scapy
+         SPPPP///a          pP///AC//Y   |
+              A//A            cyP////C   | Have fun!
+              p///Ac            sC///a   |
+              P////YCpc           A//A   | Craft packets like it is your last
+       scccccp///pSP///p          p//Y   | day on earth.
+      sY/////////y  caa           S//P   |                      -- Lao-Tze
+       cayCyayP//Ya              pY/Ya   |
+        sY/PsY////YCc          aC//Yp
+         sc  sccaCY//PCypaapyCP//YSs
+                  spCPY//////YPSps
+                       ccaacs
+
+>>>
+>>>
+>>> sendp(Ether()/IP(dst="10.0.0.2"), iface="veth0")
+WARNING: MAC address to reach destination not found. Using broadcast.
+.
+Sent 1 packets.
+>>> sendp(Ether()/IP(dst="10.0.0.2")/TCP()/Payload="HelloWorld", iface="veth0")
+/usr/lib/python3/dist-packages/apport/report.py:13: DeprecationWarning: the imp module is deprecated in favour of importlib; see the module's documentation for alternative uses
+  import fnmatch, glob, traceback, errno, sys, atexit, imp, stat
+Traceback (most recent call last):
+  File "/usr/lib/python3.8/code.py", line 63, in runsource
+    code = self.compile(source, filename, symbol)
+  File "/usr/lib/python3.8/codeop.py", line 178, in __call__
+    return _maybe_compile(self.compiler, source, filename, symbol)
+  File "/usr/lib/python3.8/codeop.py", line 106, in _maybe_compile
+    raise err1
+  File "/usr/lib/python3.8/codeop.py", line 93, in _maybe_compile
+    code1 = compiler(source + "\n", filename, symbol)
+  File "/usr/lib/python3.8/codeop.py", line 143, in __call__
+    codeob = compile(source, filename, symbol, self.flags, 1)
+  File "<console>", line 1
+SyntaxError: expression cannot contain assignment, perhaps you meant "=="?
+>>>
+>>>
+>>>
+>>> sendp(Ether()/IP(dst="10.0.0.2")/TCP()/Raw(load='HelloWorld'), iface="veth0")
+WARNING: MAC address to reach destination not found. Using broadcast.
+.
+Sent 1 packets.
+>>>
+>>> sendp(Ether()/IP(dst="10.0.0.2")/TCP()/Raw(load='HelloWorld'), iface="veth0")
+WARNING: MAC address to reach destination not found. Using broadcast.
+.
+Sent 1 packets.
+>>>
+>>>
+>>>
+>>> sendp(Ether()/IP(dst="10.0.0.2")/TCP()/Raw(load='HelloWorld'), iface="veth0")
+WARNING: MAC address to reach destination not found. Using broadcast.
+.
+Sent 1 packets.
+>>>
+>>>
+>>>
+>>> sendp(Ether()/IP(dst="10.0.0.2")/TCP()/Raw(load='HelloWorld'), iface="veth0")
+WARNING: MAC address to reach destination not found. Using broadcast.
+.
+Sent 1 packets.

@@ -1,0 +1,820 @@
+     ┌────────────────────────────────────────────────────────────────────┐
+     │                • MobaXterm Personal Edition v24.2 •                │
+     │              (X server, SSH client and network tools)              │
+     │                                                                    │
+     │ ⮞ Your computer drives are accessible through the /drives path     │
+     │ ⮞ Your DISPLAY is set to 11.27.7.94:0.0                            │
+     │ ⮞ When using SSH, your remote DISPLAY is automatically forwarded   │
+     │ ⮞ Your HOME folder is not persistent: it will be erased on restart │
+     │ ⮞ Each command status is specified by a special symbol (✓ or ✗)    │
+     │                                                                    │
+     │ • Important:                                                       │
+     │ This is MobaXterm Personal Edition. The Professional edition       │
+     │ allows you to customize MobaXterm for your company: you can add    │
+     │ your own logo, your parameters, your welcome message and generate  │
+     │ either an MSI installation package or a portable executable.       │
+     │ We can also modify MobaXterm or develop the plugins you need.      │
+     │ For more information: https://mobaxterm.mobatek.net/download.html  │
+     └────────────────────────────────────────────────────────────────────┘
+
+  25/11/2024   08:24.10   /home/mobaxterm  ssh -p 9891 tveggala@127.0.0.1
+tveggala@127.0.0.1's password:
+Welcome to Ubuntu 20.04.6 LTS (GNU/Linux 5.15.0-126-generic x86_64)
+
+ * Documentation:  https://help.ubuntu.com
+ * Management:     https://landscape.canonical.com
+ * Support:        https://ubuntu.com/advantage
+
+ * Introducing Expanded Security Maintenance for Applications.
+   Receive updates to over 25,000 software packages with your
+   Ubuntu Pro subscription. Free for personal use.
+
+     https://ubuntu.com/pro
+
+Expanded Security Maintenance for Applications is not enabled.
+
+0 updates can be applied immediately.
+
+Enable ESM Apps to receive additional future security updates.
+See https://ubuntu.com/esm or run: sudo pro status
+
+New release '22.04.5 LTS' available.
+Run 'do-release-upgrade' to upgrade to it.
+
+Your Hardware Enablement Stack (HWE) is supported until April 2025.
+Last login: Mon Nov 25 08:24:08 2024 from 10.0.2.2
+tveggala@tveggala:~$ sudo -i
+[sudo] password for tveggala:
+root@tveggala:~# cd /SDE/bf-sde-9.13.1/
+root@tveggala:/SDE/bf-sde-9.13.1# . /SDE/bf-sde-9.13.1/tools/set_sde.bash
+Using bf-sde-9.13.1 in /SDE/bf-sde-9.13.1
+root@tveggala:/SDE/bf-sde-9.13.1# ./run_bfshell.sh
+Using SDE /SDE/bf-sde-9.13.1
+Using SDE_INSTALL /SDE/bf-sde-9.13.1/install
+Connecting to localhost port 7777 to check status on these devices: [0]
+Waiting for device 0 to be ready
+/SDE/bf-sde-9.13.1/install/bin/bfshell
+
+        ********************************************
+        *      WARNING: Authorised Access Only     *
+        ********************************************
+
+
+bfshell> info
+Invalid/incomplete command.
+bfshell>
+  access        Access hardware registers
+  bfrt_python   bfrt_cli commands
+  debug_python  Python access hardware registers
+  exit          Exit this CLI session
+  help          Display an overview of the CLI syntax
+  pipemgr       Pipe manager commands
+  quit          Exit this CLI session
+  run_file      Run the file like a script
+  ucli          UCLI commands
+  version       Display the SDE version
+
+bfshell>
+bfshell> bfrt_python
+cwd : /SDE/bf-sde-9.13.1
+
+We've found 1 p4 programs for device 0:
+simple_l3
+Creating tree for dev 0 and program simple_l3
+
+Devices found :  [0]
+Python 3.10.9 (main, Nov 20 2024, 20:01:54) [GCC 9.4.0]
+Type 'copyright', 'credits' or 'license' for more information
+IPython 7.31.1 -- An enhanced Interactive Python. Type '?' for help.
+
+bfrt_python> info
+---------------------------------------------------------------------------
+NameError                                 Traceback (most recent call last)
+<ipython-input-1-886ead46232a> in <module>
+----> 1 info
+
+NameError: name 'info' is not defined
+
+bfrt_python> info
+---------------------------------------------------------------------------
+NameError                                 Traceback (most recent call last)
+<ipython-input-2-886ead46232a> in <module>
+----> 1 info
+
+NameError: name 'info' is not defined
+
+bfrt_python> ?
+
+BFRT-PYTHON Usage:
+
+.    : examine the current object (context) with documents/helps (like cd .)
+..   : go up one layer for bfrt object context (like cd ..)
+?    : same as .
+?/?? : examine documents on bfrt objects. e.g. bfrt? or .?
+bfrt : the global symbol for accessing bfrt objects interactively
+
+Please checkout ipython syntax for interactive usages.
+Otherwise python syntax/conventions are exacly the same.
+
+Tips:
+
+%load   : can load python script from filesystem without running
+%run -i : can run python script within current namespace (with symbols available)
+%edit   : edit the file in $EDITOR
+!pwd    : invoke system shell to run pwd command
+%%capture name : capture long console output to the name variable
+
+
+bfrt_python> bfrtt
+---------------------------------------------------------------------------
+NameError                                 Traceback (most recent call last)
+<ipython-input-4-2c4d39d42b4c> in <module>
+----> 1 bfrtt
+
+NameError: name 'bfrtt' is not defined
+
+bfrt_python> bfrt
+-----------> bfrt()
+Available symbols:
+dump                 - Command
+info                 - Command
+mirror               - Node
+port                 - Node
+pre                  - Node
+simple_l3            - Node
+tf1                  - Node
+
+
+bfrt> simple_l3
+----> simple_l3()
+Available symbols:
+dump                 - Command
+info                 - Command
+pipe                 - Node
+tbl_dbg_counter      - Table
+
+
+bfrt.simple_l3> pipe
+--------------> pipe()
+Available symbols:
+Ingress              - Node
+IngressParser        - Node
+dump                 - Command
+info                 - Command
+snapshot             - Node
+
+
+bfrt.simple_l3.pipe> Ingress
+-------------------> Ingress()
+Available symbols:
+dump                 - Command
+info                 - Command
+ipv4_host            - Table
+ipv4_lpm             - Table
+
+
+bfrt.simple_l3.pipe.Ingress> dump
+---------------------------> dump()
+----- ipv4_lpm Dump Start -----
+Default Entry:
+Entry data (action : Ingress.send):
+    port                           : 0x40
+
+Table pipe.Ingress.ipv4_lpm has no entries.
+----- ipv4_lpm Dump End -----
+
+----- ipv4_host Dump Start -----
+Default Entry:
+Entry data (action : NoAction):
+
+Table pipe.Ingress.ipv4_host has no entries.
+----- ipv4_host Dump End -----
+
+
+bfrt.simple_l3.pipe.Ingress> ipv4_host
+---------------------------> ipv4_host()
+BF Runtime CLI Object for pipe.Ingress.ipv4_host table
+
+Key fields:
+    hdr.ipv4.dst_addr              type=EXACT      size=32
+
+
+Actions, Data fields:
+    NoAction (DefaultOnly)
+        0 data fields:
+    Ingress.drop
+        0 data fields:
+    Ingress.send
+        1 data fields:
+            port                           type=BYTE_STREAM size=9
+
+
+Available Commands:
+add_from_json
+add_with_drop
+add_with_send
+clear
+delete
+dump
+entry_with_drop
+entry_with_send
+get
+get_default
+get_handle
+get_key
+info
+mod_with_drop
+mod_with_send
+reset_default
+set_default_with_NoAction
+set_default_with_drop
+set_default_with_send
+symmetric_mode_get
+symmetric_mode_set
+
+bfrt.simple_l3.pipe.Ingress.ipv4_host> add_with_send('10.0.0.2', 2)
+
+bfrt.simple_l3.pipe.Ingress.ipv4_host> add_with_send('10.0.0.1', 1)
+
+bfrt.simple_l3.pipe.Ingress.ipv4_host> add_with_drop '10.0.0.3'
+-------------------------------------> add_with_drop('10.0.0.3')
+
+bfrt.simple_l3.pipe.Ingress.ipv4_host>
+
+bfrt.simple_l3.pipe.Ingress.ipv4_host> root@tveggala:/SDE/bf-sde-9.13.1#
+root@tveggala:/SDE/bf-sde-9.13.1#
+root@tveggala:/SDE/bf-sde-9.13.1#
+root@tveggala:/SDE/bf-sde-9.13.1# ./run_bfshell.sh
+Using SDE /SDE/bf-sde-9.13.1
+Using SDE_INSTALL /SDE/bf-sde-9.13.1/install
+Connecting to localhost port 7777 to check status on these devices: [0]
+Waiting for device 0 to be ready
+
+
+
+
+/SDE/bf-sde-9.13.1/install/bin/bfshell
+
+
+
+
+
+        ********************************************
+        *      WARNING: Authorised Access Only     *
+        ********************************************
+
+
+bfshell>
+bfshell>
+bfshell>
+bfshell>
+bfshell> info
+Invalid/incomplete command.
+bfshell> bfrt_python
+cwd : /SDE/bf-sde-9.13.1
+
+We've found 1 p4 programs for device 0:
+simple_l3
+Creating tree for dev 0 and program simple_l3
+
+Devices found :  [0]
+Python 3.10.9 (main, Nov 20 2024, 20:01:54) [GCC 9.4.0]
+Type 'copyright', 'credits' or 'license' for more information
+IPython 7.31.1 -- An enhanced Interactive Python. Type '?' for help.
+
+bfrt_python> info
+---------------------------------------------------------------------------
+NameError                                 Traceback (most recent call last)
+<ipython-input-1-886ead46232a> in <module>
+----> 1 info
+
+NameError: name 'info' is not defined
+
+bfrt_python> bfrt
+-----------> bfrt()
+Available symbols:
+dump                 - Command
+info                 - Command
+mirror               - Node
+port                 - Node
+pre                  - Node
+simple_l3            - Node
+tf1                  - Node
+
+
+bfrt> simple_l3
+----> simple_l3()
+Available symbols:
+dump                 - Command
+info                 - Command
+pipe                 - Node
+tbl_dbg_counter      - Table
+
+
+bfrt.simple_l3> pipe
+--------------> pipe()
+Available symbols:
+Ingress              - Node
+IngressParser        - Node
+dump                 - Command
+info                 - Command
+snapshot             - Node
+
+
+bfrt.simple_l3.pipe> Ingress
+-------------------> Ingress()
+Available symbols:
+dump                 - Command
+info                 - Command
+ipv4_host            - Table
+ipv4_lpm             - Table
+
+
+bfrt.simple_l3.pipe.Ingress> ipv4_host
+---------------------------> ipv4_host()
+BF Runtime CLI Object for pipe.Ingress.ipv4_host table
+
+Key fields:
+    hdr.ipv4.dst_addr              type=EXACT      size=32
+
+
+Actions, Data fields:
+    NoAction (DefaultOnly)
+        0 data fields:
+    Ingress.drop
+        0 data fields:
+    Ingress.send
+        1 data fields:
+            port                           type=BYTE_STREAM size=9
+
+
+Available Commands:
+add_from_json
+add_with_drop
+add_with_send
+clear
+delete
+dump
+entry_with_drop
+entry_with_send
+get
+get_default
+get_handle
+get_key
+info
+mod_with_drop
+mod_with_send
+reset_default
+set_default_with_NoAction
+set_default_with_drop
+set_default_with_send
+symmetric_mode_get
+symmetric_mode_set
+
+bfrt.simple_l3.pipe.Ingress.ipv4_host> add_with_send('10.0.0.2', 2)
+
+bfrt.simple_l3.pipe.Ingress.ipv4_host> add_with_send('10.0.0.1', 1)
+
+bfrt.simple_l3.pipe.Ingress.ipv4_host> add_with_drop '10.0.0.3'
+-------------------------------------> add_with_drop('10.0.0.3')
+
+bfrt.simple_l3.pipe.Ingress.ipv4_host> dump
+-------------------------------------> dump()
+----- ipv4_host Dump Start -----
+Default Entry:
+Entry data (action : NoAction):
+
+Entry 0:
+Entry key:
+    hdr.ipv4.dst_addr              : 0x0A000002
+Entry data (action : Ingress.send):
+    port                           : 0x02
+
+Entry 1:
+Entry key:
+    hdr.ipv4.dst_addr              : 0x0A000001
+Entry data (action : Ingress.send):
+    port                           : 0x01
+
+Entry 2:
+Entry key:
+    hdr.ipv4.dst_addr              : 0x0A000003
+Entry data (action : Ingress.drop):
+
+----- ipv4_host Dump End -----
+
+
+bfrt.simple_l3.pipe.Ingress.ipv4_host> vim ./pkgsrc/p4-examples/p4_16_programs/01-simple_l3/solution/p4src/logs/
+  File "<ipython-input-11-7e7d9ba2d63c>", line 1
+    vim ./pkgsrc/p4-examples/p4_16_programs/01-simple_l3/solution/p4src/logs/
+                                            ^
+SyntaxError: leading zeros in decimal integer literals are not permitted; use an 0o prefix for octal integers
+
+
+bfrt.simple_l3.pipe.Ingress.ipv4_host> vim ./pkgsrc/p4-examples/p4_16_programs/01-simple_l3/solution/p4src/logs/model_20241122_124924.log
+  File "<ipython-input-12-dd7e9b8b8eda>", line 1
+    vim ./pkgsrc/p4-examples/p4_16_programs/01-simple_l3/solution/p4src/logs/model_20241122_124924.log
+                                            ^
+SyntaxError: leading zeros in decimal integer literals are not permitted; use an 0o prefix for octal integers
+
+
+bfrt.simple_l3.pipe.Ingress.ipv4_host> Connection to 127.0.0.1 closed by remote host.
+Connection to 127.0.0.1 closed.
+                                                                                                                                                       ✗
+
+  25/11/2024   11:47.31   /home/mobaxterm 
+                                                                                                                                                       ✗
+
+  25/11/2024   11:48.31   /home/mobaxterm 
+                                                                                                                                                       ✗
+
+  25/11/2024   11:48.32   /home/mobaxterm  ssh -p 9891 tveggala@1                                                                              27.0.0.1
+tveggala@127.0.0.1's password:
+Welcome to Ubuntu 20.04.6 LTS (GNU/Linux 5.15.0-126-generic x86_64)
+
+ * Documentation:  https://help.ubuntu.com
+ * Management:     https://landscape.canonical.com
+ * Support:        https://ubuntu.com/advantage
+
+ * Introducing Expanded Security Maintenance for Applications.
+   Receive updates to over 25,000 software packages with your
+   Ubuntu Pro subscription. Free for personal use.
+
+     https://ubuntu.com/pro
+
+Expanded Security Maintenance for Applications is not enabled.
+
+0 updates can be applied immediately.
+
+Enable ESM Apps to receive additional future security updates.
+See https://ubuntu.com/esm or run: sudo pro status
+
+New release '22.04.5 LTS' available.
+Run 'do-release-upgrade' to upgrade to it.
+
+Your Hardware Enablement Stack (HWE) is supported until April 2025.
+Last login: Mon Nov 25 11:48:42 2024 from 10.0.2.2
+tveggala@tveggala:~$ sudo -i
+[sudo] password for tveggala:
+root@tveggala:~# cd /SDE/bf-sde-9.13.1/
+root@tveggala:/SDE/bf-sde-9.13.1#
+root@tveggala:/SDE/bf-sde-9.13.1#
+root@tveggala:/SDE/bf-sde-9.13.1#
+root@tveggala:/SDE/bf-sde-9.13.1#
+root@tveggala:/SDE/bf-sde-9.13.1#
+root@tveggala:/SDE/bf-sde-9.13.1# . /SDE/bf-sde-9.13.1/tools/set_sde.bash
+Using bf-sde-9.13.1 in /SDE/bf-sde-9.13.1
+root@tveggala:/SDE/bf-sde-9.13.1# ./run_bfshell.sh
+
+root@tveggala:/SDE/bf-sde-9.13.1# ./run_bfshell.sh
+Using SDE /SDE/bf-sde-9.13.1
+Using SDE_INSTALL /SDE/bf-sde-9.13.1/install
+Connecting to localhost port 7777 to check status on these devices: [0]
+Waiting for device 0 to be ready
+/SDE/bf-sde-9.13.1/install/bin/bfshell
+
+        ********************************************
+        *      WARNING: Authorised Access Only     *
+        ********************************************
+
+
+bfshell> bfrt_python
+cwd : /SDE/bf-sde-9.13.1
+
+We've found 1 p4 programs for device 0:
+simple_l3
+Creating tree for dev 0 and program simple_l3
+
+Devices found :  [0]
+Python 3.10.9 (main, Nov 20 2024, 20:01:54) [GCC 9.4.0]
+Type 'copyright', 'credits' or 'license' for more information
+IPython 7.31.1 -- An enhanced Interactive Python. Type '?' for help.
+
+bfrt_python> info
+---------------------------------------------------------------------------
+NameError                                 Traceback (most recent call last)
+<ipython-input-1-886ead46232a> in <module>
+----> 1 info
+
+NameError: name 'info' is not defined
+
+bfrt_python> bfrt
+-----------> bfrt()
+Available symbols:
+dump                 - Command
+info                 - Command
+mirror               - Node
+port                 - Node
+pre                  - Node
+simple_l3            - Node
+tf1                  - Node
+
+
+bfrt> simple_l3
+----> simple_l3()
+Available symbols:
+dump                 - Command
+info                 - Command
+pipe                 - Node
+tbl_dbg_counter      - Table
+
+
+bfrt.simple_l3> pipe
+--------------> pipe()
+Available symbols:
+Ingress              - Node
+IngressParser        - Node
+dump                 - Command
+info                 - Command
+snapshot             - Node
+
+
+bfrt.simple_l3.pipe> Ingress
+-------------------> Ingress()
+Available symbols:
+dump                 - Command
+info                 - Command
+ipv4_host            - Table
+ipv4_lpm             - Table
+
+
+bfrt.simple_l3.pipe.Ingress> ipv4_host
+---------------------------> ipv4_host()
+BF Runtime CLI Object for pipe.Ingress.ipv4_host table
+
+Key fields:
+    hdr.ipv4.dst_addr              type=EXACT      size=32
+
+
+Actions, Data fields:
+    NoAction (DefaultOnly)
+        0 data fields:
+    Ingress.drop
+        0 data fields:
+    Ingress.send
+        1 data fields:
+            port                           type=BYTE_STREAM size=9
+
+
+Available Commands:
+add_from_json
+add_with_drop
+add_with_send
+clear
+delete
+dump
+entry_with_drop
+entry_with_send
+get
+get_default
+get_handle
+get_key
+info
+mod_with_drop
+mod_with_send
+reset_default
+set_default_with_NoAction
+set_default_with_drop
+set_default_with_send
+symmetric_mode_get
+symmetric_mode_set
+
+bfrt.simple_l3.pipe.Ingress.ipv4_host> add_with_send('10.0.0.2', 2)
+
+bfrt.simple_l3.pipe.Ingress.ipv4_host> add_with_send('10.0.0.1', 1)
+
+bfrt.simple_l3.pipe.Ingress.ipv4_host> add_with_drop '10.0.0.3'
+-------------------------------------> add_with_drop('10.0.0.3')
+
+bfrt.simple_l3.pipe.Ingress.ipv4_host> dump
+-------------------------------------> dump()
+----- ipv4_host Dump Start -----
+Default Entry:
+Entry data (action : NoAction):
+
+Entry 0:
+Entry key:
+    hdr.ipv4.dst_addr              : 0x0A000002
+Entry data (action : Ingress.send):
+    port                           : 0x02
+
+Entry 1:
+Entry key:
+    hdr.ipv4.dst_addr              : 0x0A000001
+Entry data (action : Ingress.send):
+    port                           : 0x01
+
+Entry 2:
+Entry key:
+    hdr.ipv4.dst_addr              : 0x0A000003
+Entry data (action : Ingress.drop):
+
+----- ipv4_host Dump End -----
+
+
+bfrt.simple_l3.pipe.Ingress.ipv4_host> Entry 1:
+                                  ...: Entry key:
+                                  ...:     hdr.ipv4.dst_addr              : 0x0A000001
+                                  ...: Entry data (action : Ingress.send):
+                                  ...:     port                           : 0x01
+                                  ...:
+  File "<ipython-input-11-1abf7b20f57d>", line 1
+    Entry 1:
+          ^
+SyntaxError: invalid syntax
+
+
+bfrt.simple_l3.pipe.Ingress.ipv4_host> ..
+Available symbols:
+dump                 - Command
+info                 - Command
+ipv4_host            - Table
+ipv4_lpm             - Table
+
+
+bfrt.simple_l3.pipe.Ingress> ipv4_lpm
+---------------------------> ipv4_lpm()
+BF Runtime CLI Object for pipe.Ingress.ipv4_lpm table
+
+Key fields:
+    hdr.ipv4.dst_addr              type=LPM        size=32
+
+
+Actions, Data fields:
+    Ingress.drop
+        0 data fields:
+    Ingress.send
+        1 data fields:
+            port                           type=BYTE_STREAM size=9
+
+
+Available Commands:
+add_from_json
+add_with_drop
+add_with_send
+clear
+delete
+dump
+entry_with_drop
+entry_with_send
+get
+get_default
+get_handle
+get_key
+info
+mod_with_drop
+mod_with_send
+reset_default
+set_default_with_drop
+set_default_with_send
+symmetric_mode_get
+symmetric_mode_set
+
+bfrt.simple_l3.pipe.Ingress.ipv4_lpm> add_with_send("10.0.0.0", 2)
+
+bfrt.simple_l3.pipe.Ingress.ipv4_lpm> dump
+------------------------------------> dump()
+----- ipv4_lpm Dump Start -----
+Default Entry:
+Entry data (action : Ingress.send):
+    port                           : 0x40
+
+Entry 0:
+Entry key:
+    hdr.ipv4.dst_addr              : ('0x00000000', '0x00000002')
+Entry data (action : Ingress.send):
+    port                           : 0x00
+
+----- ipv4_lpm Dump End -----
+
+
+bfrt.simple_l3.pipe.Ingress.ipv4_lpm> add_with_send(dst_addr='10.0.0.0', dst_addr_p_length=24, port=2)
+
+bfrt.simple_l3.pipe.Ingress.ipv4_lpm> dump
+------------------------------------> dump()
+----- ipv4_lpm Dump Start -----
+Default Entry:
+Entry data (action : Ingress.send):
+    port                           : 0x40
+
+Entry 0:
+Entry key:
+    hdr.ipv4.dst_addr              : ('0x00000000', '0x00000002')
+Entry data (action : Ingress.send):
+    port                           : 0x00
+
+Entry 1:
+Entry key:
+    hdr.ipv4.dst_addr              : ('0x0A000000', '0x00000018')
+Entry data (action : Ingress.send):
+    port                           : 0x02
+
+----- ipv4_lpm Dump End -----
+
+
+bfrt.simple_l3.pipe.Ingress.ipv4_lpm> ?
+BF Runtime CLI Object for pipe.Ingress.ipv4_lpm table
+
+Key fields:
+    hdr.ipv4.dst_addr              type=LPM        size=32
+
+
+Actions, Data fields:
+    Ingress.drop
+        0 data fields:
+    Ingress.send
+        1 data fields:
+            port                           type=BYTE_STREAM size=9
+
+
+Available Commands:
+add_from_json
+add_with_drop
+add_with_send
+clear
+delete
+dump
+entry_with_drop
+entry_with_send
+get
+get_default
+get_handle
+get_key
+info
+mod_with_drop
+mod_with_send
+reset_default
+set_default_with_drop
+set_default_with_send
+symmetric_mode_get
+symmetric_mode_set
+
+bfrt.simple_l3.pipe.Ingress.ipv4_lpm> delete 0
+------------------------------------> delete(0)
+---------------------------------------------------------------------------
+BfRtTableError                            Traceback (most recent call last)
+<ipython-input-19-0d3de607dc3f> in <module>
+----> 1 delete(0)
+
+/SDE/bf-sde-9.13.1/install/lib/python3.10/bfrtTableEntry.py in target_wrapper(*args, **kw)
+     37             if old_tgt:
+     38                 cintf._dev_tgt = old_tgt
+---> 39             raise e
+     40         if old_tgt:
+     41             cintf._dev_tgt = old_tgt
+
+/SDE/bf-sde-9.13.1/install/lib/python3.10/bfrtTableEntry.py in target_wrapper(*args, **kw)
+     33         ret_val = None
+     34         try:
+---> 35             ret_val = f(*args, **kw)
+     36         except Exception as e:
+     37             if old_tgt:
+
+/SDE/bf-sde-9.13.1/install/lib/python3.10/bfrtcli.py in delete(self, dst_addr, dst_addr_p_length, pipe, gress_dir, prsr_id, handle)
+
+/SDE/bf-sde-9.13.1/install/lib/python3.10/bfrtTable.py in del_entry(self, key_content, entry_handle)
+   1653         self._cintf.get_driver().bf_rt_table_key_deallocate(key_handle)
+   1654         if sts != 0:
+-> 1655             raise BfRtTableError("Error: table_entry_delete failed on table {}. [{}]".format(self.name, self._cintf.err_str(sts)), self, sts)
+   1656
+   1657     def reset_entry(self, key_content, entry_handle=None):
+
+BfRtTableError: Error: table_entry_delete failed on table pipe.Ingress.ipv4_lpm. [Object not found]
+
+bfrt.simple_l3.pipe.Ingress.ipv4_lpm>
+
+bfrt.simple_l3.pipe.Ingress.ipv4_lpm>
+
+bfrt.simple_l3.pipe.Ingress.ipv4_lpm> clear
+------------------------------------> clear()
+
+bfrt.simple_l3.pipe.Ingress.ipv4_lpm> dump
+------------------------------------> dump()
+----- ipv4_lpm Dump Start -----
+Default Entry:
+Entry data (action : Ingress.send):
+    port                           : 0x40
+
+Table pipe.Ingress.ipv4_lpm has no entries.
+----- ipv4_lpm Dump End -----
+
+
+bfrt.simple_l3.pipe.Ingress.ipv4_lpm> add_with_send(dst_addr='10.0.0.0', dst_addr_p_length=24, port=2)
+
+bfrt.simple_l3.pipe.Ingress.ipv4_lpm> dump
+------------------------------------> dump()
+----- ipv4_lpm Dump Start -----
+Default Entry:
+Entry data (action : Ingress.send):
+    port                           : 0x40
+
+Entry 0:
+Entry key:
+    hdr.ipv4.dst_addr              : ('0x0A000000', '0x00000018')
+Entry data (action : Ingress.send):
+    port                           : 0x02
+
+----- ipv4_lpm Dump End -----
+
+
+bfrt.simple_l3.pipe.Ingress.ipv4_lpm>

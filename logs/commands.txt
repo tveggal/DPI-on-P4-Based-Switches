@@ -1,0 +1,397 @@
+ip netns exec client bash
+ip netns exec server bash
+./tools/p4_build.sh -p /SDE/bf-sde-9.13.1/pkgsrc/p4-examples/p4_16_programs/INFOCOM_2023-main/dataplane/tna_fsm_dpi.p4
+
+./run_tofino_model.sh -p tna_fsm_dpi -f ./pkgsrc/p4-examples/p4_16_programs/INFOCOM_2023-main/dataplane/portmapping.json --log-dir ./pkgsrc/p4-examples/p4_16_programs/INFOCOM_2023-main/dataplane/logs/
+
+./run_switchd.sh -p tna_fsm_dpi
+
+./run_bfshell.sh -b pkgsrc/p4-examples/p4_16_programs/INFOCOM_2023-main/control_plane/bfrt_python_cp.py -i
+
+./run_bfshell.sh -b pkgsrc/p4-examples/p4_16_programs/INFOCOM_2023-main/tna_fsm_rst/tna_fsm_dpi/Control_plane_program/control_plane/cp_api_10.py -i
+
+sudo tcpdump -i veth2 -w captureserver.pcap
+sudo tcpdump -i veth0 -w capturecli.pcap
+
+
+client		10.0.0.1	veth0
+server		10.0.0.2	veth2
+
+sendp(Ether()/IP(dst="10.0.0.2")/TCP(dport=80)/"Hello World.. TODAY IS FRIDAY.. I am in Zoom Call, at naver.com", iface="veth0")
+sendp(Ether()/IP(dst="10.0.0.2")/TCP(dport=80)/"Hello World.. TODAY IS FRIDAY.. I am in Zoom Call, at twitter.com", iface="veth0")
+sendp(Ether()/IP(dst="10.0.0.2")/TCP(dport=80)/"Hello World.. TODAY IS FRIDAY.. I am in Zoom Call, at pixabay.com", iface="veth0")
+sendp(Ether()/IP(dst="10.0.0.2")/TCP(dport=80)/"\x01\x02\x03Hello\x04\x05\x06this\x07is\x08a\x09test", iface="veth0")
+
+	amazon.com
+	facebook.com
+	google.com
+	youtube.com
+	tumblr.com
+	baidu.com
+	yahoo.com
+	
+	
+add_with_ipv4_lpm('10.0.0.2', 2)
+add_with_ipv4_lpm('10.0.0.1', 1)
+
+
+tna_fsm_rst/tna_fsm_dpi/Control_plane_program/Tofino_FSM_control_plane_rule_convertor.py ===> run this python script to generate rules to block set of url's
+
+url_limit = 50
+
+
+tofino_model.sh =====>	creates a switch like environment
+switchd.sh      =====> 	like Tofino ASIC hardware
+bf_shell.sh		=====>  for rule configurations
+
+p4i -w $SDE/build/p4-build &
+
+===============================================================================
+p4src/simple_l3_histogram.p4
+
+// Minimum 68 characters for blocking
+sendp(Ether()/IP(dst="10.0.0.2")/TCP(dport=80)/"0x474554 World. How are you doing? this is a test message with 26 printable ASCII chars!", iface="veth0") // blocked
+
+
+sendp(Ether()/IP(dst="10.0.0.2")/TCP(dport=80)/"Packet headers must begin with printable ASCII characters only, always!", iface="veth0")
+
+sendp(Ether()/IP(dst="10.0.0.2")/TCP(dport=80)/"0x474554 World. How are you doing? this is a test message with 26 printable ASCII chars!", iface="veth0")
+
+sendp(Ether()/IP(dst="10.0.0.2")/TCP(dport=80)/"\x01\x02\x03\x04\x05\x06\x07\x08\x09\x0A\x0B\x0C\x0D\x0E\x0F\x10\x11\x12\x13\x14\x15\x16\x17\x18\x19\x1A\x1B\x1C\x1D\x1E\x1F\x7F\x01\x02\x03\x04\x05\x06\x07\x08\x09\x0A\x0B\x0C\x0D\x0E\x0FABDEFGHIJK", iface="veth0")
+===============================================================================
+tna_dkm/tna_dkm.p4:137:            hdr.ethernet.dst_addr[31:0] : exact;
+tna_field_slice/tna_field_slice.p4:101:            hdr.ipv6.dst_addr[15:7] : exact;
+tna_field_slice/tna_field_slice.p4:168:            hdr.ipv6.dst_addr[41:5] : exact;
+tna_field_slice/tna_field_slice.p4:172:             hdr.ipv6.dst_addr[4:0] : exact;
+tna_field_slice/tna_field_slice.p4:186:            hdr.ipv6.dst_addr[23:9] : exact @name("ipv6.dstaddr_23_9_");
+tna_field_slice/tna_field_slice.p4:190:             hdr.ipv6.dst_addr[7:3] : exact;
+tna_field_slice/tna_field_slice.p4:204:            hdr.ipv6.src_addr[84:50] : exact;
+tna_field_slice/tna_field_slice.p4:208:            hdr.ipv6.dst_addr[5:5] : exact;
+tna_field_slice/tna_field_slice.p4:222:            hdr.ipv6.src_addr[53:19] : exact;
+tna_field_slice/tna_field_slice.p4:226:            hdr.ipv6.dst_addr[23:9] : exact @name("ipv6.dstaddr_23_9_");
+
+20-simple_l2/solution/p4src/egress_table_and_if.p4:37:            eg_intr_md.egress_port[6:0] : exact @name("egress_port");
+20-simple_l2/solution/p4src/egress_table_and_table.p4:36:            eg_intr_md.egress_port[6:0] : exact @name("egress_port");
+20-simple_l2/solution/p4src/egress_table_and_switch.p4:25:            eg_intr_md.egress_port[6:0] : exact @name("egress_port");
+20-simple_l2/solution/p4src/egress_single_table.p4:47:            eg_intr_md.egress_port[6:0]   : exact @name("egress_port");
+
+
+tna_field_slice/tna_field_slice.p4
+04-simple_l3_nexthop/solution/p4src/simple_l3_nexthop.p4
+
+pkgsrc/p4-examples/p4_16_programs/INFOCOM_2023-main/defense_in_dataplane_repo/tna_fsm_dpi/Control_plane_program/control_plane_apis/cp_api_2.py
+
+
+./run_tofino_model.sh -p block_encrypted_traffic -f ./pkgsrc/p4-examples/p4_16_programs/INFOCOM_2023-main/dataplane/portmapping.json --log-dir logs/
+
+./run_switchd.sh -p block_encrypted_traffic
+
+./run_bfshell.sh -b rules.py -i
+
+
+pkgsrc/p4-examples/p4_16_programs/INFOCOM_2023-main/tna_fsm_rst/tna_fsm_dpi/Control_plane_program/cp_api_ascii.py
+
+
+pkgsrc/p4-examples/p4_16_programs/INFOCOM_2023-main/tna_fsm_rst/tna_fsm_dpi/Control_plane_program/cp_api_ascii.py
+
+
+sendp(Ether()/IP(dst="10.0.0.2")/TCP(dport=80)/"Hello.. 2Day is Friday.. I am doing colloquium presentation, and browsing google.com", iface="veth0")
+
+sendp(Ether()/IP(dst="10.0.0.2")/TCP(dport=80)/"\x01\x02\x03Hello\x04\x05\x06this\x07is\x08a\x09test", iface="veth0")
+
+sendp(Ether()/IP(dst="10.0.0.2")/TCP(dport=80)/"Hello, this is a test message with 26 printable ASCII chars!", iface="veth0")
+
+
+
+
+amazon.com
+tmall.com
+youtube.com
+facebook.com
+google.com
+
+
+sendp(Ether()/IP(dst="10.0.0.2")/TCP(dport=80)/"\x00ABCDEF\x0E\x0F\x10\x11\x12\x13\x14\x15\x16\x17\x18\x19\x1A\x1B\x1C\x1D\x1E\x1F\x7Fÿáíèôþÿçńś", iface="veth0")
+
+:0x2:-:<0,0,1>:Key:
+:0x2:-:<0,0,1>:  --validity_check--hdr.app.$valid = 0x0
+:0x2:-:<0,0,1>:  --validity_check--hdr.recir.$valid = 0x0
+:0x2:-:<0,0,1>:  hdr.recir.let_it_go_register_value[7:0] = 0x0
+:0x2:-:<0,0,1>:  hdr.recir.packet_state[7:0] = 0x0
+:0x2:-:<0,0,1>:  --validity_check--hdr.tcp.$valid = 0x0
+:0x2:-:<0,0,1>:  ig_intr_md_from_prsr.parser_err[15:0] = 0x0
+:0x2:-:<0,0,1>:Execute Default Action: Ingress.nop
+:0x2:-:<0,0,1>:Action Results:
+:0x2:-:<0,0,1>:Next Table = tbl_do_recirculate
+
+=======================================================================
+
+0x2:-:<0,0,2>:Key:
+0x2:-:<0,0,2>:  --validity_check--hdr.app.$valid = 0x1
+0x2:-:<0,0,2>:  --validity_check--hdr.recir.$valid = 0x0
+0x2:-:<0,0,2>:  hdr.recir.let_it_go_register_value[7:0] = 0x0
+0x2:-:<0,0,2>:  hdr.recir.packet_state[7:0] = 0x0
+0x2:-:<0,0,2>:  --validity_check--hdr.tcp.$valid = 0x1
+0x2:-:<0,0,2>:  --validity_check--hdr.udp.$valid = 0x0
+0x2:-:<0,0,2>:  ig_intr_md_from_prsr.parser_err[15:0] = 0x0
+0x2:-:<0,0,2>:Execute Action: Ingress.original_tcp_packet_action
+
+=======================================================================
+
+:0xb8:-:<0,0,0>:Key:
+:0xb8:-:<0,0,0>: hdr.ipv4.dst_addr[31:0] = 0xA000002
+:0xb8:-:<0,0,0>:Execute Action: Ingress.route
+:0xb8:-:<0,0,0>:Action Results:
+:0xb8:-:<0,0,0>: ----- ModifyFieldPrimitive -----
+:0xb8:-:<0,0,0>: Operation:
+:0xb8:-:<0,0,0>: set
+:0xb8:-:<0,0,0>: Destination:
+:0xb8:-:<0,0,0>: ig_intr_md_for_tm.ucast_egress_port[8:0] = 0x2
+:0xb8:-:<0,0,0>: mask=0x1FF
+:0xb8:-:<0,0,0>: Source 1:
+:0xb8:-:<0,0,0>: port=action_param
+:0xb8:-:<0,0,0>:Next Table = Ingress.first_level_table
+8:-:<0,0,->:------------ Stage 1 ------------
+8:-:<0,0,1>:Ingress : Table Ingress.first_level_table is hit
+:0xb8:-:<0,0,1>:Key:
+:0xb8:-:<0,0,1>: --validity_check--hdr.app.$valid = 0x1
+:0xb8:-:<0,0,1>: --validity_check--hdr.recir.$valid = 0x1
+:0xb8:-:<0,0,1>: hdr.recir.let_it_go_register_value[7:0] = 0x4
+:0xb8:-:<0,0,1>: hdr.recir.packet_state[7:0] = 0x1
+:0xb8:-:<0,0,1>: --validity_check--hdr.tcp.$valid = 0x1
+:0xb8:-:<0,0,1>: ig_intr_md_from_prsr.parser_err[15:0] = 0x0
+:0xb8:-:<0,0,1>:Execute Action: Ingress.original_recirculated_tcp_packet_accept_action
+
+=======================================================================
+
+0xae:-:<0,0,1>: let_it_go_register_key_0[7:0] = 0x3C
+0xae:-:<0,0,1>: let_it_go_register_key_0[15:8] = 0x90
+0xae:-:<0,0,1>:Next Table = Ingress.first_level_table
+:-:<0,0,1>:Ingress : Table tbl_ingress_control_block_ultimate343 is not active(inhibited/skipped)
+:-:<0,0,->:------------ Stage 2 ------------
+:-:<0,0,2>:Ingress : Table Ingress.first_level_table is hit
+0xae:-:<0,0,2>:Key:
+0xae:-:<0,0,2>: --validity_check--hdr.app.$valid = 0x1
+0xae:-:<0,0,2>: --validity_check--hdr.recir.$valid = 0x1
+0xae:-:<0,0,2>: hdr.recir.let_it_go_register_value[7:0] = 0x5
+0xae:-:<0,0,2>: hdr.recir.packet_state[7:0] = 0x1
+0xae:-:<0,0,2>: --validity_check--hdr.tcp.$valid = 0x1
+0xae:-:<0,0,2>: --validity_check--hdr.udp.$valid = 0x0
+0xae:-:<0,0,2>: ig_intr_md_from_prsr.parser_err[15:0] = 0x0
+0xae:-:<0,0,2>:Execute Action: Ingress.original_recirculated_tcp_packet_reject_action
+0xae:-:<0,0,2>:Action Results:
+0xae:-:<0,0,2>: ----- Drop
+
+block_encrypted_traffic
+
+
+
+
+fsm.add_with_update_state(
+pattern_state_machine_state= 33,
+byte=0x68,
+new_state= 44,
+is_new_state_a_final_state=7)
+
+action update_state(
+bit<16> new_state, 
+bit<8> is_new_state_a_final_state)
+
+
+
+action increment_count(bit<16> new_state, bit<8> is_printable) {
+
+check_fingerprints.add_with_update
+
+=====================================================
+
+Hello.. 2Day Hello World. How are you doing? this is a test message with 26 printable ASCII chars!
+
+48 H
+65 e
+6C l
+6C l
+6F o
+	2E 	.
+	2E	.
+20 	(space) 
+	32 	2
+	44 	D
+	61 	a
+	79 	y
+	20 	(space)
+	48 	H
+	65 	e
+	6C 	l
+	6C 	l
+	6F 	o
+	20 	(space)
+57 
+6F 
+72 
+6C 
+64 
+2E 
+20 
+48 
+6F 
+77 
+20 
+61 
+72 
+65 
+20 
+79 6F 75 20 64 6F 69 6E 67 3F 20 74 68 69 73 20 69 73 20 61 20 74 65 73 74 20 6D 65 73 73 61 67 65 20 77 69 74 68 20 32 36 20 70 72 69 6E 74 61 62 6C 65 20 41 53 43 49 49 20 63 68 61 72 73 21
+
+=====================================================
+Example 1: HTTP Request (GET /index.html HTTP/1.1)
+Payload (ASCII Representation):
+
+GET /index.html HTTP/1.1\r\nHost: example.com\r\n
+Hexadecimal Representation:
+
+47 45 54 20 2F 69 6E 64 65 78 2E 68 74 6D 6C 20
+First Four Bytes: 0x47 0x45 0x54 0x20 → "GET␣"
+
+Matched Protocol: HTTP Request
+
+Action: ✅ Exempt (Allow the packet).
+=====================================================
+Example 2: HTTPS/TLS Client Hello (\x16\x03\x03)
+Payload (TLS Handshake – Client Hello):
+
+Copy
+Edit
+\x16\x03\x03\x00\x31\x01\x00\x00\x2d\x03\x03\x1c\xd0\x6c\x3f...
+Hexadecimal Representation:
+
+mathematica
+Copy
+Edit
+16 03 03 00 31 01 00 00 2D 03 03 1C D0 6C 3F ...
+First Three Bytes: 0x16 0x03 0x03
+
+Matched Protocol: TLS Handshake (Client Hello)
+
+Action: ✅ Exempt (Allow the packet).
+
+❌ Example 3: Unknown Binary Payload (No Matching Protocol)
+Payload (Random Data or Encrypted Traffic):
+
+Copy
+Edit
+\x8F\xA3\x76\xD9\x12\x34\x56\x78\x9A\xBC\xDE\xF0...
+Hexadecimal Representation:
+
+r
+Copy
+Edit
+8F A3 76 D9 12 34 56 78 9A BC DE F0 ...
+First Three Bytes: 0x8F 0xA3 0x76
+
+No Known Protocol Match
+
+Action: ❌ Flag for further analysis or block.
+
+✅ Example 4: DNS Query (\x00\x00\x10\x00)
+Payload (DNS Request Example):
+
+Copy
+Edit
+\x00\x00\x10\x00\x00\x01\x00\x00\x00\x00\x00\x00\x03www\x06google\x03com\x00...
+Hexadecimal Representation:
+
+r
+Copy
+Edit
+00 00 10 00 00 01 00 00 00 00 00 00 03 77 77 77 06 67 6F 6F 67 6C 65 03 63 6F 6D 00
+First Four Bytes: 0x00 0x00 0x10 0x00
+
+Matched Protocol: DNS Query
+
+Action: ✅ Exempt (Allow the packet).
+
+❌ Example 5: Potential Malware or Data Exfiltration (Suspicious Payload)
+Payload (Suspicious Encoded Data):
+
+Copy
+Edit
+\xDE\xAD\xBE\xEF\x90\x90\x90\x90\xCC\xCC\xCC\xCC...
+Hexadecimal Representation:
+
+nginx
+Copy
+Edit
+DE AD BE EF 90 90 90 90 CC CC CC CC ...
+No Known Protocol Match
+
+First Four Bytes: 0xDE 0xAD 0xBE 0xEF (Hex Pattern Often Found in Malware)
+
+Action: ❌ Block the packet.
+
+
+
+H	48 
+e	65 
+l	6C 
+l	6C 
+o	6F 
+ 	20 
+W	57 
+o	6F 
+r	72 
+l	6C 
+d	64 
+.	2E 
+.	2E 
+ 	20
+T	54 
+O	4F 
+D	44 
+A	41 
+Y	59 
+ 	20 
+I	49 
+S	53 
+ 	20 
+F	46 
+R	52 
+I	49 
+D	44 
+A	41 
+Y	59 
+.	2E 
+.	2E 
+ 	20 
+I	49 
+ 	20 
+a	61 
+m	6D 
+ 	20
+i	69
+n	6E
+ 	20
+Z	5A
+o	6F
+o	6F
+m	6D
+ 	20
+C	43
+a	61
+l	6C
+l	6C
+,	2C
+ 	20
+a	61
+t	74
+ 	20
+g	67
+o	6F
+o	6F
+g	67
+l	6C
+e	65
+.	2E
+c	63
+o	6F
+m	6D

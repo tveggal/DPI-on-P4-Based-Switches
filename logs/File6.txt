@@ -1,0 +1,120 @@
+     ┌────────────────────────────────────────────────────────────────────┐
+     │                • MobaXterm Personal Edition v24.2 •                │
+     │              (X server, SSH client and network tools)              │
+     │                                                                    │
+     │ ⮞ Your computer drives are accessible through the /drives path     │
+     │ ⮞ Your DISPLAY is set to 11.32.6.206:0.0                           │
+     │ ⮞ When using SSH, your remote DISPLAY is automatically forwarded   │
+     │ ⮞ Your HOME folder is not persistent: it will be erased on restart │
+     │ ⮞ Each command status is specified by a special symbol (✓ or ✗)    │
+     │                                                                    │
+     │ • Important:                                                       │
+     │ This is MobaXterm Personal Edition. The Professional edition       │
+     │ allows you to customize MobaXterm for your company: you can add    │
+     │ your own logo, your parameters, your welcome message and generate  │
+     │ either an MSI installation package or a portable executable.       │
+     │ We can also modify MobaXterm or develop the plugins you need.      │
+     │ For more information: https://mobaxterm.mobatek.net/download.html  │
+     └────────────────────────────────────────────────────────────────────┘
+
+  13/12/2024   16:13.24   /home/mobaxterm  ssh -p 9891 tveggala@127.0.0.1
+tveggala@127.0.0.1's password:
+Welcome to Ubuntu 20.04.6 LTS (GNU/Linux 5.15.0-126-generic x86_64)
+
+ * Documentation:  https://help.ubuntu.com
+ * Management:     https://landscape.canonical.com
+ * Support:        https://ubuntu.com/advantage
+
+ * Introducing Expanded Security Maintenance for Applications.
+   Receive updates to over 25,000 software packages with your
+   Ubuntu Pro subscription. Free for personal use.
+
+     https://ubuntu.com/pro
+
+Expanded Security Maintenance for Applications is not enabled.
+
+0 updates can be applied immediately.
+
+Enable ESM Apps to receive additional future security updates.
+See https://ubuntu.com/esm or run: sudo pro status
+
+
+The list of available updates is more than a week old.
+To check for new updates run: sudo apt update
+
+Last login: Fri Dec 13 16:08:27 2024 from 10.0.2.2
+tveggala@tveggala:~$ sudo -i
+[sudo] password for tveggala:
+root@tveggala:~# cd /SDE/bf-sde-9.13.1/
+root@tveggala:/SDE/bf-sde-9.13.1# ip netns exec bash client
+Cannot open network namespace "bash": No such file or directory
+root@tveggala:/SDE/bf-sde-9.13.1# ip netns exec client bash
+root@tveggala:/SDE/bf-sde-9.13.1#
+root@tveggala:/SDE/bf-sde-9.13.1#
+root@tveggala:/SDE/bf-sde-9.13.1# ifconfig
+veth0: flags=4163<UP,BROADCAST,RUNNING,MULTICAST>  mtu 10240
+        inet 10.0.0.1  netmask 255.255.255.0  broadcast 0.0.0.0
+        inet6 fe80::c8ca:b3ff:fe70:b243  prefixlen 64  scopeid 0x20<link>
+        ether ca:ca:b3:70:b2:43  txqueuelen 1000  (Ethernet)
+        RX packets 1  bytes 90 (90.0 B)
+        RX errors 0  dropped 0  overruns 0  frame 0
+        TX packets 13  bytes 1026 (1.0 KB)
+        TX errors 0  dropped 0 overruns 0  carrier 0  collisions 0
+
+root@tveggala:/SDE/bf-sde-9.13.1# sudo tcpdump -i veth0
+tcpdump: verbose output suppressed, use -v or -vv for full protocol decode
+listening on veth0, link-type EN10MB (Ethernet), capture size 262144 bytes
+
+
+
+
+
+
+
+
+
+
+
+
+16:17:42.154728 IP6 fe80::c8ca:b3ff:fe70:b243 > ip6-allrouters: ICMP6, router solicitation, length 16
+16:18:24.677516 ARP, Request who-has 10.0.0.2 tell 10.0.0.1, length 28
+16:18:26.721534 IP 10.0.0.1 > 10.0.0.2:  hopopt 0
+
+3 packets captured
+3 packets received by filter
+0 packets dropped by kernel
+root@tveggala:/SDE/bf-sde-9.13.1# sudo tcpdump -i veth0
+tcpdump: verbose output suppressed, use -v or -vv for full protocol decode
+listening on veth0, link-type EN10MB (Ethernet), capture size 262144 bytes
+
+
+
+
+
+0 packets captured
+0 packets received by filter
+0 packets dropped by kernel
+root@tveggala:/SDE/bf-sde-9.13.1# sudo tcpdump -i veth0 -w capturecli.pcap
+tcpdump: listening on veth0, link-type EN10MB (Ethernet), capture size 262144 bytes
+9 packets captured
+9 packets received by filter
+0 packets dropped by kernel
+root@tveggala:/SDE/bf-sde-9.13.1# sudo capturecli.pcap /home/tveggala/
+sudo: capturecli.pcap: command not found
+root@tveggala:/SDE/bf-sde-9.13.1# sudo mv capturecli.pcap /home/tveggala/
+root@tveggala:/SDE/bf-sde-9.13.1#
+root@tveggala:/SDE/bf-sde-9.13.1#
+root@tveggala:/SDE/bf-sde-9.13.1# sudo tcpdump -i veth0
+tcpdump: verbose output suppressed, use -v or -vv for full protocol decode
+listening on veth0, link-type EN10MB (Ethernet), capture size 262144 bytes
+
+
+
+16:32:44.863927 ARP, Request who-has 10.0.0.2 tell 10.0.0.1, length 28
+16:32:46.880015 IP 10.0.0.1.ftp-data > 10.0.0.2.http: Flags [S], seq 0:29, win 8192, length 29: HTTP
+16:34:10.504187 ARP, Request who-has 10.0.0.2 tell 10.0.0.1, length 28
+16:34:12.519817 IP 10.0.0.1.ftp-data > 10.0.0.2.http: Flags [S], seq 0:73, win 8192, length 73: HTTP
+
+4 packets captured
+4 packets received by filter
+0 packets dropped by kernel

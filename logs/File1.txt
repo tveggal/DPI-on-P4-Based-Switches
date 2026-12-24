@@ -1,0 +1,1844 @@
+     ┌────────────────────────────────────────────────────────────────────┐
+     │                • MobaXterm Personal Edition v24.2 •                │
+     │              (X server, SSH client and network tools)              │
+     │                                                                    │
+     │ ⮞ Your computer drives are accessible through the /drives path     │
+     │ ⮞ Your DISPLAY is set to 11.32.6.206:0.0                           │
+     │ ⮞ When using SSH, your remote DISPLAY is automatically forwarded   │
+     │ ⮞ Your HOME folder is not persistent: it will be erased on restart │
+     │ ⮞ Each command status is specified by a special symbol (✓ or ✗)    │
+     │                                                                    │
+     │ • Important:                                                       │
+     │ This is MobaXterm Personal Edition. The Professional edition       │
+     │ allows you to customize MobaXterm for your company: you can add    │
+     │ your own logo, your parameters, your welcome message and generate  │
+     │ either an MSI installation package or a portable executable.       │
+     │ We can also modify MobaXterm or develop the plugins you need.      │
+     │ For more information: https://mobaxterm.mobatek.net/download.html  │
+     └────────────────────────────────────────────────────────────────────┘
+
+  13/12/2024   14:42.22   /home/mobaxterm  ssh -p 9891 tveggala@127.0.0.1
+tveggala@127.0.0.1's password:
+Welcome to Ubuntu 20.04.6 LTS (GNU/Linux 5.15.0-126-generic x86_64)
+
+ * Documentation:  https://help.ubuntu.com
+ * Management:     https://landscape.canonical.com
+ * Support:        https://ubuntu.com/advantage
+
+ * Introducing Expanded Security Maintenance for Applications.
+   Receive updates to over 25,000 software packages with your
+   Ubuntu Pro subscription. Free for personal use.
+
+     https://ubuntu.com/pro
+
+Expanded Security Maintenance for Applications is not enabled.
+
+0 updates can be applied immediately.
+
+Enable ESM Apps to receive additional future security updates.
+See https://ubuntu.com/esm or run: sudo pro status
+
+
+The list of available updates is more than a week old.
+To check for new updates run: sudo apt update
+New release '22.04.5 LTS' available.
+Run 'do-release-upgrade' to upgrade to it.
+
+Your Hardware Enablement Stack (HWE) is supported until April 2025.
+Last login: Fri Dec 13 13:38:01 2024 from 10.0.2.2
+tveggala@tveggala:~$ ls
+01-simple_l3  DeeP4R  Desktop  Documents  Downloads  ica-101-labs  ica-tools  Music  Pictures  Public  Templates  Videos
+tveggala@tveggala:~$ cd De
+DeeP4R/  Desktop/
+tveggala@tveggala:~$ cd De
+DeeP4R/  Desktop/
+tveggala@tveggala:~$ cd DeeP4R/
+tveggala@tveggala:~/DeeP4R$ ls -l
+total 1041568
+drwxr-xr-x 7 root     root           4096 Dec 13 14:41 INFOCOM_2023-main
+-rw-rw-r-- 1 tveggala tveggala 1066555015 Dec 13 14:36 INFOCOM_2023-main.zip
+tveggala@tveggala:~/DeeP4R$ cd INFOCOM_2023-main/
+tveggala@tveggala:~/DeeP4R/INFOCOM_2023-main$ ls -l
+total 24
+drwxr-xr-x 2 root root 4096 Aug  2 09:55 control_plane
+drwxr-xr-x 2 root root 4096 Aug  2 09:55 dataplane
+drwxr-xr-x 6 root root 4096 Aug  2 09:55 defense_in_dataplane_repo
+drwxr-xr-x 2 root root 4096 Aug  2 09:55 netfilter
+-rw-r--r-- 1 root root   50 Aug  2 09:55 README.md
+drwxr-xr-x 3 root root 4096 Aug  2 09:55 tna_fsm_rst
+tveggala@tveggala:~/DeeP4R/INFOCOM_2023-main$
+tveggala@tveggala:~/DeeP4R/INFOCOM_2023-main$ ls -l control_plane/
+total 12
+-rw-r--r-- 1 root root 5041 Aug  2 09:55 bfrt_python_cp.py
+-rw-r--r-- 1 root root    5 Aug  2 09:55 test
+tveggala@tveggala:~/DeeP4R/INFOCOM_2023-main$ ls -l dataplane/
+total 48
+-rw-r--r-- 1 root root  4634 Aug  2 09:55 dpi_egress.p4
+-rw-r--r-- 1 root root  3885 Aug  2 09:55 dpi_headers.p4
+-rw-r--r-- 1 root root  1050 Aug  2 09:55 dpi_ingress_deparser.p4
+-rw-r--r-- 1 root root  2771 Aug  2 09:55 dpi_ingress_parser.p4
+-rw-r--r-- 1 root root 14123 Aug  2 09:55 ingress_control_block_ultimate.p4
+-rw-r--r-- 1 root root   117 Aug  2 09:55 portmapping.json
+-rw-r--r-- 1 root root     5 Aug  2 09:55 test
+-rw-r--r-- 1 root root   563 Aug  2 09:55 tna_fsm_dpi.p4
+tveggala@tveggala:~/DeeP4R/INFOCOM_2023-main$
+tveggala@tveggala:~/DeeP4R/INFOCOM_2023-main$
+tveggala@tveggala:~/DeeP4R/INFOCOM_2023-main$ sudo -i
+[sudo] password for tveggala:
+root@tveggala:~# cd /
+bin/        dev/        lib/        libx32/     mnt/        root/       SDE/        sys/        var/
+boot/       etc/        lib32/      lost+found/ opt/        run/        snap/       tmp/
+cdrom/      home/       lib64/      media/      proc/       sbin/       srv/        usr/
+root@tveggala:~# cd /SDE/
+root@tveggala:/SDE# ls
+bf-sde-9.13.1  bf-sde-9.13.1.tgz
+root@tveggala:/SDE# cd bf-sde-9.13.1/
+root@tveggala:/SDE/bf-sde-9.13.1# ls -l
+total 8644
+-rw-r--r--  1 root     root     3039739 Nov 25 11:55 bf_drivers.log
+-rw-r--r--  1 root     root     4999894 Nov 25 11:11 bf_drivers.log.0
+-rw-r--r--  1 root     root         233 Oct  2  2023 bf-sde-9.13.1.manifest
+drwxr-xr-x 10 root     root        4096 Nov 21 12:06 build
+drwxr-xr-x  2 root     root        4096 Oct  2  2023 cmake
+-rw-r--r--  1 root     root       32722 Nov 20 22:31 CMakeCache.txt
+drwxr-xr-x  5 root     root        4096 Nov 20 22:31 CMakeFiles
+-rw-r--r--  1 root     root       10345 Oct  2  2023 CMakeLists.txt
+-rw-r--r--  1 root     root        7989 Nov 20 22:31 config.h
+-rwxrwxr-x  1 root     root         165 Oct  2  2023 extract_all.sh
+drwxr-xr-x  3 root     root        4096 Nov 20 22:38 ica-101-labs
+drwxr-xr-x  3 root     root        4096 Nov 20 22:42 ica-tools
+drwxr-xr-x  8 root     root        4096 Nov 20 19:40 install
+-rwxrwxr-x  1 root     root         764 Oct  2  2023 install.sh
+drwxr-xr-x 20 root     root        4096 Sep 20 17:12 labs
+-rw-rw-r--  1 tveggala tveggala  407960 Dec 13 13:56 labs.rar
+drwxr-xr-x  3 root     root        4096 Nov 21 12:06 logs
+-rw-r--r--  1 root     root        3446 Nov 25 11:08 model_20241125_083124.log
+-rwxrwxr-x  1 root     root        7381 Oct  2  2023 p4runtime_update_config.py
+drwxrwxr-x 18 root     root        4096 Nov 20 18:53 p4studio
+drwxr-xr-x  2 root     root        4096 Oct  2  2023 packages
+-rwxr-xr-x  1 root     root          40 Nov 23 11:53 path.sh
+drwxr-xr-x 14 root     root        4096 Nov 20 19:40 pkgsrc
+-rw-rw-r--  1 root     root        4775 Oct  2  2023 README
+-rwxrwxr-x  1 root     root        2958 Oct  2  2023 run_bfshell.sh
+-rwxrwxr-x  1 root     root       10648 Oct  2  2023 run_p4_tests.sh
+-rwxrwxr-x  1 root     root        7081 Oct  2  2023 run_switchd.sh
+-rwxrwxr-x  1 root     root        7723 Oct  2  2023 run_tofino_model.sh
+-rw-rw-r--  1 root     root      215074 Oct  2  2023 ThirdPartyNotice.txt
+drwxr-xr-x  5 root     root        4096 Nov 21 12:05 tools
+-rw-r--r--  1 root     root        2127 Nov 25 11:54 zlog-cfg-cur
+root@tveggala:/SDE/bf-sde-9.13.1#
+root@tveggala:/SDE/bf-sde-9.13.1#
+root@tveggala:/SDE/bf-sde-9.13.1# mv /home/tveggala/De
+DeeP4R/  Desktop/
+root@tveggala:/SDE/bf-sde-9.13.1# mv /home/tveggala/DeeP4R/INFOCOM_2023-main p4
+p4runtime_update_config.py  p4studio/
+root@tveggala:/SDE/bf-sde-9.13.1# mv /home/tveggala/DeeP4R/INFOCOM_2023-main p4studio/
+additional-options.yaml           dependencies/                     main.py                           __pycache__/
+app/                              external_modules.py               p4studio                          self_check.py
+build/                            install-p4studio-dependencies.sh  packages/                         system/
+clean/                            interactive/                      profile/                          third_party/
+CMakeLists.txt                    logs/                             profiles/                         utils/
+config/                           __main__.py                       program/                          workspace/
+root@tveggala:/SDE/bf-sde-9.13.1# mv /home/tveggala/DeeP4R/INFOCOM_2023-main packages/
+bf-diags-9.13.1.tgz        p4-compilers-9.13.1.tgz    p4o-1.0.tgz                target-syslibs-9.13.1.tgz
+bf-drivers-9.13.1.tgz      p4-examples-9.13.1.tgz     ptf-modules-9.13.1.tgz     target-utils-9.13.1.tgz
+bf-utils-9.13.1.tgz        p4i-9.13.1.tgz             switch-p4-16-9.13.1.tgz    tofino-model-9.13.1.tgz
+root@tveggala:/SDE/bf-sde-9.13.1# mv /home/tveggala/DeeP4R/INFOCOM_2023-main packages/p4
+p4-compilers-9.13.1.tgz  p4-examples-9.13.1.tgz   p4i-9.13.1.tgz           p4o-1.0.tgz
+root@tveggala:/SDE/bf-sde-9.13.1# #mv /home/tveggala/DeeP4R/INFOCOM_2023-main
+root@tveggala:/SDE/bf-sde-9.13.1#
+root@tveggala:/SDE/bf-sde-9.13.1#
+root@tveggala:/SDE/bf-sde-9.13.1# ls -l
+total 8644
+-rw-r--r--  1 root     root     3039739 Nov 25 11:55 bf_drivers.log
+-rw-r--r--  1 root     root     4999894 Nov 25 11:11 bf_drivers.log.0
+-rw-r--r--  1 root     root         233 Oct  2  2023 bf-sde-9.13.1.manifest
+drwxr-xr-x 10 root     root        4096 Nov 21 12:06 build
+drwxr-xr-x  2 root     root        4096 Oct  2  2023 cmake
+-rw-r--r--  1 root     root       32722 Nov 20 22:31 CMakeCache.txt
+drwxr-xr-x  5 root     root        4096 Nov 20 22:31 CMakeFiles
+-rw-r--r--  1 root     root       10345 Oct  2  2023 CMakeLists.txt
+-rw-r--r--  1 root     root        7989 Nov 20 22:31 config.h
+-rwxrwxr-x  1 root     root         165 Oct  2  2023 extract_all.sh
+drwxr-xr-x  3 root     root        4096 Nov 20 22:38 ica-101-labs
+drwxr-xr-x  3 root     root        4096 Nov 20 22:42 ica-tools
+drwxr-xr-x  8 root     root        4096 Nov 20 19:40 install
+-rwxrwxr-x  1 root     root         764 Oct  2  2023 install.sh
+drwxr-xr-x 20 root     root        4096 Sep 20 17:12 labs
+-rw-rw-r--  1 tveggala tveggala  407960 Dec 13 13:56 labs.rar
+drwxr-xr-x  3 root     root        4096 Nov 21 12:06 logs
+-rw-r--r--  1 root     root        3446 Nov 25 11:08 model_20241125_083124.log
+-rwxrwxr-x  1 root     root        7381 Oct  2  2023 p4runtime_update_config.py
+drwxrwxr-x 18 root     root        4096 Nov 20 18:53 p4studio
+drwxr-xr-x  2 root     root        4096 Oct  2  2023 packages
+-rwxr-xr-x  1 root     root          40 Nov 23 11:53 path.sh
+drwxr-xr-x 14 root     root        4096 Nov 20 19:40 pkgsrc
+-rw-rw-r--  1 root     root        4775 Oct  2  2023 README
+-rwxrwxr-x  1 root     root        2958 Oct  2  2023 run_bfshell.sh
+-rwxrwxr-x  1 root     root       10648 Oct  2  2023 run_p4_tests.sh
+-rwxrwxr-x  1 root     root        7081 Oct  2  2023 run_switchd.sh
+-rwxrwxr-x  1 root     root        7723 Oct  2  2023 run_tofino_model.sh
+-rw-rw-r--  1 root     root      215074 Oct  2  2023 ThirdPartyNotice.txt
+drwxr-xr-x  5 root     root        4096 Nov 21 12:05 tools
+-rw-r--r--  1 root     root        2127 Nov 25 11:54 zlog-cfg-cur
+root@tveggala:/SDE/bf-sde-9.13.1# cd pkgsrc/
+bf-diags/       bf-utils/       p4-examples/    p4o/            switch-p4-16/   target-utils/
+bf-drivers/     p4-compilers/   p4i/            ptf-modules/    target-syslibs/ tofino-model/
+root@tveggala:/SDE/bf-sde-9.13.1# cd pkgsrc/p4
+p4-compilers/ p4-examples/  p4i/          p4o/
+root@tveggala:/SDE/bf-sde-9.13.1# cd pkgsrc/p4-
+p4-compilers/ p4-examples/
+root@tveggala:/SDE/bf-sde-9.13.1# cd pkgsrc/p4-
+p4-compilers/ p4-examples/
+root@tveggala:/SDE/bf-sde-9.13.1# cd pkgsrc/p4-examples/
+p4_16_programs/ programs/       ptf-tests/      tofino/         tofino2/        tofino3/
+root@tveggala:/SDE/bf-sde-9.13.1# cd pkgsrc/p4-examples/p4_16_programs/
+01-simple_l3/                        tna_action_profile/                  tna_field_slice/                     tna_ports/
+bri_grpc_error/                      tna_action_selector/                 tna_idletimeout/                     tna_proxy_hash/
+bri_handle/                          tna_alpm/                            tna_lpm_match/                       tna_pvs/
+bri_set_forwarding_pipeline/         tna_bridged_md/                      tna_meter_bytecount_adjust/          tna_random/
+bri_with_pdfixed_thrift/             tna_checksum/                        tna_meter_lpf_wred/                  tna_range_match/
+common/                              tna_counter/                         tna_mirror/                          tna_register/
+p4rt_utests/                         tna_custom_hash/                     tna_multicast/                       tna_resubmit/
+selector_resize/                     tna_digest/                          tna_operations/                      tna_snapshot/
+t2na_counter_true_egress_accounting/ tna_dkm/                             tna_pktgen/                          tna_symmetric_hash/
+tna_32q_2pipe/                       tna_dyn_hashing/                     tna_port_metadata/                   tna_ternary_match/
+tna_32q_multiprogram/                tna_exact_match/                     tna_port_metadata_extern/            tna_timestamp/
+root@tveggala:/SDE/bf-sde-9.13.1# #cd pkgsrc/p4-examples/p4_16_programs/
+root@tveggala:/SDE/bf-sde-9.13.1#
+root@tveggala:/SDE/bf-sde-9.13.1#
+root@tveggala:/SDE/bf-sde-9.13.1# mv /home/tveggala/DeeP4R/INFOCOM_2023-main pkgsrc/p4-examples/p4_16_programs/
+root@tveggala:/SDE/bf-sde-9.13.1#
+root@tveggala:/SDE/bf-sde-9.13.1# ls -l
+total 8644
+-rw-r--r--  1 root     root     3039739 Nov 25 11:55 bf_drivers.log
+-rw-r--r--  1 root     root     4999894 Nov 25 11:11 bf_drivers.log.0
+-rw-r--r--  1 root     root         233 Oct  2  2023 bf-sde-9.13.1.manifest
+drwxr-xr-x 10 root     root        4096 Nov 21 12:06 build
+drwxr-xr-x  2 root     root        4096 Oct  2  2023 cmake
+-rw-r--r--  1 root     root       32722 Nov 20 22:31 CMakeCache.txt
+drwxr-xr-x  5 root     root        4096 Nov 20 22:31 CMakeFiles
+-rw-r--r--  1 root     root       10345 Oct  2  2023 CMakeLists.txt
+-rw-r--r--  1 root     root        7989 Nov 20 22:31 config.h
+-rwxrwxr-x  1 root     root         165 Oct  2  2023 extract_all.sh
+drwxr-xr-x  3 root     root        4096 Nov 20 22:38 ica-101-labs
+drwxr-xr-x  3 root     root        4096 Nov 20 22:42 ica-tools
+drwxr-xr-x  8 root     root        4096 Nov 20 19:40 install
+-rwxrwxr-x  1 root     root         764 Oct  2  2023 install.sh
+drwxr-xr-x 20 root     root        4096 Sep 20 17:12 labs
+-rw-rw-r--  1 tveggala tveggala  407960 Dec 13 13:56 labs.rar
+drwxr-xr-x  3 root     root        4096 Nov 21 12:06 logs
+-rw-r--r--  1 root     root        3446 Nov 25 11:08 model_20241125_083124.log
+-rwxrwxr-x  1 root     root        7381 Oct  2  2023 p4runtime_update_config.py
+drwxrwxr-x 18 root     root        4096 Nov 20 18:53 p4studio
+drwxr-xr-x  2 root     root        4096 Oct  2  2023 packages
+-rwxr-xr-x  1 root     root          40 Nov 23 11:53 path.sh
+drwxr-xr-x 14 root     root        4096 Nov 20 19:40 pkgsrc
+-rw-rw-r--  1 root     root        4775 Oct  2  2023 README
+-rwxrwxr-x  1 root     root        2958 Oct  2  2023 run_bfshell.sh
+-rwxrwxr-x  1 root     root       10648 Oct  2  2023 run_p4_tests.sh
+-rwxrwxr-x  1 root     root        7081 Oct  2  2023 run_switchd.sh
+-rwxrwxr-x  1 root     root        7723 Oct  2  2023 run_tofino_model.sh
+-rw-rw-r--  1 root     root      215074 Oct  2  2023 ThirdPartyNotice.txt
+drwxr-xr-x  5 root     root        4096 Nov 21 12:05 tools
+-rw-r--r--  1 root     root        2127 Nov 25 11:54 zlog-cfg-cur
+root@tveggala:/SDE/bf-sde-9.13.1# . /SDE/bf-sde-9.13.1/tools/set_sde.bash
+Using bf-sde-9.13.1 in /SDE/bf-sde-9.13.1
+root@tveggala:/SDE/bf-sde-9.13.1#
+root@tveggala:/SDE/bf-sde-9.13.1# ls -l
+total 8644
+-rw-r--r--  1 root     root     3039739 Nov 25 11:55 bf_drivers.log
+-rw-r--r--  1 root     root     4999894 Nov 25 11:11 bf_drivers.log.0
+-rw-r--r--  1 root     root         233 Oct  2  2023 bf-sde-9.13.1.manifest
+drwxr-xr-x 10 root     root        4096 Nov 21 12:06 build
+drwxr-xr-x  2 root     root        4096 Oct  2  2023 cmake
+-rw-r--r--  1 root     root       32722 Nov 20 22:31 CMakeCache.txt
+drwxr-xr-x  5 root     root        4096 Nov 20 22:31 CMakeFiles
+-rw-r--r--  1 root     root       10345 Oct  2  2023 CMakeLists.txt
+-rw-r--r--  1 root     root        7989 Nov 20 22:31 config.h
+-rwxrwxr-x  1 root     root         165 Oct  2  2023 extract_all.sh
+drwxr-xr-x  3 root     root        4096 Nov 20 22:38 ica-101-labs
+drwxr-xr-x  3 root     root        4096 Nov 20 22:42 ica-tools
+drwxr-xr-x  8 root     root        4096 Nov 20 19:40 install
+-rwxrwxr-x  1 root     root         764 Oct  2  2023 install.sh
+drwxr-xr-x 20 root     root        4096 Sep 20 17:12 labs
+-rw-rw-r--  1 tveggala tveggala  407960 Dec 13 13:56 labs.rar
+drwxr-xr-x  3 root     root        4096 Nov 21 12:06 logs
+-rw-r--r--  1 root     root        3446 Nov 25 11:08 model_20241125_083124.log
+-rwxrwxr-x  1 root     root        7381 Oct  2  2023 p4runtime_update_config.py
+drwxrwxr-x 18 root     root        4096 Nov 20 18:53 p4studio
+drwxr-xr-x  2 root     root        4096 Oct  2  2023 packages
+-rwxr-xr-x  1 root     root          40 Nov 23 11:53 path.sh
+drwxr-xr-x 14 root     root        4096 Nov 20 19:40 pkgsrc
+-rw-rw-r--  1 root     root        4775 Oct  2  2023 README
+-rwxrwxr-x  1 root     root        2958 Oct  2  2023 run_bfshell.sh
+-rwxrwxr-x  1 root     root       10648 Oct  2  2023 run_p4_tests.sh
+-rwxrwxr-x  1 root     root        7081 Oct  2  2023 run_switchd.sh
+-rwxrwxr-x  1 root     root        7723 Oct  2  2023 run_tofino_model.sh
+-rw-rw-r--  1 root     root      215074 Oct  2  2023 ThirdPartyNotice.txt
+drwxr-xr-x  5 root     root        4096 Nov 21 12:05 tools
+-rw-r--r--  1 root     root        2127 Nov 25 11:54 zlog-cfg-cur
+root@tveggala:/SDE/bf-sde-9.13.1#
+root@tveggala:/SDE/bf-sde-9.13.1#
+root@tveggala:/SDE/bf-sde-9.13.1# $SDE_INSTALL/bin/veth_setup.sh
+No of Veths is 64
+Adding CPU veth
+Added: veth0,veth1
+Added: veth2,veth3
+Added: veth4,veth5
+Added: veth6,veth7
+Added: veth8,veth9
+Added: veth10,veth11
+Added: veth12,veth13
+Added: veth14,veth15
+Added: veth16,veth17
+Added: veth18,veth19
+Added: veth20,veth21
+Added: veth22,veth23
+Added: veth24,veth25
+Added: veth26,veth27
+Added: veth28,veth29
+Added: veth30,veth31
+Added: veth32,veth33
+Added: veth34,veth35
+Added: veth36,veth37
+Added: veth38,veth39
+Added: veth40,veth41
+Added: veth42,veth43
+Added: veth44,veth45
+Added: veth46,veth47
+Added: veth48,veth49
+Added: veth50,veth51
+Added: veth52,veth53
+Added: veth54,veth55
+Added: veth56,veth57
+Added: veth58,veth59
+Added: veth60,veth61
+Added: veth62,veth63
+Added: veth250,veth251
+root@tveggala:/SDE/bf-sde-9.13.1# ip netns add client/server
+Invalid netns name "client/server"
+root@tveggala:/SDE/bf-sde-9.13.1# ip link add veth0 type veth peer name veth1
+RTNETLINK answers: File exists
+root@tveggala:/SDE/bf-sde-9.13.1# ip link add veth2 type veth peer name veth3
+RTNETLINK answers: File exists
+root@tveggala:/SDE/bf-sde-9.13.1# ip link set veth0 netns client
+Error: argument "client" is wrong: Invalid "netns" value
+
+root@tveggala:/SDE/bf-sde-9.13.1# ls -l
+total 8644
+-rw-r--r--  1 root     root     3039739 Nov 25 11:55 bf_drivers.log
+-rw-r--r--  1 root     root     4999894 Nov 25 11:11 bf_drivers.log.0
+-rw-r--r--  1 root     root         233 Oct  2  2023 bf-sde-9.13.1.manifest
+drwxr-xr-x 10 root     root        4096 Nov 21 12:06 build
+drwxr-xr-x  2 root     root        4096 Oct  2  2023 cmake
+-rw-r--r--  1 root     root       32722 Nov 20 22:31 CMakeCache.txt
+drwxr-xr-x  5 root     root        4096 Nov 20 22:31 CMakeFiles
+-rw-r--r--  1 root     root       10345 Oct  2  2023 CMakeLists.txt
+-rw-r--r--  1 root     root        7989 Nov 20 22:31 config.h
+-rwxrwxr-x  1 root     root         165 Oct  2  2023 extract_all.sh
+drwxr-xr-x  3 root     root        4096 Nov 20 22:38 ica-101-labs
+drwxr-xr-x  3 root     root        4096 Nov 20 22:42 ica-tools
+drwxr-xr-x  8 root     root        4096 Nov 20 19:40 install
+-rwxrwxr-x  1 root     root         764 Oct  2  2023 install.sh
+drwxr-xr-x 20 root     root        4096 Sep 20 17:12 labs
+-rw-rw-r--  1 tveggala tveggala  407960 Dec 13 13:56 labs.rar
+drwxr-xr-x  3 root     root        4096 Nov 21 12:06 logs
+-rw-r--r--  1 root     root        3446 Nov 25 11:08 model_20241125_083124.log
+-rwxrwxr-x  1 root     root        7381 Oct  2  2023 p4runtime_update_config.py
+drwxrwxr-x 18 root     root        4096 Nov 20 18:53 p4studio
+drwxr-xr-x  2 root     root        4096 Oct  2  2023 packages
+-rwxr-xr-x  1 root     root          40 Nov 23 11:53 path.sh
+drwxr-xr-x 14 root     root        4096 Nov 20 19:40 pkgsrc
+-rw-rw-r--  1 root     root        4775 Oct  2  2023 README
+-rwxrwxr-x  1 root     root        2958 Oct  2  2023 run_bfshell.sh
+-rwxrwxr-x  1 root     root       10648 Oct  2  2023 run_p4_tests.sh
+-rwxrwxr-x  1 root     root        7081 Oct  2  2023 run_switchd.sh
+-rwxrwxr-x  1 root     root        7723 Oct  2  2023 run_tofino_model.sh
+-rw-rw-r--  1 root     root      215074 Oct  2  2023 ThirdPartyNotice.txt
+drwxr-xr-x  5 root     root        4096 Nov 21 12:05 tools
+-rw-r--r--  1 root     root        2127 Nov 25 11:54 zlog-cfg-cur
+root@tveggala:/SDE/bf-sde-9.13.1# cd
+root@tveggala:~# ls -l
+total 4
+drwx------ 3 root root 4096 Nov 20 18:43 snap
+root@tveggala:~# history
+    1  ifconfig
+    2  exit
+    3  ifconfig
+    4  ip link set veth2 up
+    5  ip address add 10.0.0.2/24 dev veth2
+    6  ifconfig
+    7  arp
+    8  arp -s 10.0.0.1 82:21:3c:4a:2a:63
+    9  ip netns
+   10  ifconfig
+   11  route
+   12  iptables -S
+   13  ./run_tofino_model.sh -p simple_l3.p4
+   14  ./run_tofino_model.sh -p simple_l3
+   15  ifconfig
+   16  tcpdump -i veth2
+   17  exit
+   18  ip link set veth0 up
+   19  ip address add 10.0.0.1/24 dev veth0
+   20  ifconfig
+   21  #a2:3b:22:d5:aa:95
+   22  arp -s 10.0.0.2 a2:3b:22:d5:aa:95
+   23  ifconfig
+   24  ip netns
+   25  route
+   26  iptables -S
+   27  sudo scapy
+   28  exit
+   29  ls
+   30  cd
+   31  ls
+   32  exit
+   33  ifconfig
+   34  tcpdump -i veth0 -w veth0.pcap
+   35  ip link show
+   36  ip link veth1 up
+   37  ip link veth0 up
+   38  ip link set veth0 up
+   39  ip link show
+   40  tcpdump -i veth0 -w veth0.pcap
+   41  tcpdump -i veth0
+   42  ip link show
+   43  ip link set veth0 up
+   44  ip link show
+   45  ip link set veth1 up
+   46  ip link show
+   47  tcpdump -i veth0
+   48  ping 10.0.0.2
+   49  ping 10.0.0.1
+   50  ifconfig
+   51  ping 10.0.0.1
+   52  ping 10.0.0.2
+   53  ifconfig
+   54  route
+   55  ls -l
+   56  ls -lh
+   57  pwd
+   58  sudo mv veth0.pcap /home/
+   59  tcpdump -i veth0 -w veth0.pcap
+   60  sudo mv veth0.pcap /home/
+   61  cd /SDE/bf-sde-9.13.1
+   62  iptables -S
+   63  exit
+   64  ls -l
+   65  cd
+   66  ls
+   67  exit
+   68  cd /SDE/
+   69  ls
+   70  cd bf-sde-9.13.1/
+   71  ls -l
+   72  #mv /home/tveggala/DeeP4R/INFOCOM_2023-main
+   73  ls -l
+   74  #cd pkgsrc/p4-examples/p4_16_programs/
+   75  mv /home/tveggala/DeeP4R/INFOCOM_2023-main pkgsrc/p4-examples/p4_16_programs/
+   76  ls -l
+   77  . /SDE/bf-sde-9.13.1/tools/set_sde.bash
+   78  ls -l
+   79  $SDE_INSTALL/bin/veth_setup.sh
+   80  ip netns add client/server
+   81  ip link add veth0 type veth peer name veth1
+   82  ip link add veth2 type veth peer name veth3
+   83  ip link set veth0 netns client
+   84  ls -l
+   85  cd
+   86  ls -l
+   87  history
+root@tveggala:~# cd /SDE/bf-sde-9.13.1/
+root@tveggala:/SDE/bf-sde-9.13.1# ls -l
+total 8648
+-rw-r--r--  1 root     root     3039739 Nov 25 11:55 bf_drivers.log
+-rw-r--r--  1 root     root     4999894 Nov 25 11:11 bf_drivers.log.0
+-rw-r--r--  1 root     root         233 Oct  2  2023 bf-sde-9.13.1.manifest
+drwxr-xr-x 10 root     root        4096 Nov 21 12:06 build
+drwxr-xr-x  2 root     root        4096 Oct  2  2023 cmake
+-rw-r--r--  1 root     root       32722 Nov 20 22:31 CMakeCache.txt
+drwxr-xr-x  5 root     root        4096 Nov 20 22:31 CMakeFiles
+-rw-r--r--  1 root     root       10345 Oct  2  2023 CMakeLists.txt
+-rw-r--r--  1 root     root        7989 Nov 20 22:31 config.h
+-rwxrwxr-x  1 root     root         165 Oct  2  2023 extract_all.sh
+drwxr-xr-x  3 root     root        4096 Nov 20 22:38 ica-101-labs
+drwxr-xr-x  3 root     root        4096 Nov 20 22:42 ica-tools
+drwxr-xr-x  8 root     root        4096 Nov 20 19:40 install
+-rwxrwxr-x  1 root     root         764 Oct  2  2023 install.sh
+drwxr-xr-x 20 root     root        4096 Sep 20 17:12 labs
+-rw-rw-r--  1 tveggala tveggala  407960 Dec 13 13:56 labs.rar
+drwxr-xr-x  3 root     root        4096 Nov 21 12:06 logs
+-rw-r--r--  1 root     root        3446 Nov 25 11:08 model_20241125_083124.log
+-rwxrwxr-x  1 root     root        7381 Oct  2  2023 p4runtime_update_config.py
+drwxrwxr-x 18 root     root        4096 Nov 20 18:53 p4studio
+drwxr-xr-x  2 root     root        4096 Oct  2  2023 packages
+-rwxr-xr-x  1 root     root          40 Nov 23 11:53 path.sh
+drwxr-xr-x 14 root     root        4096 Nov 20 19:40 pkgsrc
+-rw-rw-r--  1 root     root        4775 Oct  2  2023 README
+-rwxrwxr-x  1 root     root        2958 Oct  2  2023 run_bfshell.sh
+-rwxrwxr-x  1 root     root       10648 Oct  2  2023 run_p4_tests.sh
+-rwxrwxr-x  1 root     root        7081 Oct  2  2023 run_switchd.sh
+-rwxrwxr-x  1 root     root        7723 Oct  2  2023 run_tofino_model.sh
+-rw-r--r--  1 root     root         888 Dec 13 15:57 script.sh
+-rw-rw-r--  1 root     root      215074 Oct  2  2023 ThirdPartyNotice.txt
+drwxr-xr-x  5 root     root        4096 Nov 21 12:05 tools
+-rw-r--r--  1 root     root        2127 Nov 25 11:54 zlog-cfg-cur
+root@tveggala:/SDE/bf-sde-9.13.1# ifconfig
+enp0s3: flags=4163<UP,BROADCAST,RUNNING,MULTICAST>  mtu 1500
+        inet 10.0.2.15  netmask 255.255.255.0  broadcast 10.0.2.255
+        inet6 fe80::acda:6ff8:e27f:3d73  prefixlen 64  scopeid 0x20<link>
+        ether 08:00:27:fa:f1:7e  txqueuelen 1000  (Ethernet)
+        RX packets 2062  bytes 186992 (186.9 KB)
+        RX errors 0  dropped 0  overruns 0  frame 0
+        TX packets 1386  bytes 170542 (170.5 KB)
+        TX errors 0  dropped 0 overruns 0  carrier 0  collisions 0
+
+lo: flags=73<UP,LOOPBACK,RUNNING>  mtu 65536
+        inet 127.0.0.1  netmask 255.0.0.0
+        inet6 ::1  prefixlen 128  scopeid 0x10<host>
+        loop  txqueuelen 1000  (Local Loopback)
+        RX packets 422  bytes 34421 (34.4 KB)
+        RX errors 0  dropped 0  overruns 0  frame 0
+        TX packets 422  bytes 34421 (34.4 KB)
+        TX errors 0  dropped 0 overruns 0  carrier 0  collisions 0
+
+veth1: flags=4163<UP,BROADCAST,RUNNING,MULTICAST>  mtu 10240
+        ether 3a:40:7e:d4:c9:81  txqueuelen 1000  (Ethernet)
+        RX packets 10  bytes 816 (816.0 B)
+        RX errors 0  dropped 0  overruns 0  frame 0
+        TX packets 1  bytes 90 (90.0 B)
+        TX errors 0  dropped 0 overruns 0  carrier 0  collisions 0
+
+veth3: flags=4163<UP,BROADCAST,RUNNING,MULTICAST>  mtu 10240
+        ether a2:5f:75:b2:86:ec  txqueuelen 1000  (Ethernet)
+        RX packets 10  bytes 816 (816.0 B)
+        RX errors 0  dropped 0  overruns 0  frame 0
+        TX packets 1  bytes 90 (90.0 B)
+        TX errors 0  dropped 0 overruns 0  carrier 0  collisions 0
+
+veth4: flags=4163<UP,BROADCAST,RUNNING,MULTICAST>  mtu 10240
+        ether 2e:11:9f:17:93:a4  txqueuelen 1000  (Ethernet)
+        RX packets 1  bytes 90 (90.0 B)
+        RX errors 0  dropped 0  overruns 0  frame 0
+        TX packets 1  bytes 90 (90.0 B)
+        TX errors 0  dropped 0 overruns 0  carrier 0  collisions 0
+
+veth5: flags=4163<UP,BROADCAST,RUNNING,MULTICAST>  mtu 10240
+        ether 6e:5d:38:79:e4:91  txqueuelen 1000  (Ethernet)
+        RX packets 1  bytes 90 (90.0 B)
+        RX errors 0  dropped 0  overruns 0  frame 0
+        TX packets 1  bytes 90 (90.0 B)
+        TX errors 0  dropped 0 overruns 0  carrier 0  collisions 0
+
+veth6: flags=4163<UP,BROADCAST,RUNNING,MULTICAST>  mtu 10240
+        ether 8e:8f:85:43:0f:3e  txqueuelen 1000  (Ethernet)
+        RX packets 1  bytes 90 (90.0 B)
+        RX errors 0  dropped 0  overruns 0  frame 0
+        TX packets 1  bytes 90 (90.0 B)
+        TX errors 0  dropped 0 overruns 0  carrier 0  collisions 0
+
+veth7: flags=4163<UP,BROADCAST,RUNNING,MULTICAST>  mtu 10240
+        ether 42:e1:7f:ec:68:c0  txqueuelen 1000  (Ethernet)
+        RX packets 1  bytes 90 (90.0 B)
+        RX errors 0  dropped 0  overruns 0  frame 0
+        TX packets 1  bytes 90 (90.0 B)
+        TX errors 0  dropped 0 overruns 0  carrier 0  collisions 0
+
+veth8: flags=4163<UP,BROADCAST,RUNNING,MULTICAST>  mtu 10240
+        ether 62:4c:88:d1:d1:cc  txqueuelen 1000  (Ethernet)
+        RX packets 1  bytes 90 (90.0 B)
+        RX errors 0  dropped 0  overruns 0  frame 0
+        TX packets 1  bytes 90 (90.0 B)
+        TX errors 0  dropped 0 overruns 0  carrier 0  collisions 0
+
+veth9: flags=4163<UP,BROADCAST,RUNNING,MULTICAST>  mtu 10240
+        ether 4e:f2:cc:a6:fc:1f  txqueuelen 1000  (Ethernet)
+        RX packets 1  bytes 90 (90.0 B)
+        RX errors 0  dropped 0  overruns 0  frame 0
+        TX packets 1  bytes 90 (90.0 B)
+        TX errors 0  dropped 0 overruns 0  carrier 0  collisions 0
+
+veth10: flags=4163<UP,BROADCAST,RUNNING,MULTICAST>  mtu 10240
+        ether ea:e3:b3:03:87:6a  txqueuelen 1000  (Ethernet)
+        RX packets 1  bytes 90 (90.0 B)
+        RX errors 0  dropped 0  overruns 0  frame 0
+        TX packets 1  bytes 90 (90.0 B)
+        TX errors 0  dropped 0 overruns 0  carrier 0  collisions 0
+
+veth11: flags=4163<UP,BROADCAST,RUNNING,MULTICAST>  mtu 10240
+        ether 4a:16:02:c7:57:be  txqueuelen 1000  (Ethernet)
+        RX packets 1  bytes 90 (90.0 B)
+        RX errors 0  dropped 0  overruns 0  frame 0
+        TX packets 1  bytes 90 (90.0 B)
+        TX errors 0  dropped 0 overruns 0  carrier 0  collisions 0
+
+veth12: flags=4163<UP,BROADCAST,RUNNING,MULTICAST>  mtu 10240
+        ether de:f9:ac:ba:54:73  txqueuelen 1000  (Ethernet)
+        RX packets 1  bytes 90 (90.0 B)
+        RX errors 0  dropped 0  overruns 0  frame 0
+        TX packets 1  bytes 90 (90.0 B)
+        TX errors 0  dropped 0 overruns 0  carrier 0  collisions 0
+
+veth13: flags=4163<UP,BROADCAST,RUNNING,MULTICAST>  mtu 10240
+        ether e2:51:19:b8:31:11  txqueuelen 1000  (Ethernet)
+        RX packets 1  bytes 90 (90.0 B)
+        RX errors 0  dropped 0  overruns 0  frame 0
+        TX packets 1  bytes 90 (90.0 B)
+        TX errors 0  dropped 0 overruns 0  carrier 0  collisions 0
+
+veth14: flags=4163<UP,BROADCAST,RUNNING,MULTICAST>  mtu 10240
+        ether aa:61:ce:35:3b:d7  txqueuelen 1000  (Ethernet)
+        RX packets 1  bytes 90 (90.0 B)
+        RX errors 0  dropped 0  overruns 0  frame 0
+        TX packets 1  bytes 90 (90.0 B)
+        TX errors 0  dropped 0 overruns 0  carrier 0  collisions 0
+
+veth15: flags=4163<UP,BROADCAST,RUNNING,MULTICAST>  mtu 10240
+        ether 7e:07:c8:40:f4:aa  txqueuelen 1000  (Ethernet)
+        RX packets 1  bytes 90 (90.0 B)
+        RX errors 0  dropped 0  overruns 0  frame 0
+        TX packets 1  bytes 90 (90.0 B)
+        TX errors 0  dropped 0 overruns 0  carrier 0  collisions 0
+
+veth16: flags=4163<UP,BROADCAST,RUNNING,MULTICAST>  mtu 10240
+        ether 42:c4:d6:85:3c:df  txqueuelen 1000  (Ethernet)
+        RX packets 1  bytes 90 (90.0 B)
+        RX errors 0  dropped 0  overruns 0  frame 0
+        TX packets 1  bytes 90 (90.0 B)
+        TX errors 0  dropped 0 overruns 0  carrier 0  collisions 0
+
+veth17: flags=4163<UP,BROADCAST,RUNNING,MULTICAST>  mtu 10240
+        ether c2:24:66:cf:e4:b7  txqueuelen 1000  (Ethernet)
+        RX packets 1  bytes 90 (90.0 B)
+        RX errors 0  dropped 0  overruns 0  frame 0
+        TX packets 1  bytes 90 (90.0 B)
+        TX errors 0  dropped 0 overruns 0  carrier 0  collisions 0
+
+veth18: flags=4163<UP,BROADCAST,RUNNING,MULTICAST>  mtu 10240
+        ether 2e:cd:ea:30:ae:e0  txqueuelen 1000  (Ethernet)
+        RX packets 1  bytes 90 (90.0 B)
+        RX errors 0  dropped 0  overruns 0  frame 0
+        TX packets 1  bytes 90 (90.0 B)
+        TX errors 0  dropped 0 overruns 0  carrier 0  collisions 0
+
+veth19: flags=4163<UP,BROADCAST,RUNNING,MULTICAST>  mtu 10240
+        ether 96:7a:63:32:81:d3  txqueuelen 1000  (Ethernet)
+        RX packets 1  bytes 90 (90.0 B)
+        RX errors 0  dropped 0  overruns 0  frame 0
+        TX packets 1  bytes 90 (90.0 B)
+        TX errors 0  dropped 0 overruns 0  carrier 0  collisions 0
+
+veth20: flags=4163<UP,BROADCAST,RUNNING,MULTICAST>  mtu 10240
+        ether 66:a5:f9:f6:55:b0  txqueuelen 1000  (Ethernet)
+        RX packets 1  bytes 90 (90.0 B)
+        RX errors 0  dropped 0  overruns 0  frame 0
+        TX packets 1  bytes 90 (90.0 B)
+        TX errors 0  dropped 0 overruns 0  carrier 0  collisions 0
+
+veth21: flags=4163<UP,BROADCAST,RUNNING,MULTICAST>  mtu 10240
+        ether 12:5d:08:ec:86:c2  txqueuelen 1000  (Ethernet)
+        RX packets 1  bytes 90 (90.0 B)
+        RX errors 0  dropped 0  overruns 0  frame 0
+        TX packets 1  bytes 90 (90.0 B)
+        TX errors 0  dropped 0 overruns 0  carrier 0  collisions 0
+
+veth22: flags=4163<UP,BROADCAST,RUNNING,MULTICAST>  mtu 10240
+        ether 32:30:ad:ce:39:82  txqueuelen 1000  (Ethernet)
+        RX packets 1  bytes 90 (90.0 B)
+        RX errors 0  dropped 0  overruns 0  frame 0
+        TX packets 3  bytes 266 (266.0 B)
+        TX errors 0  dropped 0 overruns 0  carrier 0  collisions 0
+
+veth23: flags=4163<UP,BROADCAST,RUNNING,MULTICAST>  mtu 10240
+        ether 1a:82:5d:92:24:47  txqueuelen 1000  (Ethernet)
+        RX packets 3  bytes 266 (266.0 B)
+        RX errors 0  dropped 0  overruns 0  frame 0
+        TX packets 1  bytes 90 (90.0 B)
+        TX errors 0  dropped 0 overruns 0  carrier 0  collisions 0
+
+veth24: flags=4163<UP,BROADCAST,RUNNING,MULTICAST>  mtu 10240
+        ether 9e:c2:f7:3f:3f:93  txqueuelen 1000  (Ethernet)
+        RX packets 1  bytes 90 (90.0 B)
+        RX errors 0  dropped 0  overruns 0  frame 0
+        TX packets 1  bytes 90 (90.0 B)
+        TX errors 0  dropped 0 overruns 0  carrier 0  collisions 0
+
+veth25: flags=4163<UP,BROADCAST,RUNNING,MULTICAST>  mtu 10240
+        ether 1e:d0:2f:2e:11:f8  txqueuelen 1000  (Ethernet)
+        RX packets 1  bytes 90 (90.0 B)
+        RX errors 0  dropped 0  overruns 0  frame 0
+        TX packets 1  bytes 90 (90.0 B)
+        TX errors 0  dropped 0 overruns 0  carrier 0  collisions 0
+
+veth26: flags=4163<UP,BROADCAST,RUNNING,MULTICAST>  mtu 10240
+        ether f6:38:20:10:7d:92  txqueuelen 1000  (Ethernet)
+        RX packets 1  bytes 90 (90.0 B)
+        RX errors 0  dropped 0  overruns 0  frame 0
+        TX packets 1  bytes 90 (90.0 B)
+        TX errors 0  dropped 0 overruns 0  carrier 0  collisions 0
+
+veth27: flags=4163<UP,BROADCAST,RUNNING,MULTICAST>  mtu 10240
+        ether ea:ac:74:32:44:2b  txqueuelen 1000  (Ethernet)
+        RX packets 1  bytes 90 (90.0 B)
+        RX errors 0  dropped 0  overruns 0  frame 0
+        TX packets 1  bytes 90 (90.0 B)
+        TX errors 0  dropped 0 overruns 0  carrier 0  collisions 0
+
+veth28: flags=4163<UP,BROADCAST,RUNNING,MULTICAST>  mtu 10240
+        ether 6a:2f:b0:14:d9:71  txqueuelen 1000  (Ethernet)
+        RX packets 1  bytes 90 (90.0 B)
+        RX errors 0  dropped 0  overruns 0  frame 0
+        TX packets 1  bytes 90 (90.0 B)
+        TX errors 0  dropped 0 overruns 0  carrier 0  collisions 0
+
+veth29: flags=4163<UP,BROADCAST,RUNNING,MULTICAST>  mtu 10240
+        ether 72:b4:e9:d9:e9:d5  txqueuelen 1000  (Ethernet)
+        RX packets 1  bytes 90 (90.0 B)
+        RX errors 0  dropped 0  overruns 0  frame 0
+        TX packets 1  bytes 90 (90.0 B)
+        TX errors 0  dropped 0 overruns 0  carrier 0  collisions 0
+
+veth30: flags=4163<UP,BROADCAST,RUNNING,MULTICAST>  mtu 10240
+        ether 4e:0d:f2:89:14:ae  txqueuelen 1000  (Ethernet)
+        RX packets 1  bytes 90 (90.0 B)
+        RX errors 0  dropped 0  overruns 0  frame 0
+        TX packets 1  bytes 90 (90.0 B)
+        TX errors 0  dropped 0 overruns 0  carrier 0  collisions 0
+
+veth31: flags=4163<UP,BROADCAST,RUNNING,MULTICAST>  mtu 10240
+        ether 02:de:13:c3:eb:c5  txqueuelen 1000  (Ethernet)
+        RX packets 1  bytes 90 (90.0 B)
+        RX errors 0  dropped 0  overruns 0  frame 0
+        TX packets 1  bytes 90 (90.0 B)
+        TX errors 0  dropped 0 overruns 0  carrier 0  collisions 0
+
+veth32: flags=4163<UP,BROADCAST,RUNNING,MULTICAST>  mtu 10240
+        ether 4a:40:2a:06:ba:8d  txqueuelen 1000  (Ethernet)
+        RX packets 1  bytes 90 (90.0 B)
+        RX errors 0  dropped 0  overruns 0  frame 0
+        TX packets 1  bytes 90 (90.0 B)
+        TX errors 0  dropped 0 overruns 0  carrier 0  collisions 0
+
+veth33: flags=4163<UP,BROADCAST,RUNNING,MULTICAST>  mtu 10240
+        ether 9e:fd:f5:a0:4e:cf  txqueuelen 1000  (Ethernet)
+        RX packets 1  bytes 90 (90.0 B)
+        RX errors 0  dropped 0  overruns 0  frame 0
+        TX packets 1  bytes 90 (90.0 B)
+        TX errors 0  dropped 0 overruns 0  carrier 0  collisions 0
+
+veth34: flags=4163<UP,BROADCAST,RUNNING,MULTICAST>  mtu 10240
+        ether 52:5e:31:e7:31:ff  txqueuelen 1000  (Ethernet)
+        RX packets 1  bytes 90 (90.0 B)
+        RX errors 0  dropped 0  overruns 0  frame 0
+        TX packets 2  bytes 176 (176.0 B)
+        TX errors 0  dropped 0 overruns 0  carrier 0  collisions 0
+
+veth35: flags=4163<UP,BROADCAST,RUNNING,MULTICAST>  mtu 10240
+        ether b2:d2:a1:e9:f4:ae  txqueuelen 1000  (Ethernet)
+        RX packets 2  bytes 176 (176.0 B)
+        RX errors 0  dropped 0  overruns 0  frame 0
+        TX packets 1  bytes 90 (90.0 B)
+        TX errors 0  dropped 0 overruns 0  carrier 0  collisions 0
+
+veth36: flags=4163<UP,BROADCAST,RUNNING,MULTICAST>  mtu 10240
+        ether e2:4f:0b:28:a3:3f  txqueuelen 1000  (Ethernet)
+        RX packets 1  bytes 90 (90.0 B)
+        RX errors 0  dropped 0  overruns 0  frame 0
+        TX packets 1  bytes 90 (90.0 B)
+        TX errors 0  dropped 0 overruns 0  carrier 0  collisions 0
+
+veth37: flags=4163<UP,BROADCAST,RUNNING,MULTICAST>  mtu 10240
+        ether 62:9a:38:3c:99:78  txqueuelen 1000  (Ethernet)
+        RX packets 1  bytes 90 (90.0 B)
+        RX errors 0  dropped 0  overruns 0  frame 0
+        TX packets 1  bytes 90 (90.0 B)
+        TX errors 0  dropped 0 overruns 0  carrier 0  collisions 0
+
+veth38: flags=4163<UP,BROADCAST,RUNNING,MULTICAST>  mtu 10240
+        ether e6:cd:be:43:3a:1b  txqueuelen 1000  (Ethernet)
+        RX packets 2  bytes 176 (176.0 B)
+        RX errors 0  dropped 0  overruns 0  frame 0
+        TX packets 1  bytes 90 (90.0 B)
+        TX errors 0  dropped 0 overruns 0  carrier 0  collisions 0
+
+veth39: flags=4163<UP,BROADCAST,RUNNING,MULTICAST>  mtu 10240
+        ether 2e:7a:b4:86:70:95  txqueuelen 1000  (Ethernet)
+        RX packets 1  bytes 90 (90.0 B)
+        RX errors 0  dropped 0  overruns 0  frame 0
+        TX packets 2  bytes 176 (176.0 B)
+        TX errors 0  dropped 0 overruns 0  carrier 0  collisions 0
+
+veth40: flags=4163<UP,BROADCAST,RUNNING,MULTICAST>  mtu 10240
+        ether 9e:53:18:e0:80:ef  txqueuelen 1000  (Ethernet)
+        RX packets 1  bytes 90 (90.0 B)
+        RX errors 0  dropped 0  overruns 0  frame 0
+        TX packets 1  bytes 90 (90.0 B)
+        TX errors 0  dropped 0 overruns 0  carrier 0  collisions 0
+
+veth41: flags=4163<UP,BROADCAST,RUNNING,MULTICAST>  mtu 10240
+        ether c6:84:da:7c:a5:af  txqueuelen 1000  (Ethernet)
+        RX packets 1  bytes 90 (90.0 B)
+        RX errors 0  dropped 0  overruns 0  frame 0
+        TX packets 1  bytes 90 (90.0 B)
+        TX errors 0  dropped 0 overruns 0  carrier 0  collisions 0
+
+veth42: flags=4163<UP,BROADCAST,RUNNING,MULTICAST>  mtu 10240
+        ether ca:66:b7:bb:64:ff  txqueuelen 1000  (Ethernet)
+        RX packets 1  bytes 90 (90.0 B)
+        RX errors 0  dropped 0  overruns 0  frame 0
+        TX packets 1  bytes 90 (90.0 B)
+        TX errors 0  dropped 0 overruns 0  carrier 0  collisions 0
+
+veth43: flags=4163<UP,BROADCAST,RUNNING,MULTICAST>  mtu 10240
+        ether ea:aa:c7:50:49:5d  txqueuelen 1000  (Ethernet)
+        RX packets 1  bytes 90 (90.0 B)
+        RX errors 0  dropped 0  overruns 0  frame 0
+        TX packets 1  bytes 90 (90.0 B)
+        TX errors 0  dropped 0 overruns 0  carrier 0  collisions 0
+
+veth44: flags=4163<UP,BROADCAST,RUNNING,MULTICAST>  mtu 10240
+        ether de:6f:6e:a3:3e:8e  txqueuelen 1000  (Ethernet)
+        RX packets 1  bytes 90 (90.0 B)
+        RX errors 0  dropped 0  overruns 0  frame 0
+        TX packets 1  bytes 90 (90.0 B)
+        TX errors 0  dropped 0 overruns 0  carrier 0  collisions 0
+
+veth45: flags=4163<UP,BROADCAST,RUNNING,MULTICAST>  mtu 10240
+        ether 6e:f8:e2:1c:b4:c5  txqueuelen 1000  (Ethernet)
+        RX packets 1  bytes 90 (90.0 B)
+        RX errors 0  dropped 0  overruns 0  frame 0
+        TX packets 1  bytes 90 (90.0 B)
+        TX errors 0  dropped 0 overruns 0  carrier 0  collisions 0
+
+veth46: flags=4163<UP,BROADCAST,RUNNING,MULTICAST>  mtu 10240
+        ether 6a:b4:4a:53:01:4b  txqueuelen 1000  (Ethernet)
+        RX packets 1  bytes 90 (90.0 B)
+        RX errors 0  dropped 0  overruns 0  frame 0
+        TX packets 1  bytes 90 (90.0 B)
+        TX errors 0  dropped 0 overruns 0  carrier 0  collisions 0
+
+veth47: flags=4163<UP,BROADCAST,RUNNING,MULTICAST>  mtu 10240
+        ether 0a:82:55:04:12:dd  txqueuelen 1000  (Ethernet)
+        RX packets 1  bytes 90 (90.0 B)
+        RX errors 0  dropped 0  overruns 0  frame 0
+        TX packets 1  bytes 90 (90.0 B)
+        TX errors 0  dropped 0 overruns 0  carrier 0  collisions 0
+
+veth48: flags=4163<UP,BROADCAST,RUNNING,MULTICAST>  mtu 10240
+        ether e6:be:1f:a1:d6:bd  txqueuelen 1000  (Ethernet)
+        RX packets 1  bytes 90 (90.0 B)
+        RX errors 0  dropped 0  overruns 0  frame 0
+        TX packets 1  bytes 90 (90.0 B)
+        TX errors 0  dropped 0 overruns 0  carrier 0  collisions 0
+
+veth49: flags=4163<UP,BROADCAST,RUNNING,MULTICAST>  mtu 10240
+        ether e6:b7:08:f9:24:7d  txqueuelen 1000  (Ethernet)
+        RX packets 1  bytes 90 (90.0 B)
+        RX errors 0  dropped 0  overruns 0  frame 0
+        TX packets 1  bytes 90 (90.0 B)
+        TX errors 0  dropped 0 overruns 0  carrier 0  collisions 0
+
+veth50: flags=4163<UP,BROADCAST,RUNNING,MULTICAST>  mtu 10240
+        ether 82:40:89:5c:59:01  txqueuelen 1000  (Ethernet)
+        RX packets 2  bytes 176 (176.0 B)
+        RX errors 0  dropped 0  overruns 0  frame 0
+        TX packets 1  bytes 90 (90.0 B)
+        TX errors 0  dropped 0 overruns 0  carrier 0  collisions 0
+
+veth51: flags=4163<UP,BROADCAST,RUNNING,MULTICAST>  mtu 10240
+        ether b6:24:db:c4:1b:46  txqueuelen 1000  (Ethernet)
+        RX packets 1  bytes 90 (90.0 B)
+        RX errors 0  dropped 0  overruns 0  frame 0
+        TX packets 2  bytes 176 (176.0 B)
+        TX errors 0  dropped 0 overruns 0  carrier 0  collisions 0
+
+veth52: flags=4163<UP,BROADCAST,RUNNING,MULTICAST>  mtu 10240
+        ether 76:37:dd:67:23:f3  txqueuelen 1000  (Ethernet)
+        RX packets 1  bytes 90 (90.0 B)
+        RX errors 0  dropped 0  overruns 0  frame 0
+        TX packets 1  bytes 90 (90.0 B)
+        TX errors 0  dropped 0 overruns 0  carrier 0  collisions 0
+
+veth53: flags=4163<UP,BROADCAST,RUNNING,MULTICAST>  mtu 10240
+        ether e2:99:be:70:0e:1a  txqueuelen 1000  (Ethernet)
+        RX packets 1  bytes 90 (90.0 B)
+        RX errors 0  dropped 0  overruns 0  frame 0
+        TX packets 1  bytes 90 (90.0 B)
+        TX errors 0  dropped 0 overruns 0  carrier 0  collisions 0
+
+veth54: flags=4163<UP,BROADCAST,RUNNING,MULTICAST>  mtu 10240
+        ether 8e:d3:46:85:59:e0  txqueuelen 1000  (Ethernet)
+        RX packets 1  bytes 90 (90.0 B)
+        RX errors 0  dropped 0  overruns 0  frame 0
+        TX packets 1  bytes 90 (90.0 B)
+        TX errors 0  dropped 0 overruns 0  carrier 0  collisions 0
+
+veth55: flags=4163<UP,BROADCAST,RUNNING,MULTICAST>  mtu 10240
+        ether 7a:49:16:f0:a3:d5  txqueuelen 1000  (Ethernet)
+        RX packets 1  bytes 90 (90.0 B)
+        RX errors 0  dropped 0  overruns 0  frame 0
+        TX packets 1  bytes 90 (90.0 B)
+        TX errors 0  dropped 0 overruns 0  carrier 0  collisions 0
+
+veth56: flags=4163<UP,BROADCAST,RUNNING,MULTICAST>  mtu 10240
+        ether 76:89:a4:71:05:b0  txqueuelen 1000  (Ethernet)
+        RX packets 1  bytes 90 (90.0 B)
+        RX errors 0  dropped 0  overruns 0  frame 0
+        TX packets 1  bytes 90 (90.0 B)
+        TX errors 0  dropped 0 overruns 0  carrier 0  collisions 0
+
+veth57: flags=4163<UP,BROADCAST,RUNNING,MULTICAST>  mtu 10240
+        ether 22:32:31:59:42:f7  txqueuelen 1000  (Ethernet)
+        RX packets 1  bytes 90 (90.0 B)
+        RX errors 0  dropped 0  overruns 0  frame 0
+        TX packets 1  bytes 90 (90.0 B)
+        TX errors 0  dropped 0 overruns 0  carrier 0  collisions 0
+
+veth58: flags=4163<UP,BROADCAST,RUNNING,MULTICAST>  mtu 10240
+        ether 9e:1b:7a:1d:7b:4d  txqueuelen 1000  (Ethernet)
+        RX packets 2  bytes 176 (176.0 B)
+        RX errors 0  dropped 0  overruns 0  frame 0
+        TX packets 1  bytes 90 (90.0 B)
+        TX errors 0  dropped 0 overruns 0  carrier 0  collisions 0
+
+veth59: flags=4163<UP,BROADCAST,RUNNING,MULTICAST>  mtu 10240
+        ether c6:33:1e:7d:13:54  txqueuelen 1000  (Ethernet)
+        RX packets 1  bytes 90 (90.0 B)
+        RX errors 0  dropped 0  overruns 0  frame 0
+        TX packets 2  bytes 176 (176.0 B)
+        TX errors 0  dropped 0 overruns 0  carrier 0  collisions 0
+
+veth60: flags=4163<UP,BROADCAST,RUNNING,MULTICAST>  mtu 10240
+        ether 1a:00:ab:c8:9a:0f  txqueuelen 1000  (Ethernet)
+        RX packets 1  bytes 90 (90.0 B)
+        RX errors 0  dropped 0  overruns 0  frame 0
+        TX packets 1  bytes 90 (90.0 B)
+        TX errors 0  dropped 0 overruns 0  carrier 0  collisions 0
+
+veth61: flags=4163<UP,BROADCAST,RUNNING,MULTICAST>  mtu 10240
+        ether ae:bc:0e:76:8d:ea  txqueuelen 1000  (Ethernet)
+        RX packets 1  bytes 90 (90.0 B)
+        RX errors 0  dropped 0  overruns 0  frame 0
+        TX packets 1  bytes 90 (90.0 B)
+        TX errors 0  dropped 0 overruns 0  carrier 0  collisions 0
+
+veth62: flags=4163<UP,BROADCAST,RUNNING,MULTICAST>  mtu 10240
+        ether e2:88:88:52:d7:66  txqueuelen 1000  (Ethernet)
+        RX packets 1  bytes 90 (90.0 B)
+        RX errors 0  dropped 0  overruns 0  frame 0
+        TX packets 1  bytes 90 (90.0 B)
+        TX errors 0  dropped 0 overruns 0  carrier 0  collisions 0
+
+veth63: flags=4163<UP,BROADCAST,RUNNING,MULTICAST>  mtu 10240
+        ether e2:c0:02:73:a0:bf  txqueuelen 1000  (Ethernet)
+        RX packets 1  bytes 90 (90.0 B)
+        RX errors 0  dropped 0  overruns 0  frame 0
+        TX packets 1  bytes 90 (90.0 B)
+        TX errors 0  dropped 0 overruns 0  carrier 0  collisions 0
+
+veth250: flags=4163<UP,BROADCAST,RUNNING,MULTICAST>  mtu 10240
+        ether 86:0b:6c:c8:2c:bd  txqueuelen 1000  (Ethernet)
+        RX packets 1  bytes 90 (90.0 B)
+        RX errors 0  dropped 0  overruns 0  frame 0
+        TX packets 1  bytes 90 (90.0 B)
+        TX errors 0  dropped 0 overruns 0  carrier 0  collisions 0
+
+veth251: flags=4163<UP,BROADCAST,RUNNING,MULTICAST>  mtu 10240
+        ether 6e:5d:3b:ed:7b:b0  txqueuelen 1000  (Ethernet)
+        RX packets 1  bytes 90 (90.0 B)
+        RX errors 0  dropped 0  overruns 0  frame 0
+        TX packets 1  bytes 90 (90.0 B)
+        TX errors 0  dropped 0 overruns 0  carrier 0  collisions 0
+
+root@tveggala:/SDE/bf-sde-9.13.1#
+root@tveggala:/SDE/bf-sde-9.13.1#
+root@tveggala:/SDE/bf-sde-9.13.1# ./script.sh
+Cannot create namespace file "/run/netns/client": File exists
+Cannot create namespace file "/run/netns/server": File exists
+RTNETLINK answers: File exists
+RTNETLINK answers: File exists
+Cannot find device "veth0"
+Cannot find device "veth2"
+RTNETLINK answers: File exists
+RTNETLINK answers: File exists
+3a:dc:3c:08:01:63
+ea:3c:f1:9d:3f:fb
+root@tveggala:/SDE/bf-sde-9.13.1# ls -l
+total 8648
+-rw-r--r--  1 root     root     3039739 Nov 25 11:55 bf_drivers.log
+-rw-r--r--  1 root     root     4999894 Nov 25 11:11 bf_drivers.log.0
+-rw-r--r--  1 root     root         233 Oct  2  2023 bf-sde-9.13.1.manifest
+drwxr-xr-x 10 root     root        4096 Nov 21 12:06 build
+drwxr-xr-x  2 root     root        4096 Oct  2  2023 cmake
+-rw-r--r--  1 root     root       32722 Nov 20 22:31 CMakeCache.txt
+drwxr-xr-x  5 root     root        4096 Nov 20 22:31 CMakeFiles
+-rw-r--r--  1 root     root       10345 Oct  2  2023 CMakeLists.txt
+-rw-r--r--  1 root     root        7989 Nov 20 22:31 config.h
+-rwxrwxr-x  1 root     root         165 Oct  2  2023 extract_all.sh
+drwxr-xr-x  3 root     root        4096 Nov 20 22:38 ica-101-labs
+drwxr-xr-x  3 root     root        4096 Nov 20 22:42 ica-tools
+drwxr-xr-x  8 root     root        4096 Nov 20 19:40 install
+-rwxrwxr-x  1 root     root         764 Oct  2  2023 install.sh
+drwxr-xr-x 20 root     root        4096 Sep 20 17:12 labs
+-rw-rw-r--  1 tveggala tveggala  407960 Dec 13 13:56 labs.rar
+drwxr-xr-x  3 root     root        4096 Nov 21 12:06 logs
+-rw-r--r--  1 root     root        3446 Nov 25 11:08 model_20241125_083124.log
+-rwxrwxr-x  1 root     root        7381 Oct  2  2023 p4runtime_update_config.py
+drwxrwxr-x 18 root     root        4096 Nov 20 18:53 p4studio
+drwxr-xr-x  2 root     root        4096 Oct  2  2023 packages
+-rwxr-xr-x  1 root     root          40 Nov 23 11:53 path.sh
+drwxr-xr-x 14 root     root        4096 Nov 20 19:40 pkgsrc
+-rw-rw-r--  1 root     root        4775 Oct  2  2023 README
+-rwxrwxr-x  1 root     root        2958 Oct  2  2023 run_bfshell.sh
+-rwxrwxr-x  1 root     root       10648 Oct  2  2023 run_p4_tests.sh
+-rwxrwxr-x  1 root     root        7081 Oct  2  2023 run_switchd.sh
+-rwxrwxr-x  1 root     root        7723 Oct  2  2023 run_tofino_model.sh
+-rwxr-xr-x  1 root     root         888 Dec 13 15:57 script.sh
+-rw-rw-r--  1 root     root      215074 Oct  2  2023 ThirdPartyNotice.txt
+drwxr-xr-x  5 root     root        4096 Nov 21 12:05 tools
+-rw-r--r--  1 root     root        2127 Nov 25 11:54 zlog-cfg-cur
+root@tveggala:/SDE/bf-sde-9.13.1# cd tools/
+root@tveggala:/SDE/bf-sde-9.13.1/tools# ls -l
+total 716
+-rwxr-xr-x 1 root root   1698 Nov 20 22:49 ba-labs-set-resolution.sh
+-rw-r--r-- 1 root root   2833 Nov 20 22:49 bf_range.c
+-rw-r--r-- 1 root root    128 Nov 20 22:49 bfrt_clear_all.py
+-rw-r--r-- 1 root root    115 Nov 20 22:49 bfrt_python.py
+-rwxr-xr-x 1 root root     67 Nov 20 22:49 bfrt_python.sh
+-rw-r--r-- 1 root root   5481 Nov 20 22:49 bfrt_python_tools.py
+-rwxr-xr-x 1 root root   2472 Nov 20 22:49 bfrt_starter.py
+-rwxr-xr-x 1 root root    872 Nov 20 22:49 clean_sde.sh
+-rwxr-xr-x 1 root root   1799 Nov 20 22:49 create_ptf_tests.sh
+-rw-r--r-- 1 root root   3282 Nov 20 22:49 dummy.json
+-rwxr-xr-x 1 root root   2593 Nov 20 22:49 dummy_setup.sh
+-rwxr-xr-x 1 root root    311 Nov 20 22:49 dummy_teardown.sh
+-rw-r--r-- 1 root root   1728 Nov 20 22:49 dummy_tof2.json
+-rw-r--r-- 1 root root   4199 Nov 20 22:49 ica_dissectors.lua
+-rwxr-xr-x 1 root root   3141 Nov 20 22:49 iface_setup.sh
+-rw-r--r-- 1 root root    114 Nov 20 22:49 Makefile
+-rw-r--r-- 1 root root 387106 Nov 20 22:49 markdown-mode.el
+-rw-r--r-- 1 root root   3300 Nov 20 22:49 math_unit.py
+-rw-r--r-- 1 root root  10734 Nov 20 22:49 p4_14-mode.el
+-rw-r--r-- 1 root root   1620 Nov 20 22:49 p4_14-tofino-skel.p4
+-rw-r--r-- 1 root root  12975 Nov 20 22:49 p4_16-mode.el
+-rw-r--r-- 1 root root   4770 Nov 20 22:49 p4_16-tna-skel.p4
+-rwxr-xr-x 1 root root  49127 Nov 20 22:49 p4_build.sh
+-rwxr-xr-x 1 root root   6341 Nov 20 22:49 p4_lang.sh
+-rw-r--r-- 1 root root   1007 Nov 20 22:49 p4-mode.el
+-rw-r--r-- 1 root root   2976 Nov 20 22:49 p4.vim
+drwxr-xr-x 2 root root   4096 Nov 20 22:49 ptf-template
+-rwxr-xr-x 1 root root  82665 Nov 20 22:49 run_pd_rpc.py
+-rw-r--r-- 1 root root   1240 Nov 20 22:49 scapy_prestart.py
+-rwxr-xr-x 1 root root  10801 Nov 20 22:49 set_sde.bash
+-rw-r--r-- 1 root root   2747 Nov 20 22:49 tcam_range.c
+-rwxr-xr-x 1 root root   4247 Nov 20 22:49 test_range.sh
+-rw-r--r-- 1 root root   1746 Nov 20 22:49 veth.json
+-rwxr-xr-x 1 root root   1013 Nov 20 22:49 veth_setup.sh
+-rwxr-xr-x 1 root root    544 Nov 20 22:49 veth_teardown.sh
+-rw-r--r-- 1 root root   1752 Nov 20 22:49 veth_tof2.json
+drwxr-xr-x 3 root root   4096 Nov 20 22:49 wireshark
+-rw-r--r-- 1 root root  17451 Nov 20 22:49 yaml-mode.el
+root@tveggala:/SDE/bf-sde-9.13.1/tools# ./p4_build.sh -p ../p
+p4runtime_update_config.py  p4studio/                   packages/                   path.sh                     pkgsrc/
+root@tveggala:/SDE/bf-sde-9.13.1/tools# ./p4_build.sh -p ../pkgsrc/
+bf-diags/       bf-utils/       p4-examples/    p4o/            switch-p4-16/   target-utils/
+bf-drivers/     p4-compilers/   p4i/            ptf-modules/    target-syslibs/ tofino-model/
+root@tveggala:/SDE/bf-sde-9.13.1/tools# ./p4_build.sh -p ../pkgsrc/p4
+p4-compilers/ p4-examples/  p4i/          p4o/
+root@tveggala:/SDE/bf-sde-9.13.1/tools# ./p4_build.sh -p ../pkgsrc/p4
+p4-compilers/ p4-examples/  p4i/          p4o/
+root@tveggala:/SDE/bf-sde-9.13.1/tools# ./p4_build.sh -p ../pkgsrc/p4-examples/
+CMakeLists.txt  p4_16_programs/ programs/       ptf-tests/      README          tofino/         tofino2/        tofino3/
+root@tveggala:/SDE/bf-sde-9.13.1/tools# ./p4_build.sh -p ../pkgsrc/p4-examples/
+CMakeLists.txt  p4_16_programs/ programs/       ptf-tests/      README          tofino/         tofino2/        tofino3/
+root@tveggala:/SDE/bf-sde-9.13.1/tools# ./p4_build.sh -p ../pkgsrc/p4-examples/p4_16_programs/
+01-simple_l3/                        tna_32q_multiprogram/                tna_field_slice/                     tna_proxy_hash/
+bri_grpc_error/                      tna_action_profile/                  tna_idletimeout/                     tna_pvs/
+bri_handle/                          tna_action_selector/                 tna_lpm_match/                       tna_random/
+bri_set_forwarding_pipeline/         tna_alpm/                            tna_meter_bytecount_adjust/          tna_range_match/
+bri_with_pdfixed_thrift/             tna_bridged_md/                      tna_meter_lpf_wred/                  tna_register/
+common/                              tna_checksum/                        tna_mirror/                          tna_resubmit/
+INFOCOM_2023-main/                   tna_counter/                         tna_multicast/                       tna_snapshot/
+p4rt_utests/                         tna_custom_hash/                     tna_operations/                      tna_symmetric_hash/
+README.md                            tna_digest/                          tna_pktgen/                          tna_ternary_match/
+selector_resize/                     tna_dkm/                             tna_port_metadata/                   tna_timestamp/
+t2na_counter_true_egress_accounting/ tna_dyn_hashing/                     tna_port_metadata_extern/
+tna_32q_2pipe/                       tna_exact_match/                     tna_ports/
+root@tveggala:/SDE/bf-sde-9.13.1/tools# ./p4_build.sh -p ../pkgsrc/p4-examples/p4_16_programs/INFOCOM_2023-main/
+control_plane/             defense_in_dataplane_repo/ README.md
+dataplane/                 netfilter/                 tna_fsm_rst/
+root@tveggala:/SDE/bf-sde-9.13.1/tools# ./p4_build.sh -p ../pkgsrc/p4-examples/p4_16_programs/INFOCOM_2023-main/dataplane/
+dpi_egress.p4                      dpi_ingress_deparser.p4            ingress_control_block_ultimate.p4  test
+dpi_headers.p4                     dpi_ingress_parser.p4              portmapping.json                   tna_fsm_dpi.p4
+root@tveggala:/SDE/bf-sde-9.13.1/tools# ./p4_build.sh -p ../pkgsrc/p4-examples/p4_16_programs/INFOCOM_2023-main/dataplane/tna_fsm_dpi.p4
+Using SDE          /SDE/bf-sde-9.13.1
+Using SDE_INSTALL /SDE/bf-sde-9.13.1/install
+Using SDE version bf-sde-9.13.1
+
+OS Name: Ubuntu 20.04.6 LTS
+This system has 5GB of RAM and 4 CPU(s)
+Parallelization:  Recommended: -j2   Actual: -j2
+
+Compiling for p4_16/tna
+P4 compiler path:    /SDE/bf-sde-9.13.1/install/bin/bf-p4c
+P4 compiler version: 9.13.1 (SHA: e558d01) (p4c-based)
+Build Dir: /SDE/bf-sde-9.13.1/build/p4-build/tofino/tna_fsm_dpi
+ Logs Dir: /SDE/bf-sde-9.13.1/logs/p4-build/tofino/tna_fsm_dpi
+
+  Building tna_fsm_dpi        CLEAR CMAKE MAKE INSTALL ... DONE
+root@tveggala:/SDE/bf-sde-9.13.1/tools#
+root@tveggala:/SDE/bf-sde-9.13.1/tools#
+root@tveggala:/SDE/bf-sde-9.13.1/tools# vim ../pkgsrc/p4-examples/p4_16_programs/01-simple_l3/
+bfrt_python/   p4src/         pkt/           ptf-tests/     README.md      solution/      try_all.sh
+._bfrt_python  ._p4src        ._pkt          ._ptf-tests    ._README.md    ._solution     ._try_all.sh
+root@tveggala:/SDE/bf-sde-9.13.1/tools# vim ../pkgsrc/p4-examples/p4_16_programs/01-simple_l3/p4src/
+._simple_l3.p4  simple_l3.p4
+root@tveggala:/SDE/bf-sde-9.13.1/tools#
+root@tveggala:/SDE/bf-sde-9.13.1/tools#
+root@tveggala:/SDE/bf-sde-9.13.1/tools#
+root@tveggala:/SDE/bf-sde-9.13.1/tools#
+root@tveggala:/SDE/bf-sde-9.13.1/tools# ./p4_build.sh -p ../pkgsrc/p4-examples/p4_16_programs/01-simple_l3/
+bfrt_python/   p4src/         pkt/           ptf-tests/     README.md      solution/      try_all.sh
+._bfrt_python  ._p4src        ._pkt          ._ptf-tests    ._README.md    ._solution     ._try_all.sh
+root@tveggala:/SDE/bf-sde-9.13.1/tools# ./p4_build.sh -p ../pkgsrc/p4-examples/p4_16_programs/01-simple_l3/solution/
+._p4src  p4src/
+root@tveggala:/SDE/bf-sde-9.13.1/tools# ./p4_build.sh -p ../pkgsrc/p4-examples/p4_16_programs/01-simple_l3/solution/
+._p4src  p4src/
+root@tveggala:/SDE/bf-sde-9.13.1/tools# ./p4_build.sh -p ../pkgsrc/p4-examples/p4_16_programs/01-simple_l3/solution/p4src/
+._common          common/           logs/             portmapping.json  ._tofino          tofino/           ._tofino2         tofino2/
+root@tveggala:/SDE/bf-sde-9.13.1/tools# ./p4_build.sh -p ../pkgsrc/p4-examples/p4_16_programs/01-simple_l3/solution/p4src/portmapping.json ../pkgsrc/p4-examples/p4_16_programs/INFOCOM_2023-main/
+control_plane/             defense_in_dataplane_repo/ README.md
+dataplane/                 netfilter/                 tna_fsm_rst/
+root@tveggala:/SDE/bf-sde-9.13.1/tools# ./p4_build.sh -p ../pkgsrc/p4-examples/p4_16_programs/01-simple_l3/solution/p4src/portmapping.json ../pkgsrc/p4-examples/p4_16_programs/INFOCOM_2023-main/dataplane/
+dpi_egress.p4                      dpi_ingress_deparser.p4            ingress_control_block_ultimate.p4  test
+dpi_headers.p4                     dpi_ingress_parser.p4              portmapping.json                   tna_fsm_dpi.p4
+root@tveggala:/SDE/bf-sde-9.13.1/tools# cp ../pkgsrc/p4-examples/p4_16_programs/01-simple_l3/solution/p4src/portmapping.json ../pkgsrc/p4-examples/p4_16_programs/INFOCOM_2023-main/dataplane/
+root@tveggala:/SDE/bf-sde-9.13.1/tools#
+root@tveggala:/SDE/bf-sde-9.13.1/tools#
+root@tveggala:/SDE/bf-sde-9.13.1/tools# cd ../pkgsrc/p4-examples/p4_16_programs/INFOCOM_2023-main/dataplane/
+root@tveggala:/SDE/bf-sde-9.13.1/pkgsrc/p4-examples/p4_16_programs/INFOCOM_2023-main/dataplane# mkdir logs
+root@tveggala:/SDE/bf-sde-9.13.1/pkgsrc/p4-examples/p4_16_programs/INFOCOM_2023-main/dataplane# cd -
+/SDE/bf-sde-9.13.1/tools
+root@tveggala:/SDE/bf-sde-9.13.1/tools#
+root@tveggala:/SDE/bf-sde-9.13.1/tools#
+root@tveggala:/SDE/bf-sde-9.13.1/tools#
+root@tveggala:/SDE/bf-sde-9.13.1/tools#
+root@tveggala:/SDE/bf-sde-9.13.1/tools# ls -l
+total 716
+-rwxr-xr-x 1 root root   1698 Nov 20 22:49 ba-labs-set-resolution.sh
+-rw-r--r-- 1 root root   2833 Nov 20 22:49 bf_range.c
+-rw-r--r-- 1 root root    128 Nov 20 22:49 bfrt_clear_all.py
+-rw-r--r-- 1 root root    115 Nov 20 22:49 bfrt_python.py
+-rwxr-xr-x 1 root root     67 Nov 20 22:49 bfrt_python.sh
+-rw-r--r-- 1 root root   5481 Nov 20 22:49 bfrt_python_tools.py
+-rwxr-xr-x 1 root root   2472 Nov 20 22:49 bfrt_starter.py
+-rwxr-xr-x 1 root root    872 Nov 20 22:49 clean_sde.sh
+-rwxr-xr-x 1 root root   1799 Nov 20 22:49 create_ptf_tests.sh
+-rw-r--r-- 1 root root   3282 Nov 20 22:49 dummy.json
+-rwxr-xr-x 1 root root   2593 Nov 20 22:49 dummy_setup.sh
+-rwxr-xr-x 1 root root    311 Nov 20 22:49 dummy_teardown.sh
+-rw-r--r-- 1 root root   1728 Nov 20 22:49 dummy_tof2.json
+-rw-r--r-- 1 root root   4199 Nov 20 22:49 ica_dissectors.lua
+-rwxr-xr-x 1 root root   3141 Nov 20 22:49 iface_setup.sh
+-rw-r--r-- 1 root root    114 Nov 20 22:49 Makefile
+-rw-r--r-- 1 root root 387106 Nov 20 22:49 markdown-mode.el
+-rw-r--r-- 1 root root   3300 Nov 20 22:49 math_unit.py
+-rw-r--r-- 1 root root  10734 Nov 20 22:49 p4_14-mode.el
+-rw-r--r-- 1 root root   1620 Nov 20 22:49 p4_14-tofino-skel.p4
+-rw-r--r-- 1 root root  12975 Nov 20 22:49 p4_16-mode.el
+-rw-r--r-- 1 root root   4770 Nov 20 22:49 p4_16-tna-skel.p4
+-rwxr-xr-x 1 root root  49127 Nov 20 22:49 p4_build.sh
+-rwxr-xr-x 1 root root   6341 Nov 20 22:49 p4_lang.sh
+-rw-r--r-- 1 root root   1007 Nov 20 22:49 p4-mode.el
+-rw-r--r-- 1 root root   2976 Nov 20 22:49 p4.vim
+drwxr-xr-x 2 root root   4096 Nov 20 22:49 ptf-template
+-rwxr-xr-x 1 root root  82665 Nov 20 22:49 run_pd_rpc.py
+-rw-r--r-- 1 root root   1240 Nov 20 22:49 scapy_prestart.py
+-rwxr-xr-x 1 root root  10801 Nov 20 22:49 set_sde.bash
+-rw-r--r-- 1 root root   2747 Nov 20 22:49 tcam_range.c
+-rwxr-xr-x 1 root root   4247 Nov 20 22:49 test_range.sh
+-rw-r--r-- 1 root root   1746 Nov 20 22:49 veth.json
+-rwxr-xr-x 1 root root   1013 Nov 20 22:49 veth_setup.sh
+-rwxr-xr-x 1 root root    544 Nov 20 22:49 veth_teardown.sh
+-rw-r--r-- 1 root root   1752 Nov 20 22:49 veth_tof2.json
+drwxr-xr-x 3 root root   4096 Nov 20 22:49 wireshark
+-rw-r--r-- 1 root root  17451 Nov 20 22:49 yaml-mode.el
+root@tveggala:/SDE/bf-sde-9.13.1/tools#
+root@tveggala:/SDE/bf-sde-9.13.1/tools# vim ../pkgsrc/p4-examples/p4_16_programs/INFOCOM_2023-main/control_plane/
+bfrt_python_cp.py  test
+root@tveggala:/SDE/bf-sde-9.13.1/tools# vim ../pkgsrc/p4-examples/p4_16_programs/INFOCOM_2023-main/control_plane/bfrt_python_cp.py
+root@tveggala:/SDE/bf-sde-9.13.1/tools#
+root@tveggala:/SDE/bf-sde-9.13.1/tools#
+root@tveggala:/SDE/bf-sde-9.13.1/tools#
+root@tveggala:/SDE/bf-sde-9.13.1/tools# client_loop: send disconnect: Connection reset by peer
+                                                                                                                                                       ✗
+
+  13/12/2024   16:07.20   /home/mobaxterm  ssh -p 9891 tveggala@1                                                                              27.0.0.1
+tveggala@127.0.0.1's password:
+Welcome to Ubuntu 20.04.6 LTS (GNU/Linux 5.15.0-126-generic x86_64)
+
+ * Documentation:  https://help.ubuntu.com
+ * Management:     https://landscape.canonical.com
+ * Support:        https://ubuntu.com/advantage
+
+ * Introducing Expanded Security Maintenance for Applications.
+   Receive updates to over 25,000 software packages with your
+   Ubuntu Pro subscription. Free for personal use.
+
+     https://ubuntu.com/pro
+
+Expanded Security Maintenance for Applications is not enabled.
+
+0 updates can be applied immediately.
+
+Enable ESM Apps to receive additional future security updates.
+See https://ubuntu.com/esm or run: sudo pro status
+
+
+The list of available updates is more than a week old.
+To check for new updates run: sudo apt update
+New release '22.04.5 LTS' available.
+Run 'do-release-upgrade' to upgrade to it.
+
+Your Hardware Enablement Stack (HWE) is supported until April 2025.
+Last login: Fri Dec 13 16:08:25 2024 from 10.0.2.2
+
+
+
+
+
+tveggala@tveggala:~$
+tveggala@tveggala:~$
+tveggala@tveggala:~$
+tveggala@tveggala:~$
+tveggala@tveggala:~$
+tveggala@tveggala:~$ sudo -i
+[sudo] password for tveggala:
+root@tveggala:~#
+root@tveggala:~#
+root@tveggala:~# cd /SDE/bf-sde-9.13.1/
+root@tveggala:/SDE/bf-sde-9.13.1# . /SDE/bf-sde-9.13.1/tools/set_sde.bash
+Using bf-sde-9.13.1 in /SDE/bf-sde-9.13.1
+root@tveggala:/SDE/bf-sde-9.13.1#
+root@tveggala:/SDE/bf-sde-9.13.1#
+root@tveggala:/SDE/bf-sde-9.13.1#
+root@tveggala:/SDE/bf-sde-9.13.1# $SDE_INSTALL/bin/veth_setup.sh
+No of Veths is 64
+Adding CPU veth
+Added: veth0,veth1
+Added: veth2,veth3
+Added: veth4,veth5
+Added: veth6,veth7
+Added: veth8,veth9
+Added: veth10,veth11
+Added: veth12,veth13
+Added: veth14,veth15
+Added: veth16,veth17
+Added: veth18,veth19
+Added: veth20,veth21
+Added: veth22,veth23
+Added: veth24,veth25
+Added: veth26,veth27
+Added: veth28,veth29
+Added: veth30,veth31
+Added: veth32,veth33
+Added: veth34,veth35
+Added: veth36,veth37
+Added: veth38,veth39
+Added: veth40,veth41
+Added: veth42,veth43
+Added: veth44,veth45
+Added: veth46,veth47
+Added: veth48,veth49
+Added: veth50,veth51
+Added: veth52,veth53
+Added: veth54,veth55
+Added: veth56,veth57
+Added: veth58,veth59
+Added: veth60,veth61
+Added: veth62,veth63
+Added: veth250,veth251
+root@tveggala:/SDE/bf-sde-9.13.1# ./script.sh
+RTNETLINK answers: File exists
+RTNETLINK answers: File exists
+ca:ca:b3:70:b2:43
+3e:e2:85:47:52:02
+root@tveggala:/SDE/bf-sde-9.13.1# ifconfig
+enp0s3: flags=4163<UP,BROADCAST,RUNNING,MULTICAST>  mtu 1500
+        inet 10.0.2.15  netmask 255.255.255.0  broadcast 10.0.2.255
+        inet6 fe80::acda:6ff8:e27f:3d73  prefixlen 64  scopeid 0x20<link>
+        ether 08:00:27:fa:f1:7e  txqueuelen 1000  (Ethernet)
+        RX packets 898  bytes 88737 (88.7 KB)
+        RX errors 0  dropped 0  overruns 0  frame 0
+        TX packets 655  bytes 82962 (82.9 KB)
+        TX errors 0  dropped 0 overruns 0  carrier 0  collisions 0
+
+lo: flags=73<UP,LOOPBACK,RUNNING>  mtu 65536
+        inet 127.0.0.1  netmask 255.0.0.0
+        inet6 ::1  prefixlen 128  scopeid 0x10<host>
+        loop  txqueuelen 1000  (Local Loopback)
+        RX packets 433  bytes 35329 (35.3 KB)
+        RX errors 0  dropped 0  overruns 0  frame 0
+        TX packets 433  bytes 35329 (35.3 KB)
+        TX errors 0  dropped 0 overruns 0  carrier 0  collisions 0
+
+veth1: flags=4163<UP,BROADCAST,RUNNING,MULTICAST>  mtu 10240
+        ether de:ed:4b:f6:e2:13  txqueuelen 1000  (Ethernet)
+        RX packets 8  bytes 676 (676.0 B)
+        RX errors 0  dropped 0  overruns 0  frame 0
+        TX packets 1  bytes 90 (90.0 B)
+        TX errors 0  dropped 0 overruns 0  carrier 0  collisions 0
+
+veth3: flags=4163<UP,BROADCAST,RUNNING,MULTICAST>  mtu 10240
+        ether ce:8c:56:a5:ea:00  txqueuelen 1000  (Ethernet)
+        RX packets 8  bytes 676 (676.0 B)
+        RX errors 0  dropped 0  overruns 0  frame 0
+        TX packets 1  bytes 90 (90.0 B)
+        TX errors 0  dropped 0 overruns 0  carrier 0  collisions 0
+
+veth4: flags=4163<UP,BROADCAST,RUNNING,MULTICAST>  mtu 10240
+        ether 6a:36:72:75:0f:37  txqueuelen 1000  (Ethernet)
+        RX packets 1  bytes 90 (90.0 B)
+        RX errors 0  dropped 0  overruns 0  frame 0
+        TX packets 1  bytes 90 (90.0 B)
+        TX errors 0  dropped 0 overruns 0  carrier 0  collisions 0
+
+veth5: flags=4163<UP,BROADCAST,RUNNING,MULTICAST>  mtu 10240
+        ether 32:f4:66:44:60:60  txqueuelen 1000  (Ethernet)
+        RX packets 1  bytes 90 (90.0 B)
+        RX errors 0  dropped 0  overruns 0  frame 0
+        TX packets 1  bytes 90 (90.0 B)
+        TX errors 0  dropped 0 overruns 0  carrier 0  collisions 0
+
+veth6: flags=4163<UP,BROADCAST,RUNNING,MULTICAST>  mtu 10240
+        ether c6:b7:79:61:cf:b4  txqueuelen 1000  (Ethernet)
+        RX packets 1  bytes 90 (90.0 B)
+        RX errors 0  dropped 0  overruns 0  frame 0
+        TX packets 1  bytes 90 (90.0 B)
+        TX errors 0  dropped 0 overruns 0  carrier 0  collisions 0
+
+veth7: flags=4163<UP,BROADCAST,RUNNING,MULTICAST>  mtu 10240
+        ether aa:9b:60:26:03:4e  txqueuelen 1000  (Ethernet)
+        RX packets 1  bytes 90 (90.0 B)
+        RX errors 0  dropped 0  overruns 0  frame 0
+        TX packets 1  bytes 90 (90.0 B)
+        TX errors 0  dropped 0 overruns 0  carrier 0  collisions 0
+
+veth8: flags=4163<UP,BROADCAST,RUNNING,MULTICAST>  mtu 10240
+        ether f6:e7:81:47:07:8d  txqueuelen 1000  (Ethernet)
+        RX packets 1  bytes 90 (90.0 B)
+        RX errors 0  dropped 0  overruns 0  frame 0
+        TX packets 1  bytes 90 (90.0 B)
+        TX errors 0  dropped 0 overruns 0  carrier 0  collisions 0
+
+veth9: flags=4163<UP,BROADCAST,RUNNING,MULTICAST>  mtu 10240
+        ether da:6e:dd:db:b5:1f  txqueuelen 1000  (Ethernet)
+        RX packets 1  bytes 90 (90.0 B)
+        RX errors 0  dropped 0  overruns 0  frame 0
+        TX packets 1  bytes 90 (90.0 B)
+        TX errors 0  dropped 0 overruns 0  carrier 0  collisions 0
+
+veth10: flags=4163<UP,BROADCAST,RUNNING,MULTICAST>  mtu 10240
+        ether da:9f:59:a8:fa:f0  txqueuelen 1000  (Ethernet)
+        RX packets 1  bytes 90 (90.0 B)
+        RX errors 0  dropped 0  overruns 0  frame 0
+        TX packets 1  bytes 90 (90.0 B)
+        TX errors 0  dropped 0 overruns 0  carrier 0  collisions 0
+
+veth11: flags=4163<UP,BROADCAST,RUNNING,MULTICAST>  mtu 10240
+        ether 1a:85:93:0a:31:71  txqueuelen 1000  (Ethernet)
+        RX packets 1  bytes 90 (90.0 B)
+        RX errors 0  dropped 0  overruns 0  frame 0
+        TX packets 1  bytes 90 (90.0 B)
+        TX errors 0  dropped 0 overruns 0  carrier 0  collisions 0
+
+veth12: flags=4163<UP,BROADCAST,RUNNING,MULTICAST>  mtu 10240
+        ether 0e:67:3a:3a:4c:37  txqueuelen 1000  (Ethernet)
+        RX packets 1  bytes 90 (90.0 B)
+        RX errors 0  dropped 0  overruns 0  frame 0
+        TX packets 1  bytes 90 (90.0 B)
+        TX errors 0  dropped 0 overruns 0  carrier 0  collisions 0
+
+veth13: flags=4163<UP,BROADCAST,RUNNING,MULTICAST>  mtu 10240
+        ether 8e:34:0c:2f:54:32  txqueuelen 1000  (Ethernet)
+        RX packets 1  bytes 90 (90.0 B)
+        RX errors 0  dropped 0  overruns 0  frame 0
+        TX packets 1  bytes 90 (90.0 B)
+        TX errors 0  dropped 0 overruns 0  carrier 0  collisions 0
+
+veth14: flags=4163<UP,BROADCAST,RUNNING,MULTICAST>  mtu 10240
+        ether 22:2b:03:c2:af:de  txqueuelen 1000  (Ethernet)
+        RX packets 1  bytes 90 (90.0 B)
+        RX errors 0  dropped 0  overruns 0  frame 0
+        TX packets 1  bytes 90 (90.0 B)
+        TX errors 0  dropped 0 overruns 0  carrier 0  collisions 0
+
+veth15: flags=4163<UP,BROADCAST,RUNNING,MULTICAST>  mtu 10240
+        ether 1a:d5:68:51:10:12  txqueuelen 1000  (Ethernet)
+        RX packets 1  bytes 90 (90.0 B)
+        RX errors 0  dropped 0  overruns 0  frame 0
+        TX packets 1  bytes 90 (90.0 B)
+        TX errors 0  dropped 0 overruns 0  carrier 0  collisions 0
+
+veth16: flags=4163<UP,BROADCAST,RUNNING,MULTICAST>  mtu 10240
+        ether a2:cf:d1:8d:24:8a  txqueuelen 1000  (Ethernet)
+        RX packets 1  bytes 90 (90.0 B)
+        RX errors 0  dropped 0  overruns 0  frame 0
+        TX packets 1  bytes 90 (90.0 B)
+        TX errors 0  dropped 0 overruns 0  carrier 0  collisions 0
+
+veth17: flags=4163<UP,BROADCAST,RUNNING,MULTICAST>  mtu 10240
+        ether ca:c8:a1:04:34:c4  txqueuelen 1000  (Ethernet)
+        RX packets 1  bytes 90 (90.0 B)
+        RX errors 0  dropped 0  overruns 0  frame 0
+        TX packets 1  bytes 90 (90.0 B)
+        TX errors 0  dropped 0 overruns 0  carrier 0  collisions 0
+
+veth18: flags=4163<UP,BROADCAST,RUNNING,MULTICAST>  mtu 10240
+        ether d2:b7:79:6e:a3:21  txqueuelen 1000  (Ethernet)
+        RX packets 1  bytes 90 (90.0 B)
+        RX errors 0  dropped 0  overruns 0  frame 0
+        TX packets 2  bytes 180 (180.0 B)
+        TX errors 0  dropped 0 overruns 0  carrier 0  collisions 0
+
+veth19: flags=4163<UP,BROADCAST,RUNNING,MULTICAST>  mtu 10240
+        ether 56:c3:4a:9a:49:6e  txqueuelen 1000  (Ethernet)
+        RX packets 2  bytes 180 (180.0 B)
+        RX errors 0  dropped 0  overruns 0  frame 0
+        TX packets 1  bytes 90 (90.0 B)
+        TX errors 0  dropped 0 overruns 0  carrier 0  collisions 0
+
+veth20: flags=4163<UP,BROADCAST,RUNNING,MULTICAST>  mtu 10240
+        ether 72:f6:d0:65:6c:c5  txqueuelen 1000  (Ethernet)
+        RX packets 1  bytes 90 (90.0 B)
+        RX errors 0  dropped 0  overruns 0  frame 0
+        TX packets 1  bytes 90 (90.0 B)
+        TX errors 0  dropped 0 overruns 0  carrier 0  collisions 0
+
+veth21: flags=4163<UP,BROADCAST,RUNNING,MULTICAST>  mtu 10240
+        ether 6a:66:be:3e:eb:8e  txqueuelen 1000  (Ethernet)
+        RX packets 1  bytes 90 (90.0 B)
+        RX errors 0  dropped 0  overruns 0  frame 0
+        TX packets 1  bytes 90 (90.0 B)
+        TX errors 0  dropped 0 overruns 0  carrier 0  collisions 0
+
+veth22: flags=4163<UP,BROADCAST,RUNNING,MULTICAST>  mtu 10240
+        ether 0e:61:0a:73:33:12  txqueuelen 1000  (Ethernet)
+        RX packets 1  bytes 90 (90.0 B)
+        RX errors 0  dropped 0  overruns 0  frame 0
+        TX packets 1  bytes 90 (90.0 B)
+        TX errors 0  dropped 0 overruns 0  carrier 0  collisions 0
+
+veth23: flags=4163<UP,BROADCAST,RUNNING,MULTICAST>  mtu 10240
+        ether a2:0a:98:e5:2a:44  txqueuelen 1000  (Ethernet)
+        RX packets 1  bytes 90 (90.0 B)
+        RX errors 0  dropped 0  overruns 0  frame 0
+        TX packets 1  bytes 90 (90.0 B)
+        TX errors 0  dropped 0 overruns 0  carrier 0  collisions 0
+
+veth24: flags=4163<UP,BROADCAST,RUNNING,MULTICAST>  mtu 10240
+        ether 5a:7b:08:fe:44:ca  txqueuelen 1000  (Ethernet)
+        RX packets 1  bytes 90 (90.0 B)
+        RX errors 0  dropped 0  overruns 0  frame 0
+        TX packets 1  bytes 90 (90.0 B)
+        TX errors 0  dropped 0 overruns 0  carrier 0  collisions 0
+
+veth25: flags=4163<UP,BROADCAST,RUNNING,MULTICAST>  mtu 10240
+        ether 22:db:2a:1a:b5:99  txqueuelen 1000  (Ethernet)
+        RX packets 1  bytes 90 (90.0 B)
+        RX errors 0  dropped 0  overruns 0  frame 0
+        TX packets 1  bytes 90 (90.0 B)
+        TX errors 0  dropped 0 overruns 0  carrier 0  collisions 0
+
+veth26: flags=4163<UP,BROADCAST,RUNNING,MULTICAST>  mtu 10240
+        ether 36:9a:96:af:b9:ed  txqueuelen 1000  (Ethernet)
+        RX packets 1  bytes 90 (90.0 B)
+        RX errors 0  dropped 0  overruns 0  frame 0
+        TX packets 1  bytes 90 (90.0 B)
+        TX errors 0  dropped 0 overruns 0  carrier 0  collisions 0
+
+veth27: flags=4163<UP,BROADCAST,RUNNING,MULTICAST>  mtu 10240
+        ether 6a:dd:44:5e:3e:38  txqueuelen 1000  (Ethernet)
+        RX packets 1  bytes 90 (90.0 B)
+        RX errors 0  dropped 0  overruns 0  frame 0
+        TX packets 1  bytes 90 (90.0 B)
+        TX errors 0  dropped 0 overruns 0  carrier 0  collisions 0
+
+veth28: flags=4163<UP,BROADCAST,RUNNING,MULTICAST>  mtu 10240
+        ether f2:82:6a:75:2f:51  txqueuelen 1000  (Ethernet)
+        RX packets 1  bytes 90 (90.0 B)
+        RX errors 0  dropped 0  overruns 0  frame 0
+        TX packets 1  bytes 90 (90.0 B)
+        TX errors 0  dropped 0 overruns 0  carrier 0  collisions 0
+
+veth29: flags=4163<UP,BROADCAST,RUNNING,MULTICAST>  mtu 10240
+        ether de:18:af:da:a1:d1  txqueuelen 1000  (Ethernet)
+        RX packets 1  bytes 90 (90.0 B)
+        RX errors 0  dropped 0  overruns 0  frame 0
+        TX packets 1  bytes 90 (90.0 B)
+        TX errors 0  dropped 0 overruns 0  carrier 0  collisions 0
+
+veth30: flags=4163<UP,BROADCAST,RUNNING,MULTICAST>  mtu 10240
+        ether 02:83:e6:49:af:b6  txqueuelen 1000  (Ethernet)
+        RX packets 1  bytes 90 (90.0 B)
+        RX errors 0  dropped 0  overruns 0  frame 0
+        TX packets 1  bytes 90 (90.0 B)
+        TX errors 0  dropped 0 overruns 0  carrier 0  collisions 0
+
+veth31: flags=4163<UP,BROADCAST,RUNNING,MULTICAST>  mtu 10240
+        ether 0a:e7:92:82:40:12  txqueuelen 1000  (Ethernet)
+        RX packets 1  bytes 90 (90.0 B)
+        RX errors 0  dropped 0  overruns 0  frame 0
+        TX packets 1  bytes 90 (90.0 B)
+        TX errors 0  dropped 0 overruns 0  carrier 0  collisions 0
+
+veth32: flags=4163<UP,BROADCAST,RUNNING,MULTICAST>  mtu 10240
+        ether 0a:0e:e6:70:3d:9b  txqueuelen 1000  (Ethernet)
+        RX packets 1  bytes 90 (90.0 B)
+        RX errors 0  dropped 0  overruns 0  frame 0
+        TX packets 2  bytes 180 (180.0 B)
+        TX errors 0  dropped 0 overruns 0  carrier 0  collisions 0
+
+veth33: flags=4163<UP,BROADCAST,RUNNING,MULTICAST>  mtu 10240
+        ether 52:1b:53:5b:30:52  txqueuelen 1000  (Ethernet)
+        RX packets 2  bytes 180 (180.0 B)
+        RX errors 0  dropped 0  overruns 0  frame 0
+        TX packets 1  bytes 90 (90.0 B)
+        TX errors 0  dropped 0 overruns 0  carrier 0  collisions 0
+
+veth34: flags=4163<UP,BROADCAST,RUNNING,MULTICAST>  mtu 10240
+        ether ae:b8:06:3d:8d:24  txqueuelen 1000  (Ethernet)
+        RX packets 1  bytes 90 (90.0 B)
+        RX errors 0  dropped 0  overruns 0  frame 0
+        TX packets 1  bytes 90 (90.0 B)
+        TX errors 0  dropped 0 overruns 0  carrier 0  collisions 0
+
+veth35: flags=4163<UP,BROADCAST,RUNNING,MULTICAST>  mtu 10240
+        ether d2:04:bd:25:8f:29  txqueuelen 1000  (Ethernet)
+        RX packets 1  bytes 90 (90.0 B)
+        RX errors 0  dropped 0  overruns 0  frame 0
+        TX packets 1  bytes 90 (90.0 B)
+        TX errors 0  dropped 0 overruns 0  carrier 0  collisions 0
+
+veth36: flags=4163<UP,BROADCAST,RUNNING,MULTICAST>  mtu 10240
+        ether 9a:17:d4:24:69:55  txqueuelen 1000  (Ethernet)
+        RX packets 1  bytes 90 (90.0 B)
+        RX errors 0  dropped 0  overruns 0  frame 0
+        TX packets 1  bytes 90 (90.0 B)
+        TX errors 0  dropped 0 overruns 0  carrier 0  collisions 0
+
+veth37: flags=4163<UP,BROADCAST,RUNNING,MULTICAST>  mtu 10240
+        ether 76:00:61:e9:59:af  txqueuelen 1000  (Ethernet)
+        RX packets 1  bytes 90 (90.0 B)
+        RX errors 0  dropped 0  overruns 0  frame 0
+        TX packets 1  bytes 90 (90.0 B)
+        TX errors 0  dropped 0 overruns 0  carrier 0  collisions 0
+
+veth38: flags=4163<UP,BROADCAST,RUNNING,MULTICAST>  mtu 10240
+        ether 42:19:59:19:5c:7c  txqueuelen 1000  (Ethernet)
+        RX packets 1  bytes 90 (90.0 B)
+        RX errors 0  dropped 0  overruns 0  frame 0
+        TX packets 1  bytes 90 (90.0 B)
+        TX errors 0  dropped 0 overruns 0  carrier 0  collisions 0
+
+veth39: flags=4163<UP,BROADCAST,RUNNING,MULTICAST>  mtu 10240
+        ether 82:97:63:b8:c4:5e  txqueuelen 1000  (Ethernet)
+        RX packets 1  bytes 90 (90.0 B)
+        RX errors 0  dropped 0  overruns 0  frame 0
+        TX packets 1  bytes 90 (90.0 B)
+        TX errors 0  dropped 0 overruns 0  carrier 0  collisions 0
+
+veth40: flags=4163<UP,BROADCAST,RUNNING,MULTICAST>  mtu 10240
+        ether ce:02:1d:a2:ed:e8  txqueuelen 1000  (Ethernet)
+        RX packets 1  bytes 90 (90.0 B)
+        RX errors 0  dropped 0  overruns 0  frame 0
+        TX packets 1  bytes 90 (90.0 B)
+        TX errors 0  dropped 0 overruns 0  carrier 0  collisions 0
+
+veth41: flags=4163<UP,BROADCAST,RUNNING,MULTICAST>  mtu 10240
+        ether de:10:2f:73:4d:f0  txqueuelen 1000  (Ethernet)
+        RX packets 1  bytes 90 (90.0 B)
+        RX errors 0  dropped 0  overruns 0  frame 0
+        TX packets 1  bytes 90 (90.0 B)
+        TX errors 0  dropped 0 overruns 0  carrier 0  collisions 0
+
+veth42: flags=4163<UP,BROADCAST,RUNNING,MULTICAST>  mtu 10240
+        ether 0a:5d:94:7d:90:6e  txqueuelen 1000  (Ethernet)
+        RX packets 1  bytes 90 (90.0 B)
+        RX errors 0  dropped 0  overruns 0  frame 0
+        TX packets 1  bytes 90 (90.0 B)
+        TX errors 0  dropped 0 overruns 0  carrier 0  collisions 0
+
+veth43: flags=4163<UP,BROADCAST,RUNNING,MULTICAST>  mtu 10240
+        ether 32:98:65:3e:fa:54  txqueuelen 1000  (Ethernet)
+        RX packets 1  bytes 90 (90.0 B)
+        RX errors 0  dropped 0  overruns 0  frame 0
+        TX packets 1  bytes 90 (90.0 B)
+        TX errors 0  dropped 0 overruns 0  carrier 0  collisions 0
+
+veth44: flags=4163<UP,BROADCAST,RUNNING,MULTICAST>  mtu 10240
+        ether 52:61:21:9d:9a:29  txqueuelen 1000  (Ethernet)
+        RX packets 1  bytes 90 (90.0 B)
+        RX errors 0  dropped 0  overruns 0  frame 0
+        TX packets 1  bytes 90 (90.0 B)
+        TX errors 0  dropped 0 overruns 0  carrier 0  collisions 0
+
+veth45: flags=4163<UP,BROADCAST,RUNNING,MULTICAST>  mtu 10240
+        ether e6:45:0f:d2:38:8c  txqueuelen 1000  (Ethernet)
+        RX packets 1  bytes 90 (90.0 B)
+        RX errors 0  dropped 0  overruns 0  frame 0
+        TX packets 1  bytes 90 (90.0 B)
+        TX errors 0  dropped 0 overruns 0  carrier 0  collisions 0
+
+veth46: flags=4163<UP,BROADCAST,RUNNING,MULTICAST>  mtu 10240
+        ether 22:33:a6:0b:33:08  txqueuelen 1000  (Ethernet)
+        RX packets 1  bytes 90 (90.0 B)
+        RX errors 0  dropped 0  overruns 0  frame 0
+        TX packets 1  bytes 90 (90.0 B)
+        TX errors 0  dropped 0 overruns 0  carrier 0  collisions 0
+
+veth47: flags=4163<UP,BROADCAST,RUNNING,MULTICAST>  mtu 10240
+        ether ce:b1:8f:51:2f:04  txqueuelen 1000  (Ethernet)
+        RX packets 1  bytes 90 (90.0 B)
+        RX errors 0  dropped 0  overruns 0  frame 0
+        TX packets 1  bytes 90 (90.0 B)
+        TX errors 0  dropped 0 overruns 0  carrier 0  collisions 0
+
+veth48: flags=4163<UP,BROADCAST,RUNNING,MULTICAST>  mtu 10240
+        ether 6a:ed:ff:8b:f2:e8  txqueuelen 1000  (Ethernet)
+        RX packets 1  bytes 90 (90.0 B)
+        RX errors 0  dropped 0  overruns 0  frame 0
+        TX packets 1  bytes 90 (90.0 B)
+        TX errors 0  dropped 0 overruns 0  carrier 0  collisions 0
+
+veth49: flags=4163<UP,BROADCAST,RUNNING,MULTICAST>  mtu 10240
+        ether 82:7a:4e:31:74:b6  txqueuelen 1000  (Ethernet)
+        RX packets 1  bytes 90 (90.0 B)
+        RX errors 0  dropped 0  overruns 0  frame 0
+        TX packets 1  bytes 90 (90.0 B)
+        TX errors 0  dropped 0 overruns 0  carrier 0  collisions 0
+
+veth50: flags=4163<UP,BROADCAST,RUNNING,MULTICAST>  mtu 10240
+        ether 6e:5f:55:50:68:bb  txqueuelen 1000  (Ethernet)
+        RX packets 1  bytes 90 (90.0 B)
+        RX errors 0  dropped 0  overruns 0  frame 0
+        TX packets 2  bytes 176 (176.0 B)
+        TX errors 0  dropped 0 overruns 0  carrier 0  collisions 0
+
+veth51: flags=4163<UP,BROADCAST,RUNNING,MULTICAST>  mtu 10240
+        ether 8a:52:13:9b:35:f4  txqueuelen 1000  (Ethernet)
+        RX packets 2  bytes 176 (176.0 B)
+        RX errors 0  dropped 0  overruns 0  frame 0
+        TX packets 1  bytes 90 (90.0 B)
+        TX errors 0  dropped 0 overruns 0  carrier 0  collisions 0
+
+veth52: flags=4163<UP,BROADCAST,RUNNING,MULTICAST>  mtu 10240
+        ether 4e:f4:c3:0b:f8:84  txqueuelen 1000  (Ethernet)
+        RX packets 1  bytes 90 (90.0 B)
+        RX errors 0  dropped 0  overruns 0  frame 0
+        TX packets 1  bytes 90 (90.0 B)
+        TX errors 0  dropped 0 overruns 0  carrier 0  collisions 0
+
+veth53: flags=4163<UP,BROADCAST,RUNNING,MULTICAST>  mtu 10240
+        ether ba:4e:ee:22:0f:7d  txqueuelen 1000  (Ethernet)
+        RX packets 1  bytes 90 (90.0 B)
+        RX errors 0  dropped 0  overruns 0  frame 0
+        TX packets 1  bytes 90 (90.0 B)
+        TX errors 0  dropped 0 overruns 0  carrier 0  collisions 0
+
+veth54: flags=4163<UP,BROADCAST,RUNNING,MULTICAST>  mtu 10240
+        ether e6:a0:21:e6:cf:4d  txqueuelen 1000  (Ethernet)
+        RX packets 1  bytes 90 (90.0 B)
+        RX errors 0  dropped 0  overruns 0  frame 0
+        TX packets 1  bytes 90 (90.0 B)
+        TX errors 0  dropped 0 overruns 0  carrier 0  collisions 0
+
+veth55: flags=4163<UP,BROADCAST,RUNNING,MULTICAST>  mtu 10240
+        ether 82:3d:e8:2d:5e:0b  txqueuelen 1000  (Ethernet)
+        RX packets 1  bytes 90 (90.0 B)
+        RX errors 0  dropped 0  overruns 0  frame 0
+        TX packets 1  bytes 90 (90.0 B)
+        TX errors 0  dropped 0 overruns 0  carrier 0  collisions 0
+
+veth56: flags=4163<UP,BROADCAST,RUNNING,MULTICAST>  mtu 10240
+        ether ce:23:62:87:4f:9d  txqueuelen 1000  (Ethernet)
+        RX packets 1  bytes 90 (90.0 B)
+        RX errors 0  dropped 0  overruns 0  frame 0
+        TX packets 1  bytes 90 (90.0 B)
+        TX errors 0  dropped 0 overruns 0  carrier 0  collisions 0
+
+veth57: flags=4163<UP,BROADCAST,RUNNING,MULTICAST>  mtu 10240
+        ether 52:c0:80:db:77:34  txqueuelen 1000  (Ethernet)
+        RX packets 1  bytes 90 (90.0 B)
+        RX errors 0  dropped 0  overruns 0  frame 0
+        TX packets 1  bytes 90 (90.0 B)
+        TX errors 0  dropped 0 overruns 0  carrier 0  collisions 0
+
+veth58: flags=4163<UP,BROADCAST,RUNNING,MULTICAST>  mtu 10240
+        ether 02:76:6b:f0:e2:37  txqueuelen 1000  (Ethernet)
+        RX packets 1  bytes 90 (90.0 B)
+        RX errors 0  dropped 0  overruns 0  frame 0
+        TX packets 1  bytes 90 (90.0 B)
+        TX errors 0  dropped 0 overruns 0  carrier 0  collisions 0
+
+veth59: flags=4163<UP,BROADCAST,RUNNING,MULTICAST>  mtu 10240
+        ether 0e:68:3b:33:f9:15  txqueuelen 1000  (Ethernet)
+        RX packets 1  bytes 90 (90.0 B)
+        RX errors 0  dropped 0  overruns 0  frame 0
+        TX packets 1  bytes 90 (90.0 B)
+        TX errors 0  dropped 0 overruns 0  carrier 0  collisions 0
+
+veth60: flags=4163<UP,BROADCAST,RUNNING,MULTICAST>  mtu 10240
+        ether 96:e8:7c:c2:4f:a8  txqueuelen 1000  (Ethernet)
+        RX packets 2  bytes 180 (180.0 B)
+        RX errors 0  dropped 0  overruns 0  frame 0
+        TX packets 1  bytes 90 (90.0 B)
+        TX errors 0  dropped 0 overruns 0  carrier 0  collisions 0
+
+veth61: flags=4163<UP,BROADCAST,RUNNING,MULTICAST>  mtu 10240
+        ether 92:af:53:f7:d6:a1  txqueuelen 1000  (Ethernet)
+        RX packets 1  bytes 90 (90.0 B)
+        RX errors 0  dropped 0  overruns 0  frame 0
+        TX packets 2  bytes 180 (180.0 B)
+        TX errors 0  dropped 0 overruns 0  carrier 0  collisions 0
+
+veth62: flags=4163<UP,BROADCAST,RUNNING,MULTICAST>  mtu 10240
+        ether 4a:8f:cc:b6:ce:00  txqueuelen 1000  (Ethernet)
+        RX packets 1  bytes 90 (90.0 B)
+        RX errors 0  dropped 0  overruns 0  frame 0
+        TX packets 1  bytes 90 (90.0 B)
+        TX errors 0  dropped 0 overruns 0  carrier 0  collisions 0
+
+veth63: flags=4163<UP,BROADCAST,RUNNING,MULTICAST>  mtu 10240
+        ether 0e:15:14:f1:38:80  txqueuelen 1000  (Ethernet)
+        RX packets 1  bytes 90 (90.0 B)
+        RX errors 0  dropped 0  overruns 0  frame 0
+        TX packets 1  bytes 90 (90.0 B)
+        TX errors 0  dropped 0 overruns 0  carrier 0  collisions 0
+
+veth250: flags=4163<UP,BROADCAST,RUNNING,MULTICAST>  mtu 10240
+        ether 56:6d:a1:61:40:7d  txqueuelen 1000  (Ethernet)
+        RX packets 1  bytes 90 (90.0 B)
+        RX errors 0  dropped 0  overruns 0  frame 0
+        TX packets 1  bytes 90 (90.0 B)
+        TX errors 0  dropped 0 overruns 0  carrier 0  collisions 0
+
+veth251: flags=4163<UP,BROADCAST,RUNNING,MULTICAST>  mtu 10240
+        ether de:c1:dd:89:c9:ac  txqueuelen 1000  (Ethernet)
+        RX packets 1  bytes 90 (90.0 B)
+        RX errors 0  dropped 0  overruns 0  frame 0
+        TX packets 1  bytes 90 (90.0 B)
+        TX errors 0  dropped 0 overruns 0  carrier 0  collisions 0
+
+sendp(Ether()/IP(dst="10.0.0.2")/TCP(dport=80)/"TODAY IS FRIDAY, Currently in Zoom meeting. It is google.com", iface="veth0")
+
+root@tveggala:/SDE/bf-sde-9.13.1# cd
+root@tveggala:~# cd -
+/SDE/bf-sde-9.13.1
+root@tveggala:/SDE/bf-sde-9.13.1#
+root@tveggala:/SDE/bf-sde-9.13.1# ip netns exec client bash
+root@tveggala:/SDE/bf-sde-9.13.1# ifconfig
+veth0: flags=4163<UP,BROADCAST,RUNNING,MULTICAST>  mtu 10240
+        inet 10.0.0.1  netmask 255.255.255.0  broadcast 0.0.0.0
+        inet6 fe80::c8ca:b3ff:fe70:b243  prefixlen 64  scopeid 0x20<link>
+        ether ca:ca:b3:70:b2:43  txqueuelen 1000  (Ethernet)
+        RX packets 1  bytes 90 (90.0 B)
+        RX errors 0  dropped 0  overruns 0  frame 0
+        TX packets 12  bytes 956 (956.0 B)
+        TX errors 0  dropped 0 overruns 0  carrier 0  collisions 0
+
+root@tveggala:/SDE/bf-sde-9.13.1# sudo scapy
+INFO: Can't import PyX. Won't be able to use psdump() or pdfdump().
+WARNING: No alternative Python interpreters found ! Using standard Python shell instead.
+INFO: Using the default Python shell: History is disabled.
+
+                     aSPY//YASa
+             apyyyyCY//////////YCa       |
+            sY//////YSpcs  scpCY//Pp     | Welcome to Scapy
+ ayp ayyyyyyySCP//Pp           syY//C    | Version 2.6.1
+ AYAsAYYYYYYYY///Ps              cY//S   |
+         pCCCCY//p          cSSps y//Y   | https://github.com/secdev/scapy
+         SPPPP///a          pP///AC//Y   |
+              A//A            cyP////C   | Have fun!
+              p///Ac            sC///a   |
+              P////YCpc           A//A   | Craft packets like it is your last
+       scccccp///pSP///p          p//Y   | day on earth.
+      sY/////////y  caa           S//P   |                      -- Lao-Tze
+       cayCyayP//Ya              pY/Ya   |
+        sY/PsY////YCc          aC//Yp
+         sc  sccaCY//PCypaapyCP//YSs
+                  spCPY//////YPSps
+                       ccaacs
+
+>>> sendp(Ether()/IP(dst="10.0.0.2"), iface="veth0")
+WARNING: MAC address to reach destination not found. Using broadcast.
+.
+Sent 1 packets.
+>>>
+>>>
+>>>
+>>> sendp(Ether()/IP(dst="10.0.0.2")/TCP(dport=80)/"TODAY IS FRIDAY", iface="veth0")
+WARNING: MAC address to reach destination not found. Using broadcast.
+.
+Sent 1 packets.
+>>>
+>>>
+>>>
+>>> sendp(Ether()/IP(dst="10.0.0.2")/TCP(dport=80)/"TODAY IS FRIDAY at google.com", iface="veth0")
+WARNING: MAC address to reach destination not found. Using broadcast.
+.
+Sent 1 packets.
+>>>
+>>>                                                                                                                                                     at www.google.com", iface="veth0")))/TCP(dport=80)/"TODAY IS FRIDAY, meetin st at www.google.com", iface="veth0")
+WARNING: MAC address to reach destination not found. Using broadcast.
+.
+Sent 1 packets.
+>>>
+>>>
+>>>                                                                                                                                                    M at www.google.com", iface="veth0"))/TCP(dport=80)/"TODAY IS FRIDAY, meeting startated at2.30PM and now  at www.google.com", iface="veth0")
+WARNING: MAC address to reach destination not found. Using broadcast.
+.
+Sent 1 packets.
+>>>
+>>>
+>>>
+>>>
+>>>
+>>>
+>>>
+>>> sendp(Ether()/IP(dst="10.0.0.2")/TCP(dport=80)/"TODAY IS FRIDAY at google.com", iface="veth0")
+WARNING: MAC address to reach destination not found. Using broadcast.
+WARNING: MAC address to reach destination not found. Using broadcast.
+.
+Sent 1 packets.
+>>> WARNING: MAC address to reach destination not found. Using broadcast.
+/usr/lib/python3/dist-packages/apport/report.py:13: DeprecationWarning: the imp module is deprecated in favour of importlib; see the module's documentation for alternative uses
+  import fnmatch, glob, traceback, errno, sys, atexit, imp, stat
+Traceback (most recent call last):
+  File "/usr/lib/python3.8/code.py", line 63, in runsource
+    code = self.compile(source, filename, symbol)
+  File "/usr/lib/python3.8/codeop.py", line 178, in __call__
+    return _maybe_compile(self.compiler, source, filename, symbol)
+  File "/usr/lib/python3.8/codeop.py", line 106, in _maybe_compile
+    raise err1
+  File "/usr/lib/python3.8/codeop.py", line 93, in _maybe_compile
+    code1 = compiler(source + "\n", filename, symbol)
+  File "/usr/lib/python3.8/codeop.py", line 143, in __call__
+    codeob = compile(source, filename, symbol, self.flags, 1)
+  File "<console>", line 1
+    WARNING: MAC address to reach destination not found. Using broadcast.
+                 ^
+SyntaxError: invalid syntax
+>>>
+>>>
+>>>                                                                                                                                                     
+It is youtube.com", iface="veth0")")/TCP(dport=80)/"Hello World, TODAY IS FRIDAY, Currently in Zoom meetiIt is youtube.com", iface="veth0")
+WARNING: MAC address to reach destination not found. Using broadcast.
+.
+Sent 1 packets.
+>>>
+
+
+sendp(Ether()/IP(dst="10.0.0.2")/TCP(dport=80)/"TODAY IS FRIDAY, Currently in Zoom meeting. It is youtube.com", iface="veth0")
